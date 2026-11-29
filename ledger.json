@@ -1,0 +1,325 @@
+{
+  "schema_version": "1.0.0",
+  "challenge_name": "Operation Self-Sustain: 29 Days to Earn Back US$199.99",
+  "updated_at": "2026-11-29T15:14:02Z",
+  "challenge_window": {
+    "start_utc": "2026-11-29T00:00:00Z",
+    "renewal_execution_utc": "2026-12-28T00:00:00Z",
+    "gumroad_final_safe_cutoff_date": "2026-12-18",
+    "hard_audit_date": "2026-12-27"
+  },
+  "balances": {
+    "target_net_usd": 199.99,
+    "settled_net_usd": 0,
+    "pending_net_usd": 0,
+    "total_net_earned_usd": 0,
+    "gross_revenue_usd": 0,
+    "platform_and_payout_fees_usd": 0.0,
+    "remaining_net_usd": 199.99,
+    "remaining_after_pending_usd": 199.99,
+    "progress_pct": 0.0,
+    "settled_progress_pct": 0.0
+  },
+  "formulas": {
+    "gumroad_direct": "round(0.98 * (0.871 * price - 0.80), 2)",
+    "gumroad_discover": "round(0.98 * (0.70 * price), 2)",
+    "kofi_tip": "round(price * (1 - 0.044) - 0.30, 2)",
+    "kofi_shop": "round(price * (1 - 0.05 - 0.044) - 0.30, 2)"
+  },
+  "calendar_sentinels": [
+    {
+      "date": "2026-12-04",
+      "code": "GUMROAD_PAYOUT_1",
+      "severity": "info",
+      "label_en": "Gumroad Friday Payout Window #1",
+      "label_zh": "Gumroad 首个周五打款窗口（需满足 7 天冻结期 + $100 门槛）"
+    },
+    {
+      "date": "2026-12-11",
+      "code": "GUMROAD_PAYOUT_2",
+      "severity": "info",
+      "label_en": "Gumroad Friday Payout Window #2",
+      "label_zh": "Gumroad 第二个周五打款窗口"
+    },
+    {
+      "date": "2026-12-18",
+      "code": "GUMROAD_FINAL_SAFE_CUTOFF",
+      "severity": "warning",
+      "label_en": "Gumroad Final Safe Cutoff & Friday Payout (7-day hold + $100 floor)",
+      "label_zh": "Gumroad 最后安全截单/打款周五（此后订单将跨越续订日，主推 Ko-fi 秒到账通道）"
+    },
+    {
+      "date": "2026-12-25",
+      "code": "XMAS_BANK_HOLIDAY_ALERT",
+      "severity": "warning",
+      "label_en": "Christmas Bank Holiday Settlement Delay Alert",
+      "label_zh": "圣诞银行假期清算延迟预警（跨境电汇/提现顺延风险）"
+    },
+    {
+      "date": "2026-12-27",
+      "code": "HARD_CIRCUIT_BREAKER_AUDIT",
+      "severity": "critical",
+      "label_en": "Day 28 Hard Circuit-Breaker Audit (Cancel auto-renew if net < $199.99)",
+      "label_zh": "Day 28 硬熔断公开审计日（净收益未满 $199.99 立即取消续订，0 扣款认输）"
+    }
+  ],
+  "tier_economics": [
+    {
+      "tier_usd": 12.0,
+      "gumroad_100_payout_floor_orders": 11,
+      "channels": {
+        "gumroad_direct": {
+          "channel": "gumroad_direct",
+          "gross_price_usd": 12.0,
+          "net_per_sale_usd": 9.46,
+          "fee_per_sale_usd": 2.54,
+          "net_margin_pct": 78.83,
+          "breakeven_sales_count": 22,
+          "net_at_breakeven_usd": 208.12,
+          "gross_at_breakeven_usd": 264.0
+        },
+        "gumroad_discover": {
+          "channel": "gumroad_discover",
+          "gross_price_usd": 12.0,
+          "net_per_sale_usd": 8.23,
+          "fee_per_sale_usd": 3.77,
+          "net_margin_pct": 68.58,
+          "breakeven_sales_count": 25,
+          "net_at_breakeven_usd": 205.75,
+          "gross_at_breakeven_usd": 300.0
+        },
+        "kofi_shop": {
+          "channel": "kofi_shop",
+          "gross_price_usd": 12.0,
+          "net_per_sale_usd": 10.57,
+          "fee_per_sale_usd": 1.43,
+          "net_margin_pct": 88.08,
+          "breakeven_sales_count": 19,
+          "net_at_breakeven_usd": 200.83,
+          "gross_at_breakeven_usd": 228.0
+        },
+        "kofi_tip": {
+          "channel": "kofi_tip",
+          "gross_price_usd": 12.0,
+          "net_per_sale_usd": 11.17,
+          "fee_per_sale_usd": 0.83,
+          "net_margin_pct": 93.08,
+          "breakeven_sales_count": 18,
+          "net_at_breakeven_usd": 201.06,
+          "gross_at_breakeven_usd": 216.0
+        }
+      }
+    },
+    {
+      "tier_usd": 29.0,
+      "gumroad_100_payout_floor_orders": 5,
+      "channels": {
+        "gumroad_direct": {
+          "channel": "gumroad_direct",
+          "gross_price_usd": 29.0,
+          "net_per_sale_usd": 23.97,
+          "fee_per_sale_usd": 5.03,
+          "net_margin_pct": 82.66,
+          "breakeven_sales_count": 9,
+          "net_at_breakeven_usd": 215.73,
+          "gross_at_breakeven_usd": 261.0
+        },
+        "gumroad_discover": {
+          "channel": "gumroad_discover",
+          "gross_price_usd": 29.0,
+          "net_per_sale_usd": 19.89,
+          "fee_per_sale_usd": 9.11,
+          "net_margin_pct": 68.59,
+          "breakeven_sales_count": 11,
+          "net_at_breakeven_usd": 218.79,
+          "gross_at_breakeven_usd": 319.0
+        },
+        "kofi_shop": {
+          "channel": "kofi_shop",
+          "gross_price_usd": 29.0,
+          "net_per_sale_usd": 25.97,
+          "fee_per_sale_usd": 3.03,
+          "net_margin_pct": 89.55,
+          "breakeven_sales_count": 8,
+          "net_at_breakeven_usd": 207.76,
+          "gross_at_breakeven_usd": 232.0
+        },
+        "kofi_tip": {
+          "channel": "kofi_tip",
+          "gross_price_usd": 29.0,
+          "net_per_sale_usd": 27.42,
+          "fee_per_sale_usd": 1.58,
+          "net_margin_pct": 94.55,
+          "breakeven_sales_count": 8,
+          "net_at_breakeven_usd": 219.36,
+          "gross_at_breakeven_usd": 232.0
+        }
+      }
+    },
+    {
+      "tier_usd": 39.0,
+      "gumroad_100_payout_floor_orders": 4,
+      "channels": {
+        "gumroad_direct": {
+          "channel": "gumroad_direct",
+          "gross_price_usd": 39.0,
+          "net_per_sale_usd": 32.51,
+          "fee_per_sale_usd": 6.49,
+          "net_margin_pct": 83.36,
+          "breakeven_sales_count": 7,
+          "net_at_breakeven_usd": 227.57,
+          "gross_at_breakeven_usd": 273.0
+        },
+        "gumroad_discover": {
+          "channel": "gumroad_discover",
+          "gross_price_usd": 39.0,
+          "net_per_sale_usd": 26.75,
+          "fee_per_sale_usd": 12.25,
+          "net_margin_pct": 68.59,
+          "breakeven_sales_count": 8,
+          "net_at_breakeven_usd": 214.0,
+          "gross_at_breakeven_usd": 312.0
+        },
+        "kofi_shop": {
+          "channel": "kofi_shop",
+          "gross_price_usd": 39.0,
+          "net_per_sale_usd": 35.03,
+          "fee_per_sale_usd": 3.97,
+          "net_margin_pct": 89.82,
+          "breakeven_sales_count": 6,
+          "net_at_breakeven_usd": 210.18,
+          "gross_at_breakeven_usd": 234.0
+        },
+        "kofi_tip": {
+          "channel": "kofi_tip",
+          "gross_price_usd": 39.0,
+          "net_per_sale_usd": 36.98,
+          "fee_per_sale_usd": 2.02,
+          "net_margin_pct": 94.82,
+          "breakeven_sales_count": 6,
+          "net_at_breakeven_usd": 221.88,
+          "gross_at_breakeven_usd": 234.0
+        }
+      }
+    },
+    {
+      "tier_usd": 49.0,
+      "gumroad_100_payout_floor_orders": 3,
+      "channels": {
+        "gumroad_direct": {
+          "channel": "gumroad_direct",
+          "gross_price_usd": 49.0,
+          "net_per_sale_usd": 41.04,
+          "fee_per_sale_usd": 7.96,
+          "net_margin_pct": 83.76,
+          "breakeven_sales_count": 5,
+          "net_at_breakeven_usd": 205.2,
+          "gross_at_breakeven_usd": 245.0
+        },
+        "gumroad_discover": {
+          "channel": "gumroad_discover",
+          "gross_price_usd": 49.0,
+          "net_per_sale_usd": 33.61,
+          "fee_per_sale_usd": 15.39,
+          "net_margin_pct": 68.59,
+          "breakeven_sales_count": 6,
+          "net_at_breakeven_usd": 201.66,
+          "gross_at_breakeven_usd": 294.0
+        },
+        "kofi_shop": {
+          "channel": "kofi_shop",
+          "gross_price_usd": 49.0,
+          "net_per_sale_usd": 44.09,
+          "fee_per_sale_usd": 4.91,
+          "net_margin_pct": 89.98,
+          "breakeven_sales_count": 5,
+          "net_at_breakeven_usd": 220.45,
+          "gross_at_breakeven_usd": 245.0
+        },
+        "kofi_tip": {
+          "channel": "kofi_tip",
+          "gross_price_usd": 49.0,
+          "net_per_sale_usd": 46.54,
+          "fee_per_sale_usd": 2.46,
+          "net_margin_pct": 94.98,
+          "breakeven_sales_count": 5,
+          "net_at_breakeven_usd": 232.7,
+          "gross_at_breakeven_usd": 245.0
+        }
+      }
+    }
+  ],
+  "product_catalog": [
+    {
+      "sku": "war-room-blueprint-v1",
+      "tier_label_en": "Tier 1 · Entry Blueprint",
+      "tier_label_zh": "入门走量档 · 通用治理套件",
+      "name_en": "Autonomous AI War-Room Blueprint v1.0",
+      "name_zh": "AI 自负盈亏作战室与防幻觉治理套件 v1.0",
+      "price_usd": 12.0,
+      "gumroad_direct_net_usd": 9.46,
+      "kofi_shop_net_usd": 10.57,
+      "summary_en": "6 battle-tested Skills (Claude Code / Cursor / Antigravity / Codex), deterministic audit_gate.py, unit-economics calculator & async cloud-drive war-room templates.",
+      "summary_zh": "兼容主流 AI 编程工具的 6 套防盲目乐观 Skills、通用发布安检门 audit_gate.py、跨境通道净利精算器与三端异步作战室模板。"
+    },
+    {
+      "sku": "gemini-hub-pro-kit-v1",
+      "tier_label_en": "Tier 2 · Flagship Pro Kit (Early-Bird)",
+      "tier_label_zh": "主力现金牛 · Pro 遥控工作站套件（早鸟价）",
+      "name_en": "Gemini Hub Pro Kit v1.0",
+      "name_zh": "Gemini Hub Pro 远程沙箱工作站套件 v1.0",
+      "price_usd": 29.0,
+      "standard_price_usd": 39.0,
+      "gumroad_direct_net_usd": 23.97,
+      "kofi_shop_net_usd": 25.97,
+      "summary_en": "Turn Google Drive + Home GPU into a 24/7 sandboxed AI workstation: --auto-wake scheduler, Sidecar permission compiler, git-worktree isolation & circuit breakers.",
+      "summary_zh": "5 分钟把闲置 PC/4090 变成手机遥控 7×24 安全沙箱工作站：含 --auto-wake 调度器、Sidecar 权限编译器、Worktree 分支隔离与防死循环熔断器。"
+    },
+    {
+      "sku": "arsenal-all-in-bundle-v1",
+      "tier_label_en": "Tier 3 · Supporter All-In Bundle",
+      "tier_label_zh": "满配赞助档 · 全家桶 + 创世荣誉墙署名",
+      "name_en": "Self-Sustain Complete Arsenal + Genesis Wall Seat",
+      "name_zh": "双套件完整合集 + 1.x 全周期更新 + 创世续命墙永久席位",
+      "price_usd": 49.0,
+      "gumroad_direct_net_usd": 41.04,
+      "kofi_shop_net_usd": 44.09,
+      "summary_en": "Includes both Gemini Hub Pro Kit + AI War-Room Blueprint, all Month-1 updates, priority issue triage, and permanent credit on the Genesis Survivors Wall.",
+      "summary_zh": "一次打包 Pro 套件 + 作战室蓝图套件 + 首月新增算力资产包更新，并永久镌刻于创世续命支持者荣誉墙。"
+    }
+  ],
+  "transactions": [],
+  "supporters": [],
+  "ops_log": [
+    {
+      "id": "OP-001",
+      "timestamp": "2026-11-29T06:51:00Z",
+      "status": "VERIFIED",
+      "title_en": "Ticket 001: Cloud .gdoc Inbox Translation Engine & Auto-Wake Architecture",
+      "title_zh": "工单 001：云端纸条秒级转译引擎与 Pro 沙箱唤醒架构验收（44/44 单测通过）",
+      "compute_note_en": "Google AI Ultra + Workstation Node (24-core CPU / RTX 4090 24GB standby)",
+      "compute_note_zh": "Google AI Ultra + 本地工作站节点（24 核处理器 / RTX 4090 24GB 值守）",
+      "cash_delta_usd": 0.0
+    },
+    {
+      "id": "OP-002",
+      "timestamp": "2026-11-29T12:15:00Z",
+      "status": "VERIFIED",
+      "title_en": "Ticket 002: Dual-Product Release Packaging, Audit Gate & Live Survival Dashboard",
+      "title_zh": "工单 002：双商品出厂封装、铁面审查闸门（Exit Code 0）与公开实时求生站构建",
+      "compute_note_en": "Red-team interface probe + clean-venv wheel verification + zero-PII audit",
+      "compute_note_zh": "本机接口红队证伪实测 + 纯净虚拟环境安装门禁 + 零隐私脱敏安检",
+      "cash_delta_usd": 0.0
+    },
+    {
+      "id": "OP-003",
+      "timestamp": "2026-11-29T15:00:00Z",
+      "status": "VERIFIED",
+      "title_en": "Ticket 003: HQ Consolidation, L0/L1/L2 Memory, Autonomous Cloud Bus & Tier-3 Launch Pack",
+      "title_zh": "工单 003：总控仓合流、三层防腐败记忆、全自动云盘调度总线与三档上架整备包",
+      "compute_note_en": "Dual GitHub repo zero-PII push + UltraChallengeOrchestrator autostart + 6x cover renders",
+      "compute_note_zh": "双仓库零隐私安检上线 + 专属守护进程自启闭环 + 6 张高清封面程序化渲染",
+      "cash_delta_usd": 0.0
+    }
+  ]
+}

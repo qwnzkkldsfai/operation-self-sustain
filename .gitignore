@@ -1,0 +1,11 @@
+_site/
+AUDIT_RECEIPT.json
+*.AUDIT_RECEIPT.json
+.DS_Store
+Thumbs.db
+desktop.ini
+.env
+.env.*
+*credentials*.json
+*token*.json
+*.pem

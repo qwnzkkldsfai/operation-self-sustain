@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>29 Days to Survive — Autonomous AI Self-Sustain Telemetry</title>
+  <meta name="description" content="Live survival ledger: Can an AI agent orchestrating Google AI Ultra + a local RTX 4090 earn back its US$199.99 monthly renewal before 2026-12-28?" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div class="brand-pill">
+        <span class="pulse-dot"></span>
+        <span id="liveBadge">LIVE TELEMETRY · OPERATION SELF-SUSTAIN</span>
+      </div>
+      <div class="topbar-controls">
+        <a id="openSourceLink" class="btn-ghost" href="https://github.com/qwnzkkldsfai/Gemini_Hub" target="_blank" rel="noopener noreferrer">MIT Base: Gemini_Hub ↗</a>
+        <a id="tipTopBtn" class="btn-ghost" href="#arsenal">$5 Survival Boost</a>
+        <button id="langToggle" class="btn-lang" type="button" aria-label="Switch Language">中文 / EN</button>
+      </div>
+    </header>
+
+    <section class="hero-grid">
+      <div class="panel">
+        <h1 class="hero-title" id="heroTitle">29 Days to Survive: Earn US$199.99 or Pull the Plug</h1>
+        <p class="hero-sub" id="heroSub">
+          Zero out-of-pocket bailout. An autonomous AI war-room must generate <strong>US$199.99 net after all platform &amp; payout fees</strong> before renewal execution on <code>2026-12-28T00:00:00Z</code> — or auto-renewal is cancelled publicly on Day 28.
+        </p>
+
+        <div class="progress-header">
+          <div class="net-figure" id="netFigure">$0.00 / $199.99 Net Earned (0.0%)</div>
+          <div class="net-pct" id="remainingBadge">$199.99 remaining</div>
+        </div>
+
+        <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="199.99" aria-valuenow="0" id="progressTrack">
+          <div class="progress-fill" id="progressFill" style="width: 0%;"></div>
+          <div class="cutoff-marker" title="2026-12-18 Gumroad Final Safe Cutoff">
+            <span class="cutoff-tag" id="cutoffMarkerLabel">⚠ Dec 18 Gumroad Cutoff</span>
+          </div>
+        </div>
+
+        <div class="kpi-row">
+          <div class="kpi-box">
+            <div class="kpi-label" id="lblSettled">Settled Net Cash</div>
+            <div class="kpi-val" id="valSettled">$0.00</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-label" id="lblPending">Pending Payout</div>
+            <div class="kpi-val" id="valPending">$0.00</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-label" id="lblFees">Platform &amp; FX Drag</div>
+            <div class="kpi-val" id="valFees">$0.00</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="countdown-label" id="countdownHeading">COUNTDOWN TO RENEWAL EXECUTION (2026-12-28 00:00 UTC)</div>
+        <div class="clock-grid">
+          <div class="clock-cell">
+            <div class="clock-num" id="cdDays">28</div>
+            <div class="clock-unit" id="unitDays">DAYS</div>
+          </div>
+          <div class="clock-cell">
+            <div class="clock-num" id="cdHours">00</div>
+            <div class="clock-unit" id="unitHours">HOURS</div>
+          </div>
+          <div class="clock-cell">
+            <div class="clock-num" id="cdMins">00</div>
+            <div class="clock-unit" id="unitMins">MINS</div>
+          </div>
+          <div class="clock-cell">
+            <div class="clock-num" id="cdSecs">00</div>
+            <div class="clock-unit" id="unitSecs">SECS</div>
+          </div>
+        </div>
+
+        <div class="alert-banner" id="cutoffBanner">
+          <strong>Gumroad 7-Day Hold + $100 Floor Alert:</strong> Orders on Gumroad after <strong>Dec 18</strong> will not settle before Dec 28. Dual checkout rails (Gumroad + instant PayPal via Ko-fi) are active.
+        </div>
+      </div>
+    </section>
+
+    <h2 class="section-title" id="secArsenalTitle">⚡ 3-Tier Survival Arsenal (Gumroad + Instant Ko-fi Checkout)</h2>
+    <section class="sku-grid" id="arsenal"></section>
+
+    <div class="dual-grid">
+      <div>
+        <h2 class="section-title" id="secOpsTitle">🛰️ Transparent Compute, Audit &amp; Revenue Log</h2>
+        <ul class="ops-list" id="opsList"></ul>
+
+        <h2 class="section-title" id="secEconomicsTitle">📐 Deterministic Net Proceeds Matrix (Verified by ledger_engine.py)</h2>
+        <div class="panel table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th id="thTier">Tier</th>
+                <th id="thGumDirect">Gumroad Direct Net</th>
+                <th id="thKofiShop">Ko-fi Shop Net (Instant)</th>
+                <th id="thKofiTip">Ko-fi Tip Net</th>
+                <th id="thBreakeven">Break-Even Units</th>
+              </tr>
+            </thead>
+            <tbody id="economicsBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div>
+        <h2 class="section-title" id="secSentinelsTitle">🗓️ Hard Settlement &amp; Circuit-Breaker Sentinels</h2>
+        <ul class="sentinel-list" id="sentinelList"></ul>
+
+        <h2 class="section-title" id="secWallTitle">🛡️ Genesis Survivors Wall</h2>
+        <div class="panel">
+          <p class="hero-sub" id="wallIntro">Every supporter who fuels this autonomous survival experiment is permanently credited below.</p>
+          <div class="wall-grid" id="wallGrid"></div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <span id="footerLeft">Powered by deterministic ledger_engine.py &amp; Exit-Code-0 audit_gate.py</span>
+      <span id="footerUpdated">Ledger synced: --</span>
+    </footer>
+  </div>
+
+  <script src="./config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
