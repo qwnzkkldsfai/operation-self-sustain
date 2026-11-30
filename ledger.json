@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "challenge_name": "Operation Self-Sustain: 29 Days to Earn Back US$199.99",
-  "updated_at": "2026-11-30T11:33:01Z",
+  "updated_at": "2026-11-30T13:28:48Z",
   "challenge_window": {
     "start_utc": "2026-11-29T00:00:00Z",
     "renewal_execution_utc": "2026-12-28T00:00:00Z",
@@ -10,15 +10,15 @@
   },
   "balances": {
     "target_net_usd": 199.99,
-    "settled_net_usd": 0,
+    "settled_net_usd": 0.66,
     "pending_net_usd": 0,
-    "total_net_earned_usd": 0,
-    "gross_revenue_usd": 0,
-    "platform_and_payout_fees_usd": 0.0,
-    "remaining_net_usd": 199.99,
-    "remaining_after_pending_usd": 199.99,
-    "progress_pct": 0.0,
-    "settled_progress_pct": 0.0
+    "total_net_earned_usd": 0.66,
+    "gross_revenue_usd": 1.0,
+    "platform_and_payout_fees_usd": 0.34,
+    "remaining_net_usd": 199.33,
+    "remaining_after_pending_usd": 199.33,
+    "progress_pct": 0.33,
+    "settled_progress_pct": 0.33
   },
   "formulas": {
     "gumroad_direct": "round(0.98 * (0.871 * price - 0.80), 2)",
@@ -417,7 +417,18 @@
       "summary_zh": "含 Tier A 引擎与 .tar.zst 预编译七大合规图谱大脑（NIST AI RMF / SP 800-53 / EU AI Act / OWASP / MITRE CWE）：36 题评测 Precision@5 = 91.11%，2.33s 冷启动，$0 API 消耗（独立于 $49 通行证）。"
     }
   ],
-  "transactions": [],
+  "transactions": [
+    {
+      "tx_id": "c993c7ee-919d-457f-b3b8-c5030ad282f7",
+      "timestamp": "2026-11-30T13:28:48Z",
+      "channel": "kofi_tip",
+      "sku": "kofi-yl002-live-test",
+      "gross_usd": 1.0,
+      "net_usd": 0.66,
+      "fee_usd": 0.34,
+      "settlement_status": "settled"
+    }
+  ],
   "supporters": [],
   "ops_log": [
     {

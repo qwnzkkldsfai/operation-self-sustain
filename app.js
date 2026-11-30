@@ -102,7 +102,27 @@
     ops_log: []
   };
 
-  let currentLang = localStorage.getItem("survival_lang") || CFG.defaultLang || "en";
+  function safeGetStorage(key) {
+    try {
+      const st = typeof localStorage !== "undefined" ? localStorage : window.localStorage;
+      return st ? st.getItem(key) : null;
+    } catch (_err) {
+      return null;
+    }
+  }
+
+  function safeSetStorage(key, val) {
+    try {
+      const st = typeof localStorage !== "undefined" ? localStorage : window.localStorage;
+      if (st) {
+        st.setItem(key, val);
+      }
+    } catch (_err) {
+      // Ignore SecurityError in sandboxed contexts
+    }
+  }
+
+  let currentLang = safeGetStorage("survival_lang") || CFG.defaultLang || "en";
   if (!I18N[currentLang]) currentLang = "en";
   let ledgerData = FALLBACK_LEDGER;
 
@@ -129,7 +149,7 @@
   }
 
   function isLiveUrl(url) {
-    return typeof url === "string" && /^https?:\/\//i.test(url.trim());
+    return typeof url === "string" && /^https?:\/\/[^\s]+$/i.test(url.trim());
   }
 
   function getSettlementCopy(lang, t) {
@@ -184,6 +204,9 @@
   }
 
   function render() {
+    if (!ledgerData || typeof ledgerData !== "object" || Array.isArray(ledgerData)) {
+      ledgerData = FALLBACK_LEDGER;
+    }
     const t = I18N[currentLang];
     document.documentElement.lang = currentLang === "zh" ? "zh-CN" : "en";
 
@@ -220,8 +243,16 @@
     el("footerUpdated").textContent = t.syncedFmt(ledgerData.updated_at || "--");
 
     const notes = getSettlementCopy(currentLang, t);
-    if (CFG.links && CFG.links.openSourceRepo) {
-      el("openSourceLink").href = CFG.links.openSourceRepo;
+    const openSourceRaw = (CFG.links && CFG.links.openSourceRepo !== undefined)
+      ? CFG.links.openSourceRepo
+      : CFG.openSourceRepo;
+    if (openSourceRaw !== undefined) {
+      if (isLiveUrl(openSourceRaw)) {
+        el("openSourceLink").href = openSourceRaw.trim();
+      } else {
+        el("openSourceLink").href = "#";
+        el("openSourceLink").target = "";
+      }
     }
     el("tipTopBtn").title = notes.kofiTooltip;
     if (CFG.links && CFG.links.survivalTip5 && isLiveUrl(CFG.links.survivalTip5.kofi)) {
@@ -336,12 +367,20 @@
       const gd = ch.gumroad_direct || {};
       const ks = ch.kofi_shop || {};
       const kt = ch.kofi_tip || {};
+      const beCounts = [
+        kt.breakeven_sales_count,
+        ks.breakeven_sales_count,
+        gd.breakeven_sales_count
+      ].filter(function (v) { return typeof v === "number" && v > 0; });
+      const minBe = beCounts.length ? Math.min.apply(null, beCounts) : 0;
+      const maxBe = beCounts.length ? Math.max.apply(null, beCounts) : 0;
+      const beRange = minBe === maxBe ? String(minBe) : `${minBe}–${maxBe}`;
       const cells = [
         "$" + Number(row.tier_usd).toFixed(0),
         `$${Number(gd.net_per_sale_usd || 0).toFixed(2)} (${gd.breakeven_sales_count || 0})`,
         `$${Number(ks.net_per_sale_usd || 0).toFixed(2)} (${ks.breakeven_sales_count || 0})`,
         `$${Number(kt.net_per_sale_usd || 0).toFixed(2)} (${kt.breakeven_sales_count || 0})`,
-        `${ks.breakeven_sales_count || 0}–${gd.breakeven_sales_count || 0}`
+        beRange
       ];
       cells.forEach(function (txt) {
         const td = document.createElement("td");
@@ -391,7 +430,12 @@
     try {
       const resp = await fetch("./ledger.json?ts=" + Date.now(), { cache: "no-store" });
       if (resp.ok) {
-        ledgerData = await resp.json();
+        const parsed = await resp.json();
+        if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
+          ledgerData = parsed;
+        } else {
+          ledgerData = FALLBACK_LEDGER;
+        }
         render();
       }
     } catch (_err) {
@@ -401,7 +445,7 @@
 
   el("langToggle").addEventListener("click", function () {
     currentLang = currentLang === "en" ? "zh" : "en";
-    localStorage.setItem("survival_lang", currentLang);
+    safeSetStorage("survival_lang", currentLang);
     render();
   });
 
