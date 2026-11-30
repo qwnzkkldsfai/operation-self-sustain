@@ -490,6 +490,16 @@
       "compute_note_en": "tools/chronicler.py Day 1-2 audit chronicles + Windows multiline Overmind-MCP dispatch hardening (82 passed, EXIT_CODE=0)",
       "compute_note_zh": "tools/chronicler.py Day 1-2 日录审计与 Windows 多行指令修复验收（82/82 单测通过，EXIT_CODE=0）",
       "cash_delta_usd": 0.0
+    },
+    {
+      "id": "OP-007",
+      "timestamp": "2026-11-30T14:55:25Z",
+      "status": "VERIFIED",
+      "title_en": "Role #14 Chronicle v2 & Full Adversarial Remediation (e9ebe13 / 55f9b03)",
+      "title_zh": "第 14 角色史馆 v2 上线与全量对抗审查缺陷清零 (e9ebe13 / 55f9b03)",
+      "compute_note_en": "SQLite WAL + locked HTML v1.0.0 cards + vaultgraph-core equal top_k=2 eval & 95/95 pytest (EXIT_CODE=0)",
+      "compute_note_zh": "史馆 SQLite WAL 趋势库 + 锁版图文简报 + vaultgraph-core 公平评测修复与 95/95 单测通过 (EXIT_CODE=0)",
+      "cash_delta_usd": 0.0
     }
   ]
 }

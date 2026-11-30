@@ -152,6 +152,21 @@
     return typeof url === "string" && /^https?:\/\/[^\s]+$/i.test(url.trim());
   }
 
+  function wireSafeExternalLink(elementId, rawUrl) {
+    const linkEl = el(elementId);
+    if (!linkEl || rawUrl === undefined) {
+      return;
+    }
+    if (isLiveUrl(rawUrl)) {
+      linkEl.href = rawUrl.trim();
+      linkEl.target = "_blank";
+      linkEl.rel = "noopener noreferrer";
+    } else {
+      linkEl.href = "#";
+      linkEl.target = "";
+    }
+  }
+
   function getSettlementCopy(lang, t) {
     const custom = (CFG.settlementNotes && CFG.settlementNotes[lang]) || {};
     return {
@@ -243,17 +258,14 @@
     el("footerUpdated").textContent = t.syncedFmt(ledgerData.updated_at || "--");
 
     const notes = getSettlementCopy(currentLang, t);
-    const openSourceRaw = (CFG.links && CFG.links.openSourceRepo !== undefined)
-      ? CFG.links.openSourceRepo
-      : CFG.openSourceRepo;
-    if (openSourceRaw !== undefined) {
-      if (isLiveUrl(openSourceRaw)) {
-        el("openSourceLink").href = openSourceRaw.trim();
-      } else {
-        el("openSourceLink").href = "#";
-        el("openSourceLink").target = "";
-      }
-    }
+    wireSafeExternalLink(
+      "openSourceLink",
+      (CFG.links && CFG.links.openSourceRepo !== undefined) ? CFG.links.openSourceRepo : CFG.openSourceRepo
+    );
+    wireSafeExternalLink(
+      "vaultgraphRepoLink",
+      (CFG.links && CFG.links.vaultgraphRepo !== undefined) ? CFG.links.vaultgraphRepo : CFG.vaultgraphRepo
+    );
     el("tipTopBtn").title = notes.kofiTooltip;
     if (CFG.links && CFG.links.survivalTip5 && isLiveUrl(CFG.links.survivalTip5.kofi)) {
       el("tipTopBtn").href = CFG.links.survivalTip5.kofi.trim();

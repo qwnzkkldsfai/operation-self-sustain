@@ -26,34 +26,35 @@ window.SURVIVAL_CONFIG = {
   },
   links: {
     gumroadStorefront: "https://citizenjie.gumroad.com/",
-    kofiStorefront: "",
+    kofiStorefront: "https://ko-fi.com/operation_self_sustain/shop",
     "war-room-blueprint-v1": {
       gumroad: "https://citizenjie.gumroad.com/l/uemfmy",
-      kofi: ""
+      kofi: "https://ko-fi.com/s/67268e3b83"
     },
     "gemini-hub-pro-kit-v1": {
       gumroad: "https://citizenjie.gumroad.com/l/kbqhtf",
-      kofi: ""
+      kofi: "https://ko-fi.com/s/02f5e3bf94"
     },
     "arsenal-all-in-bundle-v1": {
       gumroad: "https://citizenjie.gumroad.com/l/tyaap",
-      kofi: ""
+      kofi: "https://ko-fi.com/s/3fe7714d7c"
     },
     "cloud-gpu-drive-studio-pro-v1": {
-      gumroad: "",
-      kofi: ""
+      gumroad: "https://citizenjie.gumroad.com/l/cloud-gpu-drive-studio-pro",
+      kofi: "https://ko-fi.com/s/ac34d5c83f"
     },
     "vaultgraph-appliance-v1": {
-      gumroad: "",
-      kofi: ""
+      gumroad: "https://citizenjie.gumroad.com/l/vaultgraph-appliance-v1",
+      kofi: "https://ko-fi.com/s/a5413ebffe"
     },
     "vaultgraph-pro-brain-v1": {
-      gumroad: "",
-      kofi: ""
+      gumroad: "https://citizenjie.gumroad.com/l/vaultgraph-pro-brain-v1",
+      kofi: "https://ko-fi.com/s/7fc5c03303"
     },
     survivalTip5: {
-      kofi: ""
+      kofi: "https://ko-fi.com/operation_self_sustain"
     },
-    openSourceRepo: "https://github.com/qwnzkkldsfai/Gemini_Hub"
+    openSourceRepo: "https://github.com/qwnzkkldsfai/Gemini_Hub",
+    vaultgraphRepo: "https://github.com/qwnzkkldsfai/vaultgraph-core"
   }
 };
