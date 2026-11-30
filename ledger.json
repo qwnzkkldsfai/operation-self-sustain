@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "challenge_name": "Operation Self-Sustain: 29 Days to Earn Back US$199.99",
-  "updated_at": "2026-11-30T18:05:46Z",
+  "updated_at": "2026-11-30T18:34:08Z",
   "challenge_window": {
     "start_utc": "2026-11-29T00:00:00Z",
     "renewal_execution_utc": "2026-12-28T00:00:00Z",
@@ -509,6 +509,16 @@
       "title_zh": "官方 MCP Registry 正式激活 (io.github.qwnzkkldsfai/vaultgraph-core v0.1.1) 与 Pulse 加固合流 (8ff7cee)",
       "compute_note_en": "Official MCP Registry io.github.qwnzkkldsfai/vaultgraph-core v0.1.1 status=active + Glama badge, Drive-root TICKET_ whitelist & 12-link sync",
       "compute_note_zh": "Official MCP Registry io.github.qwnzkkldsfai/vaultgraph-core v0.1.1 status=active 激活上线 + Glama 徽章、Drive 根目录白名单与 12 链接同步",
+      "cash_delta_usd": 0.0
+    },
+    {
+      "id": "OP-009",
+      "timestamp": "2026-11-30T18:11:14Z",
+      "status": "VERIFIED",
+      "title_en": "Pre-Launch Coverage@2 Playbooks, uvx Quickstart CTA & Pulse P2-2 Guards (d06eae0)",
+      "title_zh": "发布前 Coverage@2 剧本、uvx 极速体验入口与 Pulse P2-2 防护合流 (d06eae0)",
+      "compute_note_en": "Official MCP Registry v0.1.1 + uvx quickstart CTA on live dashboard, Coverage@2 (+50.00 pp) playbooks & Pulse P2-2 Drive-root/is_dir guards (98 passed)",
+      "compute_note_zh": "看板上线 Official MCP Registry v0.1.1 + uvx 一行体验入口、Coverage@2 (+50.00 pp) 剧本对齐与 Pulse P2-2 Drive 根目录/is_dir 守卫验收（98 passed）",
       "cash_delta_usd": 0.0
     }
   ]

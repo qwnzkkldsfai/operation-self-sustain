@@ -282,11 +282,21 @@
     }
   }
 
+  function clearCopyResetTimer() {
+    if (copyResetTimer !== null) {
+      if (typeof clearTimeout === "function") {
+        clearTimeout(copyResetTimer);
+      }
+      copyResetTimer = null;
+    }
+  }
+
   async function copyUvxCommand() {
-    const t = I18N[currentLang];
     const copyBtn = el("uvxCopyBtn");
     const statusEl = el("uvxCopyStatus");
     let copied = false;
+
+    clearCopyResetTimer();
 
     try {
       if (typeof navigator !== "undefined" && navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
@@ -298,37 +308,47 @@
     }
 
     if (!copied && typeof document.execCommand === "function" && document.body) {
+      const ta = document.createElement("textarea");
+      let appended = false;
       try {
-        const ta = document.createElement("textarea");
         ta.value = UVX_QUICKSTART_CMD;
         ta.setAttribute("readonly", "readonly");
         ta.style.position = "fixed";
         ta.style.opacity = "0";
         document.body.appendChild(ta);
+        appended = true;
         if (typeof ta.select === "function") {
           ta.select();
         }
         copied = Boolean(document.execCommand("copy"));
-        document.body.removeChild(ta);
       } catch (_err) {
         copied = false;
+      } finally {
+        if (appended && typeof document.body.removeChild === "function") {
+          try {
+            document.body.removeChild(ta);
+          } catch (_removeErr) {
+            // Ignore cleanup failure if textarea already detached
+          }
+        }
       }
     }
+
+    const currentT = I18N[currentLang] || I18N.en;
 
     if (copied) {
       if (copyBtn) {
         copyBtn.dataset.copied = "true";
-        copyBtn.textContent = t.uvxCopiedBtn;
+        copyBtn.textContent = currentT.uvxCopiedBtn;
       }
       if (statusEl) {
-        statusEl.textContent = t.uvxCopiedStatus;
+        statusEl.textContent = currentT.uvxCopiedStatus;
       }
       if (typeof setTimeout === "function") {
-        if (copyResetTimer && typeof clearTimeout === "function") {
-          clearTimeout(copyResetTimer);
-        }
+        clearCopyResetTimer();
         copyResetTimer = setTimeout(function () {
-          const latestT = I18N[currentLang];
+          copyResetTimer = null;
+          const latestT = I18N[currentLang] || I18N.en;
           if (copyBtn) {
             copyBtn.dataset.copied = "false";
             copyBtn.textContent = latestT.uvxCopyBtn;
@@ -338,8 +358,15 @@
           }
         }, 2000);
       }
-    } else if (statusEl) {
-      statusEl.textContent = t.uvxCopyFailedStatus;
+    } else {
+      clearCopyResetTimer();
+      if (copyBtn) {
+        copyBtn.dataset.copied = "false";
+        copyBtn.textContent = currentT.uvxCopyBtn;
+      }
+      if (statusEl) {
+        statusEl.textContent = currentT.uvxCopyFailedStatus;
+      }
     }
   }
 
@@ -582,6 +609,7 @@
   }
 
   el("langToggle").addEventListener("click", function () {
+    clearCopyResetTimer();
     currentLang = currentLang === "en" ? "zh" : "en";
     safeSetStorage("survival_lang", currentLang);
     const statusEl = el("uvxCopyStatus");
