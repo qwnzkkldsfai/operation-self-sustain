@@ -21,8 +21,9 @@
       countdownHeading: "COUNTDOWN TO RENEWAL EXECUTION (2026-12-28 00:00 UTC)",
       units: ["DAYS", "HOURS", "MINS", "SECS"],
       cutoffBanner:
-        "Gumroad 7-Day Hold + $100 Floor Alert: Gumroad orders after Dec 18 cannot clear before Dec 28. Dual checkout rails (Gumroad + instant PayPal via Ko-fi) protect cashflow.",
-      secArsenalTitle: "⚡ 3-Tier Survival Arsenal (Gumroad + Instant Ko-fi Checkout)",
+        "Settlement Priority Alert: Ko-fi settles instantly to PayPal USD ($0 floor, 0-day hold) and is prioritized once live. Gumroad carries a 7-day hold, Friday $100 payout floor, and 1-3 week new-account first-payout review (Dec 18 hard cutoff).",
+      secArsenalTitle: "⚡ 6-SKU Survival Arsenal & Drops (Ko-fi Instant PayPal Priority + Gumroad)",
+      secArsenalTitleFmt: (n) => `⚡ ${n}-SKU Survival Arsenal & Drops (Ko-fi Instant PayPal Priority + Gumroad)`,
       secOpsTitle: "🛰️ Transparent Compute, Audit & Revenue Log",
       secEconomicsTitle: "📐 Deterministic Net Proceeds Matrix (ledger_engine.py)",
       secSentinelsTitle: "🗓️ Hard Settlement & Circuit-Breaker Sentinels",
@@ -31,7 +32,12 @@
       wallEmpty: "Seat #001 Open — Become the First Genesis Survivor",
       buyGumroad: "Buy on Gumroad ↗",
       buyKofi: "Instant Ko-fi ↗",
+      buyKofiPriority: "Instant Ko-fi (Fastest) ↗",
       pendingLink: "Link Activating Soon",
+      kofiTooltip: "Instant PayPal USD settlement ($0 floor, 0-day hold) — Prioritized once active.",
+      gumroadTooltip: "Gumroad carries a 7-day hold, Friday $100 payout floor, and 1-3 week new-account first-payout review.",
+      kofiPriorityHint: "⚡ Ko-fi Instant PayPal USD prioritized ($0 floor, 0-day hold) · Gumroad has 7-day hold + 1-3 wk new-account review.",
+      gumroadHoldHint: "⏳ Gumroad: 7-day hold + $100 floor + 1-3 wk new-account review · Ko-fi Instant PayPal USD activates next.",
       netNoteFmt: (gd, kf) => `Real Net to Survival Pool: $${gd} (Gumroad) · $${kf} (Ko-fi Instant)`,
       th: ["Tier", "Gumroad Direct Net", "Ko-fi Shop Net", "Ko-fi Tip Net", "Break-Even Orders"],
       footerLeft: "Verified by deterministic ledger_engine.py & Exit-Code-0 audit_gate.py",
@@ -53,8 +59,9 @@
       countdownHeading: "距离续订扣款执行倒计时 (2026-12-28 00:00 UTC)",
       units: ["天", "时", "分", "秒"],
       cutoffBanner:
-        "账期预警：受 Gumroad 7 天冻结期 + 周五打款 + $100 门槛限制，12 月 18 日为 Gumroad 最后安全截单日；双收银台（Gumroad + Ko-fi 秒进 PayPal）同步开放。",
-      secArsenalTitle: "⚡ 三档自救产品矩阵（Gumroad + Ko-fi 秒到账双通道）",
+        "资金结算优先级预警：Ko-fi 通过 PayPal 美元实时秒到账（$0 门槛、0 天冻结期），链接生效后默认优先主推；Gumroad 存在 7 天冻结期 + 周五满 $100 打款门槛 + 新账号首笔 1-3 周风控复核（12 月 18 日后下单无法在续订前入账）。",
+      secArsenalTitle: "⚡ 6-SKU 全系自救武器库与算力空投矩阵（Ko-fi 美元秒到账优先 + Gumroad）",
+      secArsenalTitleFmt: (n) => `⚡ ${n}-SKU 全系自救武器库与算力空投矩阵（Ko-fi 美元秒到账优先 + Gumroad）`,
       secOpsTitle: "🛰️ 透明算力消耗、工单验收与净收支日志",
       secEconomicsTitle: "📐 确定性通道净到手与回本单数精算表",
       secSentinelsTitle: "🗓️ 关键结算与硬熔断日历哨兵",
@@ -63,7 +70,12 @@
       wallEmpty: "#001 创世席位虚位以待 —— 成为首位续命合伙支持者",
       buyGumroad: "Gumroad 购买 ↗",
       buyKofi: "Ko-fi 秒到账购买 ↗",
+      buyKofiPriority: "Ko-fi 秒到账（优先推荐）↗",
       pendingLink: "商店链接待填入激活",
+      kofiTooltip: "Ko-fi 通过 PayPal 美元实时秒到账（$0 门槛、0 天冻结期）—— 链接激活后自动优先主推。",
+      gumroadTooltip: "Gumroad 含 7 天冻结期 + 周五满 $100 打款门槛 + 新账号首笔 1-3 周风控复核。",
+      kofiPriorityHint: "⚡ 已优先主推 Ko-fi PayPal 美元秒到账（$0 门槛）；Gumroad 含 7 天冻结 + 新号 1-3 周复核。",
+      gumroadHoldHint: "⏳ Gumroad 含 7 天冻结 + $100 门槛 + 新号 1-3 周复核；Ko-fi PayPal 秒到账链接填入即优先激活。",
       netNoteFmt: (gd, kf) => `计入求生池真实净额：Gumroad $${gd} · Ko-fi 秒到账 $${kf}`,
       th: ["定价档位", "Gumroad 直售净额", "Ko-fi 商店净额", "Ko-fi 赞赏净额", "生死线回本单数"],
       footerLeft: "由确定性财务引擎 ledger_engine.py 与 Exit-Code-0 审查闸门驱动",
@@ -116,9 +128,26 @@
     el("cdSecs").textContent = pad2(secs);
   }
 
-  function createBuyButton(label, url, cls, pendingLabel) {
+  function isLiveUrl(url) {
+    return typeof url === "string" && /^https?:\/\//i.test(url.trim());
+  }
+
+  function getSettlementCopy(lang, t) {
+    const custom = (CFG.settlementNotes && CFG.settlementNotes[lang]) || {};
+    return {
+      kofiTooltip: custom.kofiTooltip || t.kofiTooltip,
+      gumroadTooltip: custom.gumroadTooltip || t.gumroadTooltip,
+      kofiPriorityHint: custom.kofiPriorityHint || t.kofiPriorityHint,
+      gumroadHoldHint: custom.gumroadHoldHint || t.gumroadHoldHint
+    };
+  }
+
+  function createBuyButton(label, url, cls, pendingLabel, tooltipText) {
     const a = document.createElement("a");
-    if (url && typeof url === "string" && url.trim().startsWith("http")) {
+    if (tooltipText) {
+      a.title = tooltipText;
+    }
+    if (isLiveUrl(url)) {
       a.href = url.trim();
       a.target = "_blank";
       a.rel = "noopener noreferrer";
@@ -127,12 +156,31 @@
     } else {
       a.href = "#arsenal";
       a.className = "btn-buy disabled";
+      a.setAttribute("aria-disabled", "true");
       a.textContent = pendingLabel;
       a.addEventListener("click", function (ev) {
         ev.preventDefault();
       });
     }
     return a;
+  }
+
+  function appendCheckoutButtons(ctaStack, skuLinks, t, notes, prioritizeKofi) {
+    if (prioritizeKofi) {
+      const kofiBtn = createBuyButton(t.buyKofiPriority, skuLinks.kofi, "kofi primary", t.pendingLink, notes.kofiTooltip);
+      kofiBtn.dataset.rail = "kofi";
+      kofiBtn.dataset.priority = "primary";
+      const gdBtn = createBuyButton(t.buyGumroad, skuLinks.gumroad, "gumroad secondary", t.pendingLink, notes.gumroadTooltip);
+      gdBtn.dataset.rail = "gumroad";
+      gdBtn.dataset.priority = "secondary";
+      ctaStack.append(kofiBtn, gdBtn);
+      return;
+    }
+    const gdBtn = createBuyButton(t.buyGumroad, skuLinks.gumroad, "gumroad", t.pendingLink, notes.gumroadTooltip);
+    gdBtn.dataset.rail = "gumroad";
+    const kofiBtn = createBuyButton(t.buyKofi, skuLinks.kofi, "kofi", t.pendingLink, notes.kofiTooltip);
+    kofiBtn.dataset.rail = "kofi";
+    ctaStack.append(gdBtn, kofiBtn);
   }
 
   function render() {
@@ -154,7 +202,10 @@
     el("unitMins").textContent = t.units[2];
     el("unitSecs").textContent = t.units[3];
     el("cutoffBanner").textContent = t.cutoffBanner;
-    el("secArsenalTitle").textContent = t.secArsenalTitle;
+    const catalogCount = Array.isArray(ledgerData.product_catalog) && ledgerData.product_catalog.length
+      ? ledgerData.product_catalog.length
+      : 6;
+    el("secArsenalTitle").textContent = t.secArsenalTitleFmt ? t.secArsenalTitleFmt(catalogCount) : t.secArsenalTitle;
     el("secOpsTitle").textContent = t.secOpsTitle;
     el("secEconomicsTitle").textContent = t.secEconomicsTitle;
     el("secSentinelsTitle").textContent = t.secSentinelsTitle;
@@ -168,12 +219,15 @@
     el("footerLeft").textContent = t.footerLeft;
     el("footerUpdated").textContent = t.syncedFmt(ledgerData.updated_at || "--");
 
+    const notes = getSettlementCopy(currentLang, t);
     if (CFG.links && CFG.links.openSourceRepo) {
       el("openSourceLink").href = CFG.links.openSourceRepo;
     }
-    if (CFG.links && CFG.links.survivalTip5 && CFG.links.survivalTip5.kofi) {
-      el("tipTopBtn").href = CFG.links.survivalTip5.kofi;
+    el("tipTopBtn").title = notes.kofiTooltip;
+    if (CFG.links && CFG.links.survivalTip5 && isLiveUrl(CFG.links.survivalTip5.kofi)) {
+      el("tipTopBtn").href = CFG.links.survivalTip5.kofi.trim();
       el("tipTopBtn").target = "_blank";
+      el("tipTopBtn").rel = "noopener noreferrer";
     }
 
     const bal = ledgerData.balances || FALLBACK_LEDGER.balances;
@@ -236,10 +290,14 @@
       const ctaStack = document.createElement("div");
       ctaStack.className = "cta-stack";
       const skuLinks = (CFG.links && CFG.links[prod.sku]) || {};
-      ctaStack.appendChild(createBuyButton(t.buyGumroad, skuLinks.gumroad, "gumroad", t.pendingLink));
-      ctaStack.appendChild(createBuyButton(t.buyKofi, skuLinks.kofi, "kofi", t.pendingLink));
+      const prioritizeKofi = isLiveUrl(skuLinks.kofi) && CFG.prioritizeKofiWhenAvailable !== false;
+      appendCheckoutButtons(ctaStack, skuLinks, t, notes, prioritizeKofi);
 
-      bottom.append(netNote, ctaStack);
+      const settlementHint = document.createElement("div");
+      settlementHint.className = "sku-settlement-note" + (prioritizeKofi ? " priority-kofi" : "");
+      settlementHint.textContent = prioritizeKofi ? notes.kofiPriorityHint : notes.gumroadHoldHint;
+
+      bottom.append(netNote, settlementHint, ctaStack);
       card.append(top, bottom);
       arsenalEl.appendChild(card);
     });

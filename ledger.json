@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "challenge_name": "Operation Self-Sustain: 29 Days to Earn Back US$199.99",
-  "updated_at": "2026-11-29T15:14:02Z",
+  "updated_at": "2026-11-30T11:33:01Z",
   "challenge_window": {
     "start_utc": "2026-11-29T00:00:00Z",
     "renewal_execution_utc": "2026-12-28T00:00:00Z",
@@ -247,6 +247,98 @@
           "gross_at_breakeven_usd": 245.0
         }
       }
+    },
+    {
+      "tier_usd": 79.0,
+      "gumroad_100_payout_floor_orders": 2,
+      "channels": {
+        "gumroad_direct": {
+          "channel": "gumroad_direct",
+          "gross_price_usd": 79.0,
+          "net_per_sale_usd": 66.65,
+          "fee_per_sale_usd": 12.35,
+          "net_margin_pct": 84.37,
+          "breakeven_sales_count": 4,
+          "net_at_breakeven_usd": 266.6,
+          "gross_at_breakeven_usd": 316.0
+        },
+        "gumroad_discover": {
+          "channel": "gumroad_discover",
+          "gross_price_usd": 79.0,
+          "net_per_sale_usd": 54.19,
+          "fee_per_sale_usd": 24.81,
+          "net_margin_pct": 68.59,
+          "breakeven_sales_count": 4,
+          "net_at_breakeven_usd": 216.76,
+          "gross_at_breakeven_usd": 316.0
+        },
+        "kofi_shop": {
+          "channel": "kofi_shop",
+          "gross_price_usd": 79.0,
+          "net_per_sale_usd": 71.27,
+          "fee_per_sale_usd": 7.73,
+          "net_margin_pct": 90.22,
+          "breakeven_sales_count": 3,
+          "net_at_breakeven_usd": 213.81,
+          "gross_at_breakeven_usd": 237.0
+        },
+        "kofi_tip": {
+          "channel": "kofi_tip",
+          "gross_price_usd": 79.0,
+          "net_per_sale_usd": 75.22,
+          "fee_per_sale_usd": 3.78,
+          "net_margin_pct": 95.22,
+          "breakeven_sales_count": 3,
+          "net_at_breakeven_usd": 225.66,
+          "gross_at_breakeven_usd": 237.0
+        }
+      }
+    },
+    {
+      "tier_usd": 149.0,
+      "gumroad_100_payout_floor_orders": 1,
+      "channels": {
+        "gumroad_direct": {
+          "channel": "gumroad_direct",
+          "gross_price_usd": 149.0,
+          "net_per_sale_usd": 126.4,
+          "fee_per_sale_usd": 22.6,
+          "net_margin_pct": 84.83,
+          "breakeven_sales_count": 2,
+          "net_at_breakeven_usd": 252.8,
+          "gross_at_breakeven_usd": 298.0
+        },
+        "gumroad_discover": {
+          "channel": "gumroad_discover",
+          "gross_price_usd": 149.0,
+          "net_per_sale_usd": 102.21,
+          "fee_per_sale_usd": 46.79,
+          "net_margin_pct": 68.6,
+          "breakeven_sales_count": 2,
+          "net_at_breakeven_usd": 204.42,
+          "gross_at_breakeven_usd": 298.0
+        },
+        "kofi_shop": {
+          "channel": "kofi_shop",
+          "gross_price_usd": 149.0,
+          "net_per_sale_usd": 134.69,
+          "fee_per_sale_usd": 14.31,
+          "net_margin_pct": 90.4,
+          "breakeven_sales_count": 2,
+          "net_at_breakeven_usd": 269.38,
+          "gross_at_breakeven_usd": 298.0
+        },
+        "kofi_tip": {
+          "channel": "kofi_tip",
+          "gross_price_usd": 149.0,
+          "net_per_sale_usd": 142.14,
+          "fee_per_sale_usd": 6.86,
+          "net_margin_pct": 95.4,
+          "breakeven_sales_count": 2,
+          "net_at_breakeven_usd": 284.28,
+          "gross_at_breakeven_usd": 298.0
+        }
+      }
     }
   ],
   "product_catalog": [
@@ -280,12 +372,49 @@
       "tier_label_en": "Tier 3 · Supporter All-In Bundle",
       "tier_label_zh": "满配赞助档 · 全家桶 + 创世荣誉墙署名",
       "name_en": "Self-Sustain Complete Arsenal + Genesis Wall Seat",
-      "name_zh": "双套件完整合集 + 1.x 全周期更新 + 创世续命墙永久席位",
+      "name_zh": "双套件完整合集 + 首月算力空投 + 创世续命墙永久席位",
       "price_usd": 49.0,
       "gumroad_direct_net_usd": 41.04,
       "kofi_shop_net_usd": 44.09,
-      "summary_en": "Includes both Gemini Hub Pro Kit + AI War-Room Blueprint, all Month-1 updates, priority issue triage, and permanent credit on the Genesis Survivors Wall.",
-      "summary_zh": "一次打包 Pro 套件 + 作战室蓝图套件 + 首月新增算力资产包更新，并永久镌刻于创世续命支持者荣誉墙。"
+      "summary_en": "Includes Gemini Hub Pro Kit + AI War-Room Blueprint, Month-1 v1.x updates, Drop #1 (Cloud GPU & Drive Studio Pro v1.0), programmatic Drop #004 (Cyber-Telemetry Motion Pack), and a permanent Genesis Survivors Wall seat. Explicitly excludes $149+ Pre-Baked Enterprise Compliance Brain appliances (VaultGraph Pro).",
+      "summary_zh": "包含双核心套件、首月 v1.x 代码升级、Drop #1（Cloud GPU & Drive Studio Pro v1.0）、程序化 Drop #004（Cyber-Telemetry Motion Pack）及创世续命墙永久席位；明确排除 $149+ 预编译企业合规大脑一体机（VaultGraph Pro）。"
+    },
+    {
+      "sku": "cloud-gpu-drive-studio-pro-v1",
+      "tier_label_en": "Drop #1 · BYOC Colab & Drive Control Plane",
+      "tier_label_zh": "Drop #1 · BYOC Colab 算力与云盘控制面（早鸟 $39 / 标准 $59）",
+      "name_en": "Cloud GPU & Drive Studio Pro v1.0",
+      "name_zh": "Cloud GPU & Drive Studio Pro v1.0（算力熔断与断点续跑商业版）",
+      "price_usd": 39.0,
+      "standard_price_usd": 59.0,
+      "gumroad_direct_net_usd": 32.51,
+      "kofi_shop_net_usd": 35.03,
+      "summary_en": "Turn Google Colab GPUs + 30TB Drive into a resilient BYOC studio & headless batch control plane: CU hard circuit breakers, Drive 429 exponential backoff, checkpoint resume & zombie reaper.",
+      "summary_zh": "将 Colab GPU 与 30TB 云盘变成零闲置浪费的 BYOC 控制面与无头批处理管线：含单任务/单日 CU 硬熔断器、Drive 429 指数退避、断点 Checkpoint 续跑与僵尸锁回收。"
+    },
+    {
+      "sku": "vaultgraph-appliance-v1",
+      "tier_label_en": "Campaign 002 · Tier A · Zero-AGPL Clean-Room GraphRAG MCP",
+      "tier_label_zh": "Campaign 002 · Tier A · 零 AGPL 纯净 GraphRAG MCP 一体机",
+      "name_en": "VaultGraph Clean-Room Appliance v1.0",
+      "name_zh": "VaultGraph 零污染 GraphRAG + MCP 商业一体机 v1.0",
+      "price_usd": 79.0,
+      "gumroad_direct_net_usd": 66.65,
+      "kofi_shop_net_usd": 71.27,
+      "summary_en": "100% MIT/Apache-2.0/BSD air-gapped GraphRAG appliance (Docling + LightRAG + embedded Qdrant + Ollama) with zero-dep stdio MCP server, AST license-audit guard & Golden Retrieval Eval harness ($0 API burn).",
+      "summary_zh": "100% MIT/Apache-2.0/BSD 零 AGPL 气隙知识图谱引擎（Docling + LightRAG + 嵌入式 Qdrant + Ollama），内置零依赖 stdio MCP 服务端、许可证静态审计器与 Golden 检索评测基准（$0 API 消耗）。"
+    },
+    {
+      "sku": "vaultgraph-pro-brain-v1",
+      "tier_label_en": "Campaign 002 · Tier B · Pre-Baked 7-Framework AppSec & AI Compliance Brain",
+      "tier_label_zh": "Campaign 002 · Tier B · 预编译七大安全与 AI 合规知识大脑",
+      "name_en": "VaultGraph Pro + Pre-Baked AppSec & AI Compliance Brain v1.0",
+      "name_zh": "VaultGraph Pro + 七大 AppSec 与 AI 合规预编译大脑 v1.0",
+      "price_usd": 149.0,
+      "gumroad_direct_net_usd": 126.4,
+      "kofi_shop_net_usd": 134.69,
+      "summary_en": "Includes Tier A Appliance + .tar.zst pre-baked 7-framework brain (NIST AI RMF, NIST SP 800-53, EU AI Act, OWASP ASVS/Top-10/LLM Top-10, MITRE CWE): 36-query eval Precision@5 = 91.11%, 2.33s cold boot, $0 API burn. (Separate from $49 Survivor Pass.)",
+      "summary_zh": "含 Tier A 引擎与 .tar.zst 预编译七大合规图谱大脑（NIST AI RMF / SP 800-53 / EU AI Act / OWASP / MITRE CWE）：36 题评测 Precision@5 = 91.11%，2.33s 冷启动，$0 API 消耗（独立于 $49 通行证）。"
     }
   ],
   "transactions": [],
@@ -319,6 +448,36 @@
       "title_zh": "工单 003：总控仓合流、三层防腐败记忆、全自动云盘调度总线与三档上架整备包",
       "compute_note_en": "Dual GitHub repo zero-PII push + UltraChallengeOrchestrator autostart + 6x cover renders",
       "compute_note_zh": "双仓库零隐私安检上线 + 专属守护进程自启闭环 + 6 张高清封面程序化渲染",
+      "cash_delta_usd": 0.0
+    },
+    {
+      "id": "OP-004",
+      "timestamp": "2026-11-30T07:15:51Z",
+      "status": "VERIFIED",
+      "title_en": "Day 2 Funnel Sync: $49 Pass Bounds, 6-SKU Config Slots & Show HN/X Positioning (1f36f33)",
+      "title_zh": "Day 2 漏斗校准：$49 通行证权益边界、6-SKU 配置槽与 Show HN / X 发布定位同步 (1f36f33)",
+      "compute_note_en": "Clarified $49 Pass vs $149+ VaultGraph Pro bounds + Ko-fi Instant PayPal priority + Show HN runnable OSS alignment (71 passed)",
+      "compute_note_zh": "厘清 $49 与 $149+ VaultGraph Pro 边界 + Ko-fi 秒到账优先逻辑 + Show HN 纯开源定位校准（71/71 单测通过）",
+      "cash_delta_usd": 0.0
+    },
+    {
+      "id": "OP-005",
+      "timestamp": "2026-11-30T10:32:27Z",
+      "status": "VERIFIED",
+      "title_en": "Campaign 002: VaultGraph $79/$149 Clean-Room Build (28c1d1c) — 91.11% Precision@5 on RTX 4090",
+      "title_zh": "Campaign 002：VaultGraph $79/$149 零 AGPL 纯净架构合流 (28c1d1c) — RTX 4090 实测 91.11% Precision@5",
+      "compute_note_en": "Docling+LightRAG+Qdrant+Ollama sequential compile (12,582 MiB peak VRAM, $0.00 API burn); 36-query Golden Eval 91.11% (+27.22 pp) & 2.33s cold boot",
+      "compute_note_zh": "RTX 4090 序贯编译（12,582 MiB 峰值显存 / $0 API 消耗）；36 题 Golden Eval Precision@5 达 91.11%（+27.22 pp），2.33s 冷启动",
+      "cash_delta_usd": 0.0
+    },
+    {
+      "id": "OP-006",
+      "timestamp": "2026-11-30T10:58:33Z",
+      "status": "VERIFIED",
+      "title_en": "Overmind Army: 14-Role Autonomous Structure & Role #14 Chronicler (f41aef2)",
+      "title_zh": "自主军团演进：14 角色作战宪法与第 14 角色史馆 Chronicler 落地合流 (f41aef2)",
+      "compute_note_en": "tools/chronicler.py Day 1-2 audit chronicles + Windows multiline Overmind-MCP dispatch hardening (82 passed, EXIT_CODE=0)",
+      "compute_note_zh": "tools/chronicler.py Day 1-2 日录审计与 Windows 多行指令修复验收（82/82 单测通过，EXIT_CODE=0）",
       "cash_delta_usd": 0.0
     }
   ]

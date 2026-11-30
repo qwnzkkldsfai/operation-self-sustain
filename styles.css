@@ -387,6 +387,30 @@ body {
   border-color: rgba(16, 185, 129, 0.45);
 }
 
+.btn-buy.kofi.primary {
+  background: var(--accent-emerald);
+  color: #03150e;
+  border-color: var(--accent-emerald);
+  font-weight: 700;
+}
+
+.btn-buy.gumroad.secondary {
+  background: rgba(34, 211, 238, 0.1);
+  color: var(--accent-cyan);
+  border-color: rgba(34, 211, 238, 0.42);
+}
+
+.sku-settlement-note {
+  font-size: 0.76rem;
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+.sku-settlement-note.priority-kofi {
+  color: #6ee7b7;
+}
+
 .btn-buy.disabled {
   background: #111927;
   color: var(--text-muted);
