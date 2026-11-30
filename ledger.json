@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "challenge_name": "Operation Self-Sustain: 29 Days to Earn Back US$199.99",
-  "updated_at": "2026-11-30T13:28:48Z",
+  "updated_at": "2026-11-30T18:05:46Z",
   "challenge_window": {
     "start_utc": "2026-11-29T00:00:00Z",
     "renewal_execution_utc": "2026-12-28T00:00:00Z",
@@ -11,7 +11,7 @@
   "balances": {
     "target_net_usd": 199.99,
     "settled_net_usd": 0.66,
-    "pending_net_usd": 0,
+    "pending_net_usd": 0.0,
     "total_net_earned_usd": 0.66,
     "gross_revenue_usd": 1.0,
     "platform_and_payout_fees_usd": 0.34,
@@ -499,6 +499,16 @@
       "title_zh": "第 14 角色史馆 v2 上线与全量对抗审查缺陷清零 (e9ebe13 / 55f9b03)",
       "compute_note_en": "SQLite WAL + locked HTML v1.0.0 cards + vaultgraph-core equal top_k=2 eval & 95/95 pytest (EXIT_CODE=0)",
       "compute_note_zh": "史馆 SQLite WAL 趋势库 + 锁版图文简报 + vaultgraph-core 公平评测修复与 95/95 单测通过 (EXIT_CODE=0)",
+      "cash_delta_usd": 0.0
+    },
+    {
+      "id": "OP-008",
+      "timestamp": "2026-11-30T17:15:17Z",
+      "status": "VERIFIED",
+      "title_en": "Official MCP Registry Active (io.github.qwnzkkldsfai/vaultgraph-core v0.1.1) & Pulse Hardening (8ff7cee)",
+      "title_zh": "官方 MCP Registry 正式激活 (io.github.qwnzkkldsfai/vaultgraph-core v0.1.1) 与 Pulse 加固合流 (8ff7cee)",
+      "compute_note_en": "Official MCP Registry io.github.qwnzkkldsfai/vaultgraph-core v0.1.1 status=active + Glama badge, Drive-root TICKET_ whitelist & 12-link sync",
+      "compute_note_zh": "Official MCP Registry io.github.qwnzkkldsfai/vaultgraph-core v0.1.1 status=active 激活上线 + Glama 徽章、Drive 根目录白名单与 12 链接同步",
       "cash_delta_usd": 0.0
     }
   ]

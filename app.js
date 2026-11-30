@@ -3,6 +3,8 @@
 
   const CFG = window.SURVIVAL_CONFIG || {};
   const DEADLINE_MS = Date.parse(CFG.renewalDeadlineUtc || "2026-12-28T00:00:00Z");
+  const UVX_QUICKSTART_CMD = "uvx --from git+https://github.com/qwnzkkldsfai/vaultgraph-core vaultgraph self-check";
+  let copyResetTimer = null;
 
   const I18N = {
     en: {
@@ -21,7 +23,21 @@
       countdownHeading: "COUNTDOWN TO RENEWAL EXECUTION (2026-12-28 00:00 UTC)",
       units: ["DAYS", "HOURS", "MINS", "SECS"],
       cutoffBanner:
-        "Settlement Priority Alert: Ko-fi settles instantly to PayPal USD ($0 floor, 0-day hold) and is prioritized once live. Gumroad carries a 7-day hold, Friday $100 payout floor, and 1-3 week new-account first-payout review (Dec 18 hard cutoff).",
+        "Settlement Priority Active: All 6 SKUs prioritize Ko-fi Instant PayPal USD ($0 floor, 0-day hold). Gumroad carries a 7-day hold, Friday $100 payout floor, and 1-3 week new-account first-payout review (Dec 18 hard cutoff).",
+      mcpRegistryBadge: "Official MCP Registry: io.github.qwnzkkldsfai/vaultgraph-core · v0.1.1 (active)",
+      uvxQuickstartTitle: "VaultGraph Core (MIT) · 1-Line Zero-Setup Quickstart",
+      uvxQuickstartMeta:
+        "Sample Golden Eval: +50.00 pp Coverage@2 in <1s at $0 API spend (Full 36-query Pro/Bundle benchmark: 91.11% Precision@5).",
+      uvxMetricPills: [
+        "+50.00 pp Coverage@2 (sample)",
+        "<1s runtime",
+        "$0 API spend",
+        "Official MCP Registry v0.1.1 (active)"
+      ],
+      uvxCopyBtn: "Copy Command",
+      uvxCopiedBtn: "Copied ✓",
+      uvxCopiedStatus: "Copied to clipboard",
+      uvxCopyFailedStatus: "Select & copy command manually",
       secArsenalTitle: "⚡ 6-SKU Survival Arsenal & Drops (Ko-fi Instant PayPal Priority + Gumroad)",
       secArsenalTitleFmt: (n) => `⚡ ${n}-SKU Survival Arsenal & Drops (Ko-fi Instant PayPal Priority + Gumroad)`,
       secOpsTitle: "🛰️ Transparent Compute, Audit & Revenue Log",
@@ -59,7 +75,21 @@
       countdownHeading: "距离续订扣款执行倒计时 (2026-12-28 00:00 UTC)",
       units: ["天", "时", "分", "秒"],
       cutoffBanner:
-        "资金结算优先级预警：Ko-fi 通过 PayPal 美元实时秒到账（$0 门槛、0 天冻结期），链接生效后默认优先主推；Gumroad 存在 7 天冻结期 + 周五满 $100 打款门槛 + 新账号首笔 1-3 周风控复核（12 月 18 日后下单无法在续订前入账）。",
+        "资金结算优先级（已全系激活）：全系 6 个 SKU 已优先主推 Ko-fi PayPal 美元实时秒到账（$0 门槛、0 天冻结期）；Gumroad 存在 7 天冻结期 + 周五满 $100 打款门槛 + 新账号首笔 1-3 周风控复核（12 月 18 日后下单无法在续订前入账）。",
+      mcpRegistryBadge: "官方 MCP Registry 已激活: io.github.qwnzkkldsfai/vaultgraph-core · v0.1.1 (active)",
+      uvxQuickstartTitle: "VaultGraph Core (MIT) · 零配置一行极速体验",
+      uvxQuickstartMeta:
+        "Sample 评测基准：+50.00 pp Coverage@2 · <1s · $0 API 消耗（完整 36 题 Pro/全家桶基准：91.11% Precision@5）。",
+      uvxMetricPills: [
+        "样本集 +50.00 pp Coverage@2",
+        "<1s 极速完成",
+        "$0 API 零费用",
+        "官方 MCP Registry v0.1.1 (active)"
+      ],
+      uvxCopyBtn: "复制命令",
+      uvxCopiedBtn: "已复制 ✓",
+      uvxCopiedStatus: "已复制到剪贴板",
+      uvxCopyFailedStatus: "请手动选中命令复制",
       secArsenalTitle: "⚡ 6-SKU 全系自救武器库与算力空投矩阵（Ko-fi 美元秒到账优先 + Gumroad）",
       secArsenalTitleFmt: (n) => `⚡ ${n}-SKU 全系自救武器库与算力空投矩阵（Ko-fi 美元秒到账优先 + Gumroad）`,
       secOpsTitle: "🛰️ 透明算力消耗、工单验收与净收支日志",
@@ -218,6 +248,101 @@
     ctaStack.append(gdBtn, kofiBtn);
   }
 
+  function renderUvxQuickstart(t) {
+    const badgeEl = el("mcpRegistryBadge");
+    if (badgeEl) {
+      badgeEl.textContent = t.mcpRegistryBadge;
+    }
+    const titleEl = el("uvxQuickstartTitle");
+    if (titleEl) {
+      titleEl.textContent = t.uvxQuickstartTitle;
+    }
+    const metaEl = el("uvxQuickstartMeta");
+    if (metaEl) {
+      metaEl.textContent = t.uvxQuickstartMeta;
+    }
+    const cmdEl = el("uvxCommandCode");
+    if (cmdEl) {
+      cmdEl.textContent = UVX_QUICKSTART_CMD;
+    }
+    const copyBtn = el("uvxCopyBtn");
+    if (copyBtn && copyBtn.dataset.copied !== "true") {
+      copyBtn.textContent = t.uvxCopyBtn;
+      copyBtn.setAttribute("aria-label", t.uvxCopyBtn);
+    }
+    const pillsEl = el("uvxMetricPills");
+    if (pillsEl) {
+      pillsEl.replaceChildren();
+      (t.uvxMetricPills || []).forEach(function (label) {
+        const pill = document.createElement("span");
+        pill.className = "metric-pill";
+        pill.textContent = label;
+        pillsEl.appendChild(pill);
+      });
+    }
+  }
+
+  async function copyUvxCommand() {
+    const t = I18N[currentLang];
+    const copyBtn = el("uvxCopyBtn");
+    const statusEl = el("uvxCopyStatus");
+    let copied = false;
+
+    try {
+      if (typeof navigator !== "undefined" && navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+        await navigator.clipboard.writeText(UVX_QUICKSTART_CMD);
+        copied = true;
+      }
+    } catch (_err) {
+      copied = false;
+    }
+
+    if (!copied && typeof document.execCommand === "function" && document.body) {
+      try {
+        const ta = document.createElement("textarea");
+        ta.value = UVX_QUICKSTART_CMD;
+        ta.setAttribute("readonly", "readonly");
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        if (typeof ta.select === "function") {
+          ta.select();
+        }
+        copied = Boolean(document.execCommand("copy"));
+        document.body.removeChild(ta);
+      } catch (_err) {
+        copied = false;
+      }
+    }
+
+    if (copied) {
+      if (copyBtn) {
+        copyBtn.dataset.copied = "true";
+        copyBtn.textContent = t.uvxCopiedBtn;
+      }
+      if (statusEl) {
+        statusEl.textContent = t.uvxCopiedStatus;
+      }
+      if (typeof setTimeout === "function") {
+        if (copyResetTimer && typeof clearTimeout === "function") {
+          clearTimeout(copyResetTimer);
+        }
+        copyResetTimer = setTimeout(function () {
+          const latestT = I18N[currentLang];
+          if (copyBtn) {
+            copyBtn.dataset.copied = "false";
+            copyBtn.textContent = latestT.uvxCopyBtn;
+          }
+          if (statusEl) {
+            statusEl.textContent = "";
+          }
+        }, 2000);
+      }
+    } else if (statusEl) {
+      statusEl.textContent = t.uvxCopyFailedStatus;
+    }
+  }
+
   function render() {
     if (!ledgerData || typeof ledgerData !== "object" || Array.isArray(ledgerData)) {
       ledgerData = FALLBACK_LEDGER;
@@ -240,6 +365,7 @@
     el("unitMins").textContent = t.units[2];
     el("unitSecs").textContent = t.units[3];
     el("cutoffBanner").textContent = t.cutoffBanner;
+    renderUvxQuickstart(t);
     const catalogCount = Array.isArray(ledgerData.product_catalog) && ledgerData.product_catalog.length
       ? ledgerData.product_catalog.length
       : 6;
@@ -458,8 +584,23 @@
   el("langToggle").addEventListener("click", function () {
     currentLang = currentLang === "en" ? "zh" : "en";
     safeSetStorage("survival_lang", currentLang);
+    const statusEl = el("uvxCopyStatus");
+    if (statusEl) {
+      statusEl.textContent = "";
+    }
+    const copyBtn = el("uvxCopyBtn");
+    if (copyBtn) {
+      copyBtn.dataset.copied = "false";
+    }
     render();
   });
+
+  const uvxCopyBtnEl = el("uvxCopyBtn");
+  if (uvxCopyBtnEl) {
+    uvxCopyBtnEl.addEventListener("click", function () {
+      copyUvxCommand();
+    });
+  }
 
   updateClock();
   setInterval(updateClock, 1000);

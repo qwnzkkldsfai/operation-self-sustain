@@ -1,8 +1,8 @@
 /**
- * Storefront & Tip Link Configuration for "29 Days to Survive" Dashboard.
- * Gumroad storefront and 3-tier checkout URLs are configured below;
- * Drop #1 and VaultGraph slots are pre-wired for zero-HTML-edit ACTIVATE_LINKS.md activation.
- * Once Ko-fi URLs are populated, app.js automatically prioritizes Ko-fi Instant PayPal USD.
+ * Live 12-Link Storefront & Tip Configuration for "29 Days to Survive" Dashboard.
+ * All 6 SKUs (6 Ko-fi Shop + 6 Gumroad Direct checkout URLs) and both MIT repositories
+ * (Gemini_Hub + VaultGraph Core on Official MCP Registry v0.1.1) are active below.
+ * With prioritizeKofiWhenAvailable enabled, app.js prioritizes Ko-fi Instant PayPal USD first.
  */
 window.SURVIVAL_CONFIG = {
   defaultLang: "en",
