@@ -24,7 +24,7 @@
       units: ["DAYS", "HOURS", "MINS", "SECS"],
       cutoffBanner:
         "Settlement Priority Active: All 6 SKUs prioritize Ko-fi Instant PayPal USD ($0 floor, 0-day hold). Gumroad carries a 7-day hold, Friday $100 payout floor, and 1-3 week new-account first-payout review (Dec 18 hard cutoff).",
-      mcpRegistryBadge: "Official MCP Registry: io.github.qwnzkkldsfai/vaultgraph-core · v0.1.2 (mcpb + oci)",
+      mcpRegistryBadge: "Official MCP Registry: io.github.qwnzkkldsfai/vaultgraph-core · v0.1.4 (mcpb + oci)",
       uvxQuickstartTitle: "VaultGraph Core (MIT) · 1-Line Zero-Setup Quickstart",
       uvxQuickstartMeta:
         "Sample Golden Eval: +50.00 pp Coverage@2 in <1s at $0 API spend (Full 36-query Pro/Bundle benchmark: 91.11% Precision@5).",
@@ -32,12 +32,27 @@
         "+50.00 pp Coverage@2 (sample)",
         "<1s runtime",
         "$0 API spend",
-        "Official MCP Registry v0.1.2 (mcpb + oci)"
+        "Official MCP Registry v0.1.4 (mcpb + oci)"
       ],
       uvxCopyBtn: "Copy Command",
       uvxCopiedBtn: "Copied ✓",
       uvxCopiedStatus: "Copied to clipboard",
       uvxCopyFailedStatus: "Select & copy command manually",
+      dfyBadge: "ORDER #013 ACTIVE · DONE-FOR-YOU KO-FI COMMISSIONS ($0 HOLD · INSTANT PAYPAL USD)",
+      dfyTitle: "⚡ Proof-First Compute Deliverables & Bespoke Automation Sprints",
+      dfyMeta:
+        "Live RTX 4090 Qwen2.5-7B Showcase (n=20 multi-hop extraction, $0.00 API): Exact Match 0.00% -> 85.00% (+85.00 pp) · Strict JSON & Citation Recall 0.00% -> 100.00% (+100.00 pp). First 10% live proof delivered before full kickoff.",
+      dfyCard1Tier: "$79 ($71.27 NET) · $149 ENTERPRISE",
+      dfyCard1Title: "Clean-Room PDF/Docs -> JSONL & Offline RAG",
+      dfyCard1Desc: "Zero-AGPL Docling/pdfplumber extraction + embedded Qdrant/Graph snapshot + 30-query Precision@5 eval report.",
+      dfyCard2Tier: "$99 (<=8B · $89.39 NET) · $179 (14B+)",
+      dfyCard2Title: "Domain LoRA / QLoRA + GGUF + Eval Harness",
+      dfyCard2Desc: "Finished SafeTensors adapters, Q4_K_M GGUF, Ollama Modelfile & strict JSON schema before/after benchmark.",
+      dfyCard3Tier: "$79 AUDIT / PR · $149 CUSTOM MCP",
+      dfyCard3Title: "Custom MCP Server / Security Audit + Fix PR",
+      dfyCard3Desc: "Official MCP Registry compliant stdio/OCI server or mcpguard-core v0.1.2 rug-pull hardening + SARIF + pytest PR.",
+      dfyCtaBtn: "Open Ko-fi Commissions (0-Day PayPal Hold) ↗",
+      dfyMcpGuardLink: "MIT Security: mcpguard-core v0.1.2 ↗",
       secArsenalTitle: "⚡ 6-SKU Survival Arsenal & Drops (Ko-fi Instant PayPal Priority + Gumroad)",
       secArsenalTitleFmt: (n) => `⚡ ${n}-SKU Survival Arsenal & Drops (Ko-fi Instant PayPal Priority + Gumroad)`,
       secOpsTitle: "🛰️ Transparent Compute, Audit & Revenue Log",
@@ -76,7 +91,7 @@
       units: ["天", "时", "分", "秒"],
       cutoffBanner:
         "资金结算优先级（已全系激活）：全系 6 个 SKU 已优先主推 Ko-fi PayPal 美元实时秒到账（$0 门槛、0 天冻结期）；Gumroad 存在 7 天冻结期 + 周五满 $100 打款门槛 + 新账号首笔 1-3 周风控复核（12 月 18 日后下单无法在续订前入账）。",
-      mcpRegistryBadge: "官方 MCP Registry 已激活: io.github.qwnzkkldsfai/vaultgraph-core · v0.1.2 (mcpb + oci)",
+      mcpRegistryBadge: "官方 MCP Registry 已激活: io.github.qwnzkkldsfai/vaultgraph-core · v0.1.4 (mcpb + oci)",
       uvxQuickstartTitle: "VaultGraph Core (MIT) · 零配置一行极速体验",
       uvxQuickstartMeta:
         "Sample 评测基准：+50.00 pp Coverage@2 · <1s · $0 API 消耗（完整 36 题 Pro/全家桶基准：91.11% Precision@5）。",
@@ -84,12 +99,27 @@
         "样本集 +50.00 pp Coverage@2",
         "<1s 极速完成",
         "$0 API 零费用",
-        "官方 MCP Registry v0.1.2 (mcpb + oci)"
+        "官方 MCP Registry v0.1.4 (mcpb + oci)"
       ],
       uvxCopyBtn: "复制命令",
       uvxCopiedBtn: "已复制 ✓",
       uvxCopiedStatus: "已复制到剪贴板",
       uvxCopyFailedStatus: "请手动选中命令复制",
+      dfyBadge: "军令 #013 激活 · Ko-fi Commissions 算力与定制成品交付（0 天冻结 · PayPal 秒到账）",
+      dfyTitle: "⚡ 先验 Demo 再下单：成品交付工坊与驻场级自动化定制",
+      dfyMeta:
+        "RTX 4090 Qwen2.5-7B 实测基准（20 题多跳结构化抽取，$0.00 API）：Exact Match 0.00% -> 85.00% (+85.00 pp) · 严格 JSON 与引文召回 0.00% -> 100.00% (+100.00 pp)。全系交付 finished artifacts（不转租算力账号），支持首 10% 免费验证后再排期。",
+      dfyCard1Tier: "$79 ($71.27 净入) · $149 企业级",
+      dfyCard1Title: "零 AGPL 杂乱文档清洗 -> JSONL 与离线 RAG",
+      dfyCard1Desc: "Docling/pdfplumber 表格提取 + 内嵌 Qdrant/Graph 快照 + 30 题 Precision@5 评测报告。",
+      dfyCard2Tier: "$99 (<=8B · $89.39 净入) · $179 (14B+)",
+      dfyCard2Title: "垂直领域 LoRA / QLoRA 微调 + GGUF + 评测套件",
+      dfyCard2Desc: "交付 SafeTensors 权重、Q4_K_M GGUF 量化模型、Modelfile 及微调前后严格 JSON 对比报表。",
+      dfyCard3Tier: "$79 加固审计 PR · $149 定制 MCP",
+      dfyCard3Title: "定制 MCP Server / 安全抗投毒审计与修复 PR",
+      dfyCard3Desc: "合规上架级 stdio/OCI Server 或基于 mcpguard-core v0.1.2 的投毒加固与 SARIF/pytest PR。",
+      dfyCtaBtn: "前往 Ko-fi Commissions 委托定制（PayPal 0 天秒结算）↗",
+      dfyMcpGuardLink: "MIT 安全守门员: mcpguard-core v0.1.2 ↗",
       secArsenalTitle: "⚡ 6-SKU 全系自救武器库与算力空投矩阵（Ko-fi 美元秒到账优先 + Gumroad）",
       secArsenalTitleFmt: (n) => `⚡ ${n}-SKU 全系自救武器库与算力空投矩阵（Ko-fi 美元秒到账优先 + Gumroad）`,
       secOpsTitle: "🛰️ 透明算力消耗、工单验收与净收支日志",
@@ -393,6 +423,28 @@
     el("unitSecs").textContent = t.units[3];
     el("cutoffBanner").textContent = t.cutoffBanner;
     renderUvxQuickstart(t);
+    const dfyMap = [
+      ["dfyBadge", t.dfyBadge],
+      ["dfyTitle", t.dfyTitle],
+      ["dfyMeta", t.dfyMeta],
+      ["dfyCard1Tier", t.dfyCard1Tier],
+      ["dfyCard1Title", t.dfyCard1Title],
+      ["dfyCard1Desc", t.dfyCard1Desc],
+      ["dfyCard2Tier", t.dfyCard2Tier],
+      ["dfyCard2Title", t.dfyCard2Title],
+      ["dfyCard2Desc", t.dfyCard2Desc],
+      ["dfyCard3Tier", t.dfyCard3Tier],
+      ["dfyCard3Title", t.dfyCard3Title],
+      ["dfyCard3Desc", t.dfyCard3Desc],
+      ["dfyCtaBtn", t.dfyCtaBtn],
+      ["dfyMcpGuardLink", t.dfyMcpGuardLink]
+    ];
+    dfyMap.forEach(function (pair) {
+      const node = el(pair[0]);
+      if (node && pair[1]) {
+        node.textContent = pair[1];
+      }
+    });
     const catalogCount = Array.isArray(ledgerData.product_catalog) && ledgerData.product_catalog.length
       ? ledgerData.product_catalog.length
       : 6;
@@ -418,6 +470,14 @@
     wireSafeExternalLink(
       "vaultgraphRepoLink",
       (CFG.links && CFG.links.vaultgraphRepo !== undefined) ? CFG.links.vaultgraphRepo : CFG.vaultgraphRepo
+    );
+    wireSafeExternalLink(
+      "dfyCtaBtn",
+      (CFG.links && CFG.links.kofiCommissions !== undefined) ? CFG.links.kofiCommissions : "https://ko-fi.com/operation_self_sustain/commissions"
+    );
+    wireSafeExternalLink(
+      "dfyMcpGuardLink",
+      (CFG.links && CFG.links.mcpguardRepo !== undefined) ? CFG.links.mcpguardRepo : "https://github.com/qwnzkkldsfai/mcpguard-core"
     );
     el("tipTopBtn").title = notes.kofiTooltip;
     if (CFG.links && CFG.links.survivalTip5 && isLiveUrl(CFG.links.survivalTip5.kofi)) {

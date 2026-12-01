@@ -1,7 +1,7 @@
 /**
  * Live 12-Link Storefront & Tip Configuration for "29 Days to Survive" Dashboard.
- * All 6 SKUs (6 Ko-fi Shop + 6 Gumroad Direct checkout URLs) and both MIT repositories
- * (Gemini_Hub + VaultGraph Core on Official MCP Registry v0.1.1) are active below.
+ * All 6 SKUs (6 Ko-fi Shop + 6 Gumroad Direct checkout URLs), Done-For-You Ko-fi Commissions,
+ * and open-core MIT repositories (Gemini_Hub v0.1.2 + VaultGraph Core v0.1.4 + mcpguard-core v0.1.2 on Official MCP Registry) are active below.
  * With prioritizeKofiWhenAvailable enabled, app.js prioritizes Ko-fi Instant PayPal USD first.
  */
 window.SURVIVAL_CONFIG = {
@@ -54,7 +54,9 @@ window.SURVIVAL_CONFIG = {
     survivalTip5: {
       kofi: "https://ko-fi.com/operation_self_sustain"
     },
+    kofiCommissions: "https://ko-fi.com/operation_self_sustain/commissions",
     openSourceRepo: "https://github.com/qwnzkkldsfai/Gemini_Hub",
-    vaultgraphRepo: "https://github.com/qwnzkkldsfai/vaultgraph-core"
+    vaultgraphRepo: "https://github.com/qwnzkkldsfai/vaultgraph-core",
+    mcpguardRepo: "https://github.com/qwnzkkldsfai/mcpguard-core"
   }
 };

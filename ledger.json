@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "challenge_name": "Operation Self-Sustain: 29 Days to Earn Back US$199.99",
-  "updated_at": "2026-12-01T01:56:00Z",
+  "updated_at": "2026-12-01T05:12:00Z",
   "challenge_window": {
     "start_utc": "2026-11-29T00:00:00Z",
     "renewal_execution_utc": "2026-12-28T00:00:00Z",
@@ -539,6 +539,16 @@
       "title_zh": "Stage-2 开源引擎首发：mcpguard-core v0.1.0 (MIT) 上线 GitHub 与官方 MCP Registry",
       "compute_note_en": "3-round Rule 12 adversarial audit cleared (7/7 pytest, ruff=0); Official MCP Registry io.github.qwnzkkldsfai/mcpguard-core v0.1.0 active (mcpb+oci); 9/9 sample red-team probes (0% FP, $0 API burn) laying $99/$149 Appliance funnel",
       "compute_note_zh": "通过 3 轮 Rule 12 独立对抗审查（7/7 单测、ruff 零警告）；官方 MCP Registry 激活 io.github.qwnzkkldsfai/mcpguard-core v0.1.0（mcpb+oci）；9/9 红队样本拦截（0% 误报，$0 API）",
+      "cash_delta_usd": 0.0
+    },
+    {
+      "id": "OP-012",
+      "timestamp": "2026-12-01T05:12:00Z",
+      "status": "VERIFIED",
+      "title_en": "Order #013 Pivot: Active Sniper Wave-2 PoCs (poc8-11), RTX 4090 85%/100% Showcase, $0 Lead Magnet & OSS v0.1.4/v0.1.2",
+      "title_zh": "军令 #013 主动出击转型：Wave-2 四连 PoC (poc8-11)、4090 实测 85%/100% 基准、$0 引流包与三大开源仓升级",
+      "compute_note_en": "Wave-2 PoCs poc8-11 + poc1-7 + RTX 4090 Qwen2.5-7B showcase (Exact Match 0->85%, Strict JSON/Citation 0->100%, $0 API, 54/54 pytest, 0 AGPL); VaultGraph_MCPGuard_Free_Eval_Pack_v1.0.0.zip audit_gate PASS; Gemini_Hub v0.1.2 PyPI OIDC + vaultgraph-core v0.1.4 + mcpguard-core v0.1.2 live on Official MCP Registry (HTTP 200)",
+      "compute_note_zh": "交付 poc8-11 与 Wave-1 全 Visual Demo + RTX 4090 Qwen2.5-7B 实测基准（Exact Match 0->85% / 严格 JSON 与引文 0->100%，$0 API，54/54 单测通过，零 AGPL）；通过 audit_gate 打包 $0 免费评测引流包；Gemini_Hub v0.1.2 PyPI OIDC 工作流与 vaultgraph-core v0.1.4 / mcpguard-core v0.1.2 官方 MCP Registry 全部 200 激活",
       "cash_delta_usd": 0.0
     }
   ]

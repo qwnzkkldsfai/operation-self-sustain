@@ -939,9 +939,59 @@ footer {
   border-top: 1px solid var(--border-dim);
 }
 
+.commissions-panel {
+  margin-bottom: 24px;
+  border-color: rgba(16, 185, 129, 0.45);
+}
+
+.registry-badge.emerald {
+  background: rgba(16, 185, 129, 0.14);
+  border-color: rgba(16, 185, 129, 0.45);
+  color: #6ee7b7;
+}
+
+.commissions-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.commission-card {
+  background: #090f1b;
+  border: 1px solid var(--border-dim);
+  border-radius: 10px;
+  padding: 14px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.commission-title {
+  font-size: 0.98rem;
+  font-weight: 700;
+  margin: 4px 0 8px;
+}
+
+.commission-desc {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  line-height: 1.45;
+}
+
+.commissions-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-dim);
+}
+
 @media (max-width: 900px) {
   .flagship-hero-strip,
-  .compare-grid {
+  .compare-grid,
+  .commissions-grid {
     grid-template-columns: 1fr;
   }
 }
