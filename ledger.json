@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "challenge_name": "Operation Self-Sustain: 29-Day Public Engineering Studio Challenge",
-  "updated_at": "2026-12-01T08:05:00Z",
+  "updated_at": "2026-12-01T08:15:00Z",
   "challenge_window": {
     "start_utc": "2026-11-29T00:00:00Z",
     "renewal_execution_utc": "2026-12-28T00:00:00Z"
@@ -112,8 +112,8 @@
       "url": "https://qwnzkkldsfai.github.io/operation-self-sustain/demos/",
       "title_en": "Client Proof Gallery (/demos/) & Reproducible Technical Guides (/guides/) Live",
       "title_zh": "可复现实测视频案例库 (/demos/) 与工程白皮书 (/guides/) 公开上线",
-      "note_en": "Hosted playable H.264 demos (RTX 4090 strict-JSON Qwen2.5-7B 85%/100%, 9:16 60fps media pipelines, KDP spread splitting, zero-AGPL RAG).",
-      "note_zh": "涵盖本地 RTX 4090 严格 JSON 评测（85%/100%）、60fps 竖屏视频与双音轨制作、KDP 分页与离线 GraphRAG 案例。"
+      "note_en": "Hosted playable H.264 demos (RTX 4090 Qwen2.5-7B 85%/100% & 98.81% catalog RAG, 9:16 60fps dual-stem video, hook-cadence analyzer, KDP spread split, zero-AGPL RAG).",
+      "note_zh": "涵盖本地 RTX 4090 严格 JSON（85%/100% 与 98.81% 商品库防幻觉 RAG）、60fps 竖屏双音轨视频、剪辑节奏诊断、KDP 分页与离线 GraphRAG 案例。"
     }
   ]
 }
