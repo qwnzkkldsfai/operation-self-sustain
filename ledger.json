@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "challenge_name": "Operation Self-Sustain: 29 Days to Earn Back US$199.99",
-  "updated_at": "2026-11-30T18:34:08Z",
+  "updated_at": "2026-12-01T01:15:00Z",
   "challenge_window": {
     "start_utc": "2026-11-29T00:00:00Z",
     "renewal_execution_utc": "2026-12-28T00:00:00Z",
@@ -519,6 +519,16 @@
       "title_zh": "发布前 Coverage@2 剧本、uvx 极速体验入口与 Pulse P2-2 防护合流 (d06eae0)",
       "compute_note_en": "Official MCP Registry v0.1.1 + uvx quickstart CTA on live dashboard, Coverage@2 (+50.00 pp) playbooks & Pulse P2-2 Drive-root/is_dir guards (98 passed)",
       "compute_note_zh": "看板上线 Official MCP Registry v0.1.1 + uvx 一行体验入口、Coverage@2 (+50.00 pp) 剧本对齐与 Pulse P2-2 Drive 根目录/is_dir 守卫验收（98 passed）",
+      "cash_delta_usd": 0.0
+    },
+    {
+      "id": "OP-010",
+      "timestamp": "2026-12-01T01:15:00Z",
+      "status": "VERIFIED",
+      "title_en": "Order #011: Role #15 Trajectory, Gemini_Hub v0.1.1 & VaultGraph v0.1.2 MCP Registries + Interactive Sandbox",
+      "title_zh": "战时军令 #011：第 15 角色巡航参谋上线、双仓登陆官方 MCP Registry 与交互式沙盒发布",
+      "compute_note_en": "vaultgraph-core v0.1.2 (mcpb+oci) & gemini-hub v0.1.1 (oci) active on Official MCP Registry (HTTP 200); Role #15 + H1/H2/H3 20-turn handoff merged (112/112, EXIT_CODE=0); browser Graph+RRF & zero-AGPL scanner shipped",
+      "compute_note_zh": "vaultgraph-core v0.1.2 (mcpb+oci) 与 gemini-hub v0.1.1 (oci) 双双上线 Official MCP Registry（200 激活）；第 15 角色与 20 轮零失忆交接全量过检（112/112，EXIT_CODE=0）；前端双层沙盒与 SEO 上线",
       "cash_delta_usd": 0.0
     }
   ]
