@@ -115,7 +115,7 @@
       dfyBadge: "按单交付定制工程与 AI 算力服务 · KO-FI 商店与 COMMISSIONS 全双开",
       dfyTitle: "⚡ 先验实测案例再合作：成品交付工坊与自动化定制",
       dfyMeta:
-        "RTX 4090 Qwen2.5-7B 实测基准（0.00% -> 85.00% Exact Match / 100% 引文召回，$0 API）配套 16 个可播放实测演示（n8n HMAC/DLQ、双流 XMEML 竖屏短视频、浅色极简像素封面与溯源信息图）。现已全面开放 Ko-fi Commissions 定制接单（$79+ MCP 审计 / $79+ PDF->RAG / $99+ 垂直 LoRA 微调）、Ko-fi 即时商店、$79 Tier A 及 Gumroad（$0+ 免费评测合集）。",
+        "RTX 4090 Qwen2.5-7B 实测基准（0.00% -> 85.00% Exact Match / 100% 引文召回，$0 API）配套 16 个可播放实测演示（n8n HMAC/DLQ、双流 XMEML 竖屏短视频、浅色极简像素封面与溯源信息图）。现已全面开放 Ko-fi Commissions 定制接单（$79+ MCP 审计 / $79+ PDF->RAG / $99+ 垂直 LoRA 微调）、Ko-fi 即时商店、$79 Tier A、Ko-fi 打赏主页及 Gumroad（$0+ 免费评测合集）。",
       dfyCard1Tier: "$79 起步版 · $149 企业级",
       dfyCard1Title: "零 AGPL 杂乱文档清洗 -> JSONL 与离线 RAG",
       dfyCard1Desc: "Docling/pdfplumber 表格提取 + 内嵌 Qdrant/Graph 快照 + 30 题 Precision@5 评测报告。",
@@ -158,7 +158,7 @@
   };
 
   const FALLBACK_LEDGER = {
-    updated_at: "2026-12-01T23:40:00Z",
+    updated_at: "2026-12-01T23:50:00Z",
     balances: {
       target_net_usd: 199.99,
       settled_net_usd: 0.66,
