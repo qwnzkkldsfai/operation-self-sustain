@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://qwnzkkldsfai.github.io/operation-self-sustain/sitemap.xml
