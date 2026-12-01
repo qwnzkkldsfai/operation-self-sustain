@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "challenge_name": "Operation Self-Sustain: 29-Day Public Engineering Studio Challenge",
-  "updated_at": "2026-12-01T08:15:00Z",
+  "updated_at": "2026-12-01T14:30:00Z",
   "challenge_window": {
     "start_utc": "2026-11-29T00:00:00Z",
     "renewal_execution_utc": "2026-12-28T00:00:00Z"
@@ -107,13 +107,22 @@
       "note_zh": "MCP 工具投毒扫描与 SHA-256 防投毒锁（9/9 红队样本拦截，0 误报），官方 Registry 与 Glama 徽章均已在线。"
     },
     {
-      "tag": "Case Studies & Guides",
+      "tag": "16 Live Client Demos",
       "date": "2026-12-01",
       "url": "https://qwnzkkldsfai.github.io/operation-self-sustain/demos/",
-      "title_en": "Client Proof Gallery (/demos/) & Reproducible Technical Guides (/guides/) Live",
-      "title_zh": "可复现实测视频案例库 (/demos/) 与工程白皮书 (/guides/) 公开上线",
-      "note_en": "Hosted playable H.264 demos (RTX 4090 Qwen2.5-7B 85%/100% & 98.81% catalog RAG, 9:16 60fps dual-stem video, hook-cadence analyzer, KDP spread split, zero-AGPL RAG).",
-      "note_zh": "涵盖本地 RTX 4090 严格 JSON（85%/100% 与 98.81% 商品库防幻觉 RAG）、60fps 竖屏双音轨视频、剪辑节奏诊断、KDP 分页与离线 GraphRAG 案例。"
+      "title_en": "16 Playable Engineering & Creative Automation Reels (/demos/)",
+      "title_zh": "16 个可播放工程与内容自动化实测案例库 (/demos/)",
+      "note_en": "Live H.264 demos (#poc1..#poc18): n8n HMAC/DLQ (#poc15) & Gumroad->Airtable (#poc4), dual-stream XMEML Shorts (#poc16), light-mode pixel thumbnails (#poc17), fact-cited 4:5 carousels (#poc18), RTX 4090 Qwen2.5-7B (85%/100% & 98.81% RAG), and 0-AGPL GraphRAG.",
+      "note_zh": "涵盖 16 组 H.264 实录演示（#poc1..#poc18）：n8n 双向签名 DLQ（#poc15）与 Airtable 幂等同步（#poc4）、双流 XMEML 竖屏短视频（#poc16）、浅色极简像素封面（#poc17）、溯源信息图（#poc18）及本地 RTX 4090 严格 JSON 评测。"
+    },
+    {
+      "tag": "3 Engineering Guides",
+      "date": "2026-12-01",
+      "url": "https://qwnzkkldsfai.github.io/operation-self-sustain/guides/",
+      "title_en": "3 Reproducible Technical Guides (/guides/) Live",
+      "title_zh": "3 篇可复现工程技术白皮书 (/guides/) 公开上线",
+      "note_en": "Zero-AGPL GraphRAG MCP, SARIF 2.1.0 MCP Tool-Poisoning Defense, and RTX 4090 Qwen2.5-7B 0->85% Strict JSON Extraction.",
+      "note_zh": "涵盖零 AGPL GraphRAG 架构、SARIF 2.1.0 工具投毒防护与 RTX 4090 Qwen2.5-7B 严格 JSON 提取工程实践。"
     }
   ]
 }
