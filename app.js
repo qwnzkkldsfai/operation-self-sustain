@@ -140,7 +140,7 @@
   };
 
   const FALLBACK_LEDGER = {
-    updated_at: "2026-12-01T08:05:00Z",
+    updated_at: "2026-12-01T08:15:00Z",
     balances: {
       target_net_usd: 199.99,
       settled_net_usd: 0.66,
