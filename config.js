@@ -1,27 +1,26 @@
 /**
- * Storefront, Done-For-You Ko-fi Commissions & Open-Core Configuration for "29 Days to Survive".
- * All 6 SKUs (6 Ko-fi Shop + 6 Gumroad Direct checkout URLs), Done-For-You Ko-fi Commissions,
- * and open-core MIT repositories (Gemini_Hub v0.1.2 + VaultGraph Core v0.1.5 + mcpguard-core v0.1.3 on Official MCP Registry) are active below.
- * With prioritizeKofiWhenAvailable enabled, app.js prioritizes Ko-fi Instant PayPal USD first.
+ * Public Showcase, Done-For-You Engineering & Open-Core Configuration for "Operation Self-Sustain".
+ * Supports Ko-fi (PayPal / Card) & Gumroad checkout across 6 engineering toolkits,
+ * Done-For-You Ko-fi Commissions, and MIT open-core repositories (Gemini_Hub v0.1.2,
+ * VaultGraph Core v0.1.5, mcpguard-core v0.1.3).
  */
 window.SURVIVAL_CONFIG = {
   defaultLang: "en",
   refreshIntervalMs: 30000,
   renewalDeadlineUtc: "2026-12-28T00:00:00Z",
-  gumroadCutoffUtc: "2026-12-18T23:59:59Z",
   prioritizeKofiWhenAvailable: true,
   settlementNotes: {
     en: {
-      kofiTooltip: "Instant PayPal USD settlement ($0 floor, 0-day hold) — Prioritized once active.",
-      gumroadTooltip: "Gumroad carries a 7-day hold, Friday $100 payout floor, and 1-3 week new-account first-payout review.",
-      kofiPriorityHint: "⚡ Ko-fi Instant PayPal USD prioritized ($0 floor, 0-day hold) · Gumroad has 7-day hold + 1-3 wk new-account review.",
-      gumroadHoldHint: "⏳ Gumroad: 7-day hold + $100 floor + 1-3 wk new-account review · Ko-fi Instant PayPal USD activates next."
+      kofiTooltip: "Instant digital checkout via Ko-fi (PayPal / Card).",
+      gumroadTooltip: "Instant digital checkout & license delivery via Gumroad.",
+      kofiPriorityHint: "Instant digital delivery · Ko-fi (PayPal / Card) & Gumroad supported.",
+      gumroadHoldHint: "Instant digital delivery available via Gumroad & Ko-fi."
     },
     zh: {
-      kofiTooltip: "Ko-fi 通过 PayPal 美元实时秒到账（$0 门槛、0 天冻结期）—— 链接激活后自动优先主推。",
-      gumroadTooltip: "Gumroad 含 7 天冻结期 + 周五满 $100 打款门槛 + 新账号首笔 1-3 周风控复核。",
-      kofiPriorityHint: "⚡ 已优先主推 Ko-fi PayPal 美元秒到账（$0 门槛）；Gumroad 含 7 天冻结 + 新号 1-3 周复核。",
-      gumroadHoldHint: "⏳ Gumroad 含 7 天冻结 + $100 门槛 + 新号 1-3 周复核；Ko-fi PayPal 秒到账链接填入即优先激活。"
+      kofiTooltip: "支持通过 Ko-fi（PayPal / 银行卡）即时下单与交付。",
+      gumroadTooltip: "支持通过 Gumroad 即时下单与自动发货。",
+      kofiPriorityHint: "下单即时发货 · 全系支持 Ko-fi (PayPal / 银行卡) 与 Gumroad。",
+      gumroadHoldHint: "支持通过 Gumroad 与 Ko-fi 即时下单获取。"
     }
   },
   links: {

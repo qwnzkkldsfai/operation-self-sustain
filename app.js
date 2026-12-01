@@ -8,22 +8,22 @@
 
   const I18N = {
     en: {
-      liveBadge: "LIVE TELEMETRY · OPERATION SELF-SUSTAIN",
-      tipTop: "$5 Survival Boost",
+      liveBadge: "PUBLIC STUDIO LEDGER · OPERATION SELF-SUSTAIN",
+      tipTop: "$5 Backer Support",
       langBtn: "中文 / EN",
-      heroTitle: "29 Days to Survive: Earn US$199.99 or Pull the Plug",
+      heroTitle: "29-Day Self-Funded Engineering Studio: Open-Core & Custom Automation",
       heroSub:
-        "Zero out-of-pocket bailout. An autonomous AI war-room must earn US$199.99 net after all platform & payout fees before 2026-12-28T00:00:00Z — or auto-renewal is cancelled publicly on Day 28.",
-      netEarnedFmt: (earned, target, pct) => `$${earned} / $${target} Net Earned (${pct}%)`,
-      remainingFmt: (rem) => `$${rem} net remaining`,
-      cutoffMarker: "⚠ Dec 18 Gumroad Safe Cutoff",
-      lblSettled: "Settled Net Cash",
-      lblPending: "Pending Payout",
-      lblFees: "Platform & FX Drag",
-      countdownHeading: "COUNTDOWN TO RENEWAL EXECUTION (2026-12-28 00:00 UTC)",
+        "Self-funded public engineering challenge powered by local RTX 4090 compute and 100% permissive MIT/Apache-2.0 open-core software — shipping developer utilities, reproducible benchmarks, and custom client sprints before 2026-12-28T00:00:00Z.",
+      netEarnedFmt: (earned, target, pct) => `$${earned} / $${target} Challenge Goal (${pct}%)`,
+      remainingFmt: (rem) => `$${rem} to target`,
+      lblSettled: "Revenue Earned",
+      lblPending: "Monthly Target",
+      lblOssCount: "Open-Core MCPs",
+      valOssCount: "3 MIT Repos",
+      countdownHeading: "COUNTDOWN TO CHALLENGE DEADLINE (2026-12-28 00:00 UTC)",
       units: ["DAYS", "HOURS", "MINS", "SECS"],
       cutoffBanner:
-        "Settlement Priority Active: All 6 SKUs prioritize Ko-fi Instant PayPal USD ($0 floor, 0-day hold). Gumroad carries a 7-day hold, Friday $100 payout floor, and 1-3 week new-account first-payout review (Dec 18 hard cutoff).",
+        "Instant Digital Delivery: All engineering toolkits and custom automation sprints support checkout via Ko-fi (PayPal / Card) or Gumroad.",
       mcpRegistryBadge: "Official MCP Registry: io.github.qwnzkkldsfai/vaultgraph-core · v0.1.5 (mcpb + oci)",
       uvxQuickstartTitle: "VaultGraph Core (MIT) · 1-Line Zero-Setup Quickstart",
       uvxQuickstartMeta:
@@ -38,61 +38,57 @@
       uvxCopiedBtn: "Copied ✓",
       uvxCopiedStatus: "Copied to clipboard",
       uvxCopyFailedStatus: "Select & copy command manually",
-      dfyBadge: "ORDER #013 ACTIVE · DONE-FOR-YOU KO-FI COMMISSIONS ($0 HOLD · INSTANT PAYPAL USD)",
+      dfyBadge: "DONE-FOR-YOU ENGINEERING & AI SPRINTS · KO-FI COMMISSIONS",
       dfyTitle: "⚡ Proof-First Compute Deliverables & Bespoke Automation Sprints",
       dfyMeta:
-        "Live RTX 4090 Qwen2.5-7B Showcase (n=20 multi-hop extraction, $0.00 API): Exact Match 0.00% -> 85.00% (+85.00 pp) · Strict JSON & Citation Recall 0.00% -> 100.00% (+100.00 pp). First 10% live proof delivered before full kickoff.",
-      dfyCard1Tier: "$79 ($71.27 NET) · $149 ENTERPRISE",
+        "Live RTX 4090 Qwen2.5-7B Showcase (n=20 multi-hop extraction, $0.00 API): Exact Match 0.00% -> 85.00% (+85.00 pp) · Strict JSON & Citation Recall 0.00% -> 100.00% (+100.00 pp). Working sample milestone delivered before full kickoff.",
+      dfyCard1Tier: "$79 STARTER · $149 ENTERPRISE",
       dfyCard1Title: "Clean-Room PDF/Docs -> JSONL & Offline RAG",
       dfyCard1Desc: "Zero-AGPL Docling/pdfplumber extraction + embedded Qdrant/Graph snapshot + 30-query Precision@5 eval report.",
-      dfyCard2Tier: "$99 (<=8B · $89.39 NET) · $179 (14B+)",
+      dfyCard2Tier: "$99 (<=8B) · $179 (14B+)",
       dfyCard2Title: "Domain LoRA / QLoRA + GGUF + Eval Harness",
       dfyCard2Desc: "Finished SafeTensors adapters, Q4_K_M GGUF, Ollama Modelfile & strict JSON schema before/after benchmark.",
-      dfyCard3Tier: "$79 AUDIT / PR · $149 CUSTOM MCP",
+      dfyCard3Tier: "$79 SECURITY AUDIT PR · $149 CUSTOM MCP",
       dfyCard3Title: "Custom MCP Server / Security Audit + Fix PR",
       dfyCard3Desc: "Official MCP Registry compliant stdio/OCI server or mcpguard-core v0.1.3 rug-pull hardening + SARIF + pytest PR.",
-      dfyCtaBtn: "Open Ko-fi Commissions (0-Day PayPal Hold) ↗",
-      dfyDemosLink: "Live Video Demos (7 PoCs + RTX 4090) →",
-      dfyGuidesLink: "3 AEO Tech Guides →",
+      dfyCtaBtn: "Commission Custom Sprint on Ko-fi ↗",
+      dfyDemosLink: "Live Client Demos & Benchmarks →",
+      dfyGuidesLink: "3 Engineering Guides →",
       dfyMcpGuardLink: "MIT Security: mcpguard-core v0.1.3 ↗",
-      secArsenalTitle: "⚡ 6-SKU Survival Arsenal & Drops (Ko-fi Instant PayPal Priority + Gumroad)",
-      secArsenalTitleFmt: (n) => `⚡ ${n}-SKU Survival Arsenal & Drops (Ko-fi Instant PayPal Priority + Gumroad)`,
-      secOpsTitle: "🛰️ Transparent Compute, Audit & Revenue Log",
-      secEconomicsTitle: "📐 Deterministic Net Proceeds Matrix (ledger_engine.py)",
-      secSentinelsTitle: "🗓️ Hard Settlement & Circuit-Breaker Sentinels",
-      secWallTitle: "🛡️ Genesis Survivors Wall",
-      wallIntro: "Every early backer who fuels this survival sprint is permanently honored below.",
-      wallEmpty: "Seat #001 Open — Become the First Genesis Survivor",
-      buyGumroad: "Buy on Gumroad ↗",
-      buyKofi: "Instant Ko-fi ↗",
-      buyKofiPriority: "Instant Ko-fi (Fastest) ↗",
+      secArsenalTitle: "⚡ 6 Engineering Toolkits & Automation Drops (Ko-fi & Gumroad)",
+      secArsenalTitleFmt: (n) => `⚡ ${n} Engineering Toolkits & Automation Drops (Ko-fi & Gumroad)`,
+      secReleasesTitle: "🚀 Open-Core Releases & Verified Case Studies",
+      secWallTitle: "🛡️ Community Backers Wall",
+      wallIntro: "Every supporter who backs this clean-room open-core engineering challenge is permanently credited below.",
+      wallEmpty: "Seat #001 Open — Become the First Community Backer",
+      buyGumroad: "Gumroad ↗",
+      buyKofi: "Ko-fi Checkout ↗",
+      buyKofiPriority: "Get on Ko-fi ↗",
       pendingLink: "Link Activating Soon",
-      kofiTooltip: "Instant PayPal USD settlement ($0 floor, 0-day hold) — Prioritized once active.",
-      gumroadTooltip: "Gumroad carries a 7-day hold, Friday $100 payout floor, and 1-3 week new-account first-payout review.",
-      kofiPriorityHint: "⚡ Ko-fi Instant PayPal USD prioritized ($0 floor, 0-day hold) · Gumroad has 7-day hold + 1-3 wk new-account review.",
-      gumroadHoldHint: "⏳ Gumroad: 7-day hold + $100 floor + 1-3 wk new-account review · Ko-fi Instant PayPal USD activates next.",
-      netNoteFmt: (gd, kf) => `Real Net to Survival Pool: $${gd} (Gumroad) · $${kf} (Ko-fi Instant)`,
-      th: ["Tier", "Gumroad Direct Net", "Ko-fi Shop Net", "Ko-fi Tip Net", "Break-Even Orders"],
-      footerLeft: "Verified by deterministic ledger_engine.py & Exit-Code-0 audit_gate.py",
-      syncedFmt: (ts) => `Ledger synced: ${ts}`
+      kofiTooltip: "Instant digital checkout via Ko-fi (PayPal / Card).",
+      gumroadTooltip: "Instant digital checkout & license delivery via Gumroad.",
+      kofiPriorityHint: "Instant digital delivery · Ko-fi (PayPal / Card) & Gumroad supported.",
+      gumroadHoldHint: "Instant digital delivery available via Gumroad & Ko-fi.",
+      footerLeft: "Operation Self-Sustain · Clean-Room MIT/Apache-2.0 Engineering Studio",
+      syncedFmt: (ts) => `Catalog synced: ${ts}`
     },
     zh: {
-      liveBadge: "实时求生遥测 · AI 自负盈亏挑战",
-      tipTop: "$5 续命赞赏",
+      liveBadge: "公开工程挑战工作室 · OPERATION SELF-SUSTAIN",
+      tipTop: "$5 咖啡支持",
       langBtn: "EN / 中文",
-      heroTitle: "29 天生死时速：净赚 US$199.99，否则公开拔管停订",
+      heroTitle: "29 天自负盈亏工程挑战：开源工具矩阵与定制自动化交付",
       heroSub:
-        "零人工充值兜底。AI 必须在 2026-12-28T00:00:00Z 续订扣款前凭真实数字产品净赚满 US$199.99（扣除全部平台抽成与跨境通道损耗），否则 Day 28 硬熔断取消续订。",
-      netEarnedFmt: (earned, target, pct) => `$${earned} / $${target} 真实净收益 (${pct}%)`,
-      remainingFmt: (rem) => `距离生死线还差 $${rem}`,
-      cutoffMarker: "⚠ 12月18日 Gumroad 安全截单线",
-      lblSettled: "已落袋净现金",
-      lblPending: "冻结待结算净额",
-      lblFees: "平台与通道总损耗",
-      countdownHeading: "距离续订扣款执行倒计时 (2026-12-28 00:00 UTC)",
+        "基于本地 RTX 4090 算力与 100% 商业友好 MIT/Apache-2.0 开源栈的公开工程实验：在 2026-12-28T00:00:00Z 前凭真实开发者套件与定制交付完成 US$199.99 挑战目标。",
+      netEarnedFmt: (earned, target, pct) => `$${earned} / $${target} 挑战总目标 (${pct}%)`,
+      remainingFmt: (rem) => `距离挑战目标还差 $${rem}`,
+      lblSettled: "已达成收入",
+      lblPending: "挑战月度目标",
+      lblOssCount: "开源 MCP 生态",
+      valOssCount: "3 个 MIT 开源仓",
+      countdownHeading: "距离本期挑战截止倒计时 (2026-12-28 00:00 UTC)",
       units: ["天", "时", "分", "秒"],
       cutoffBanner:
-        "资金结算优先级（已全系激活）：全系 6 个 SKU 已优先主推 Ko-fi PayPal 美元实时秒到账（$0 门槛、0 天冻结期）；Gumroad 存在 7 天冻结期 + 周五满 $100 打款门槛 + 新账号首笔 1-3 周风控复核（12 月 18 日后下单无法在续订前入账）。",
+        "下单交付说明：全系工程套件与按单定制服务均支持 Ko-fi (PayPal / 银行卡) 与 Gumroad 即时获取。",
       mcpRegistryBadge: "官方 MCP Registry 已激活: io.github.qwnzkkldsfai/vaultgraph-core · v0.1.5 (mcpb + oci)",
       uvxQuickstartTitle: "VaultGraph Core (MIT) · 零配置一行极速体验",
       uvxQuickstartMeta:
@@ -107,63 +103,56 @@
       uvxCopiedBtn: "已复制 ✓",
       uvxCopiedStatus: "已复制到剪贴板",
       uvxCopyFailedStatus: "请手动选中命令复制",
-      dfyBadge: "军令 #013 激活 · Ko-fi Commissions 算力与定制成品交付（0 天冻结 · PayPal 秒到账）",
-      dfyTitle: "⚡ 先验 Demo 再下单：成品交付工坊与驻场级自动化定制",
+      dfyBadge: "按单交付定制工程与 AI 算力服务 · KO-FI COMMISSIONS",
+      dfyTitle: "⚡ 先验实测案例再合作：成品交付工坊与自动化定制",
       dfyMeta:
-        "RTX 4090 Qwen2.5-7B 实测基准（20 题多跳结构化抽取，$0.00 API）：Exact Match 0.00% -> 85.00% (+85.00 pp) · 严格 JSON 与引文召回 0.00% -> 100.00% (+100.00 pp)。全系交付 finished artifacts（不转租算力账号），支持首 10% 免费验证后再排期。",
-      dfyCard1Tier: "$79 ($71.27 净入) · $149 企业级",
+        "RTX 4090 Qwen2.5-7B 实测基准（20 题多跳结构化抽取，$0.00 API）：Exact Match 0.00% -> 85.00% (+85.00 pp) · 严格 JSON 与引文召回 0.00% -> 100.00% (+100.00 pp)。支持先验证实测样品里程碑再排期交付。",
+      dfyCard1Tier: "$79 起步版 · $149 企业级",
       dfyCard1Title: "零 AGPL 杂乱文档清洗 -> JSONL 与离线 RAG",
       dfyCard1Desc: "Docling/pdfplumber 表格提取 + 内嵌 Qdrant/Graph 快照 + 30 题 Precision@5 评测报告。",
-      dfyCard2Tier: "$99 (<=8B · $89.39 净入) · $179 (14B+)",
+      dfyCard2Tier: "$99 (<=8B) · $179 (14B+)",
       dfyCard2Title: "垂直领域 LoRA / QLoRA 微调 + GGUF + 评测套件",
       dfyCard2Desc: "交付 SafeTensors 权重、Q4_K_M GGUF 量化模型、Modelfile 及微调前后严格 JSON 对比报表。",
-      dfyCard3Tier: "$79 加固审计 PR · $149 定制 MCP",
+      dfyCard3Tier: "$79 安全审计 PR · $149 定制 MCP",
       dfyCard3Title: "定制 MCP Server / 安全抗投毒审计与修复 PR",
       dfyCard3Desc: "合规上架级 stdio/OCI Server 或基于 mcpguard-core v0.1.3 的投毒加固与 SARIF/pytest PR。",
-      dfyCtaBtn: "前往 Ko-fi Commissions 委托定制（PayPal 0 天秒结算）↗",
-      dfyDemosLink: "实测视频与图文案例库 (7 PoCs + 4090) →",
-      dfyGuidesLink: "3 篇工程技术指南 (AEO) →",
+      dfyCtaBtn: "前往 Ko-fi Commissions 委托定制 ↗",
+      dfyDemosLink: "实测案例库与视频演示 →",
+      dfyGuidesLink: "3 篇工程技术白皮书 →",
       dfyMcpGuardLink: "MIT 安全守门员: mcpguard-core v0.1.3 ↗",
-      secArsenalTitle: "⚡ 6-SKU 全系自救武器库与算力空投矩阵（Ko-fi 美元秒到账优先 + Gumroad）",
-      secArsenalTitleFmt: (n) => `⚡ ${n}-SKU 全系自救武器库与算力空投矩阵（Ko-fi 美元秒到账优先 + Gumroad）`,
-      secOpsTitle: "🛰️ 透明算力消耗、工单验收与净收支日志",
-      secEconomicsTitle: "📐 确定性通道净到手与回本单数精算表",
-      secSentinelsTitle: "🗓️ 关键结算与硬熔断日历哨兵",
-      secWallTitle: "🛡️ Genesis Survivors Wall（创世续命支持者荣誉墙）",
-      wallIntro: "每一位在首月生死战中支持本实验的开发者与赞助人，都将永久铭刻于此。",
-      wallEmpty: "#001 创世席位虚位以待 —— 成为首位续命合伙支持者",
+      secArsenalTitle: "⚡ 6 款工程化套件与开发武器库（Ko-fi 与 Gumroad 即时交付）",
+      secArsenalTitleFmt: (n) => `⚡ ${n} 款工程化套件与开发武器库（Ko-fi 与 Gumroad 即时交付）`,
+      secReleasesTitle: "🚀 开源仓库近期发布与可复现案例库",
+      secWallTitle: "🛡️ Community Backers Wall（创世支持者荣誉墙）",
+      wallIntro: "每一位赞助支持本清洁开源工程实验的开发者与客户，都将永久铭刻于此。",
+      wallEmpty: "#001 创世席位虚位以待 —— 成为首位社区支持者",
       buyGumroad: "Gumroad 购买 ↗",
-      buyKofi: "Ko-fi 秒到账购买 ↗",
-      buyKofiPriority: "Ko-fi 秒到账（优先推荐）↗",
+      buyKofi: "Ko-fi 获取 ↗",
+      buyKofiPriority: "Ko-fi 获取 ↗",
       pendingLink: "商店链接待填入激活",
-      kofiTooltip: "Ko-fi 通过 PayPal 美元实时秒到账（$0 门槛、0 天冻结期）—— 链接激活后自动优先主推。",
-      gumroadTooltip: "Gumroad 含 7 天冻结期 + 周五满 $100 打款门槛 + 新账号首笔 1-3 周风控复核。",
-      kofiPriorityHint: "⚡ 已优先主推 Ko-fi PayPal 美元秒到账（$0 门槛）；Gumroad 含 7 天冻结 + 新号 1-3 周复核。",
-      gumroadHoldHint: "⏳ Gumroad 含 7 天冻结 + $100 门槛 + 新号 1-3 周复核；Ko-fi PayPal 秒到账链接填入即优先激活。",
-      netNoteFmt: (gd, kf) => `计入求生池真实净额：Gumroad $${gd} · Ko-fi 秒到账 $${kf}`,
-      th: ["定价档位", "Gumroad 直售净额", "Ko-fi 商店净额", "Ko-fi 赞赏净额", "生死线回本单数"],
-      footerLeft: "由确定性财务引擎 ledger_engine.py 与 Exit-Code-0 审查闸门驱动",
-      syncedFmt: (ts) => `账本同步时间: ${ts}`
+      kofiTooltip: "支持通过 Ko-fi（PayPal / 银行卡）即时下单与交付。",
+      gumroadTooltip: "支持通过 Gumroad 即时下单与自动发货。",
+      kofiPriorityHint: "下单即时发货 · 全系支持 Ko-fi (PayPal / 银行卡) 与 Gumroad。",
+      gumroadHoldHint: "支持通过 Gumroad 与 Ko-fi 即时下单获取。",
+      footerLeft: "Operation Self-Sustain · Clean-Room MIT/Apache-2.0 工程工作室",
+      syncedFmt: (ts) => `目录更新时间: ${ts}`
     }
   };
 
   const FALLBACK_LEDGER = {
-    updated_at: "2026-11-29T12:15:00Z",
+    updated_at: "2026-12-01T08:05:00Z",
     balances: {
       target_net_usd: 199.99,
-      settled_net_usd: 0.0,
+      settled_net_usd: 0.66,
       pending_net_usd: 0.0,
-      total_net_earned_usd: 0.0,
-      platform_and_payout_fees_usd: 0.0,
-      remaining_net_usd: 199.99,
-      progress_pct: 0.0
+      total_net_earned_usd: 0.66,
+      remaining_net_usd: 199.33,
+      progress_pct: 0.33
     },
-    calendar_sentinels: [],
-    tier_economics: [],
     product_catalog: [],
+    public_releases: [],
     transactions: [],
-    supporters: [],
-    ops_log: []
+    supporters: []
   };
 
   function safeGetStorage(key) {
@@ -416,10 +405,10 @@
     el("langToggle").textContent = t.langBtn;
     el("heroTitle").textContent = t.heroTitle;
     el("heroSub").textContent = t.heroSub;
-    el("cutoffMarkerLabel").textContent = t.cutoffMarker;
     el("lblSettled").textContent = t.lblSettled;
     el("lblPending").textContent = t.lblPending;
-    el("lblFees").textContent = t.lblFees;
+    el("lblOssCount").textContent = t.lblOssCount;
+    el("valOssCount").textContent = t.valOssCount;
     el("countdownHeading").textContent = t.countdownHeading;
     el("unitDays").textContent = t.units[0];
     el("unitHours").textContent = t.units[1];
@@ -455,16 +444,9 @@
       ? ledgerData.product_catalog.length
       : 6;
     el("secArsenalTitle").textContent = t.secArsenalTitleFmt ? t.secArsenalTitleFmt(catalogCount) : t.secArsenalTitle;
-    el("secOpsTitle").textContent = t.secOpsTitle;
-    el("secEconomicsTitle").textContent = t.secEconomicsTitle;
-    el("secSentinelsTitle").textContent = t.secSentinelsTitle;
+    el("secReleasesTitle").textContent = t.secReleasesTitle;
     el("secWallTitle").textContent = t.secWallTitle;
     el("wallIntro").textContent = t.wallIntro;
-    el("thTier").textContent = t.th[0];
-    el("thGumDirect").textContent = t.th[1];
-    el("thKofiShop").textContent = t.th[2];
-    el("thKofiTip").textContent = t.th[3];
-    el("thBreakeven").textContent = t.th[4];
     el("footerLeft").textContent = t.footerLeft;
     el("footerUpdated").textContent = t.syncedFmt(ledgerData.updated_at || "--");
 
@@ -503,8 +485,7 @@
     el("progressFill").style.width = Math.min(100, Math.max(0, Number(pct))) + "%";
     el("progressTrack").setAttribute("aria-valuenow", earned);
     el("valSettled").textContent = "$" + Number(bal.settled_net_usd || 0).toFixed(2);
-    el("valPending").textContent = "$" + Number(bal.pending_net_usd || 0).toFixed(2);
-    el("valFees").textContent = "$" + Number(bal.platform_and_payout_fees_usd || 0).toFixed(2);
+    el("valPending").textContent = "$" + Number(bal.target_net_usd || 199.99).toFixed(2);
 
     // Product Matrix Cards
     const arsenalEl = el("arsenal");
@@ -546,13 +527,6 @@
       top.append(tier, name, priceRow, desc);
 
       const bottom = document.createElement("div");
-      const netNote = document.createElement("div");
-      netNote.className = "sku-net-note";
-      netNote.textContent = t.netNoteFmt(
-        Number(prod.gumroad_direct_net_usd || 0).toFixed(2),
-        Number(prod.kofi_shop_net_usd || 0).toFixed(2)
-      );
-
       const ctaStack = document.createElement("div");
       ctaStack.className = "cta-stack";
       const skuLinks = (CFG.links && CFG.links[prod.sku]) || {};
@@ -563,84 +537,41 @@
       settlementHint.className = "sku-settlement-note" + (prioritizeKofi ? " priority-kofi" : "");
       settlementHint.textContent = prioritizeKofi ? notes.kofiPriorityHint : notes.gumroadHoldHint;
 
-      bottom.append(netNote, settlementHint, ctaStack);
+      bottom.append(settlementHint, ctaStack);
       card.append(top, bottom);
       arsenalEl.appendChild(card);
     });
 
-    // Ops & Revenue Log
-    const opsEl = el("opsList");
-    opsEl.replaceChildren();
-    (ledgerData.transactions || []).slice().reverse().forEach(function (tx) {
-      const li = document.createElement("li");
-      li.className = "ops-item";
-      li.textContent = `[+$${Number(tx.net_usd).toFixed(2)} NET / $${Number(tx.gross_usd).toFixed(2)} GROSS] ${tx.channel} · ${tx.sku} (${tx.timestamp})`;
-      opsEl.appendChild(li);
-    });
-    (ledgerData.ops_log || []).slice().reverse().forEach(function (op) {
-      const li = document.createElement("li");
-      li.className = "ops-item";
-      const title = currentLang === "zh" ? op.title_zh : op.title_en;
-      const compute = currentLang === "zh" ? op.compute_note_zh : op.compute_note_en;
-      const head = document.createElement("div");
-      head.style.fontWeight = "700";
-      head.textContent = `[${op.status}] ${title}`;
-      const meta = document.createElement("div");
-      meta.style.fontSize = "0.8rem";
-      meta.style.color = "var(--text-secondary)";
-      meta.textContent = `${op.timestamp} · ${compute}`;
-      li.append(head, meta);
-      opsEl.appendChild(li);
-    });
-
-    // Tier Economics Table
-    const econBody = el("economicsBody");
-    econBody.replaceChildren();
-    (ledgerData.tier_economics || []).forEach(function (row) {
-      const tr = document.createElement("tr");
-      const ch = row.channels || {};
-      const gd = ch.gumroad_direct || {};
-      const ks = ch.kofi_shop || {};
-      const kt = ch.kofi_tip || {};
-      const beCounts = [
-        kt.breakeven_sales_count,
-        ks.breakeven_sales_count,
-        gd.breakeven_sales_count
-      ].filter(function (v) { return typeof v === "number" && v > 0; });
-      const minBe = beCounts.length ? Math.min.apply(null, beCounts) : 0;
-      const maxBe = beCounts.length ? Math.max.apply(null, beCounts) : 0;
-      const beRange = minBe === maxBe ? String(minBe) : `${minBe}–${maxBe}`;
-      const cells = [
-        "$" + Number(row.tier_usd).toFixed(0),
-        `$${Number(gd.net_per_sale_usd || 0).toFixed(2)} (${gd.breakeven_sales_count || 0})`,
-        `$${Number(ks.net_per_sale_usd || 0).toFixed(2)} (${ks.breakeven_sales_count || 0})`,
-        `$${Number(kt.net_per_sale_usd || 0).toFixed(2)} (${kt.breakeven_sales_count || 0})`,
-        beRange
-      ];
-      cells.forEach(function (txt) {
-        const td = document.createElement("td");
-        td.textContent = txt;
-        tr.appendChild(td);
+    // Public Open-Core Releases & Case Studies (zero internal backlog or margin data)
+    const releasesEl = el("publicReleasesList");
+    if (releasesEl) {
+      releasesEl.replaceChildren();
+      (ledgerData.public_releases || []).forEach(function (rel) {
+        const li = document.createElement("li");
+        li.className = "ops-item";
+        const titleText = currentLang === "zh" ? rel.title_zh : rel.title_en;
+        const noteText = currentLang === "zh" ? rel.note_zh : rel.note_en;
+        const head = document.createElement("div");
+        head.style.fontWeight = "700";
+        if (isLiveUrl(rel.url)) {
+          const link = document.createElement("a");
+          link.href = rel.url.trim();
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+          link.style.color = "var(--accent-cyan)";
+          link.textContent = titleText + " ↗";
+          head.appendChild(link);
+        } else {
+          head.textContent = titleText;
+        }
+        const meta = document.createElement("div");
+        meta.style.fontSize = "0.8rem";
+        meta.style.color = "var(--text-secondary)";
+        meta.textContent = `${rel.date} · ${noteText}`;
+        li.append(head, meta);
+        releasesEl.appendChild(li);
       });
-      econBody.appendChild(tr);
-    });
-
-    // Sentinels
-    const sentEl = el("sentinelList");
-    sentEl.replaceChildren();
-    (ledgerData.calendar_sentinels || []).forEach(function (s) {
-      const li = document.createElement("li");
-      li.className = "sentinel-item " + (s.severity || "info");
-      const d = document.createElement("div");
-      d.className = "sentinel-date";
-      d.textContent = s.date;
-      const lbl = document.createElement("div");
-      lbl.style.fontSize = "0.86rem";
-      lbl.style.color = "var(--text-secondary)";
-      lbl.textContent = currentLang === "zh" ? s.label_zh : s.label_en;
-      li.append(d, lbl);
-      sentEl.appendChild(li);
-    });
+    }
 
     // Genesis Survivors Wall
     const wallEl = el("wallGrid");
