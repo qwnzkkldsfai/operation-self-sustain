@@ -25,6 +25,7 @@ Can an engineering studio powered by local **RTX 4090 (24 GB VRAM)** inference a
 
 | Tier | Product / Service | Price | What You Get |
 | --- | --- | --- | --- |
+| **Free Lead Magnet** | [**VaultGraph & MCPGuard Clean-Room Eval Pack v1.0.0**](https://citizenjie.gumroad.com/l/vaultgraph-mcpguard-free-eval-pack) | **$0+ PWYW** | Standalone MIT offline GraphRAG (`+50.00 pp Coverage@2`), AGPL scanner & 12-case MCP red-team suite on Gumroad (`$0` API spend) |
 | **Tier 1** | **Autonomous AI Engineering Blueprint v1.0** | **$12** | 6 portable multi-IDE Skills (**Claude Code / Cursor / Antigravity / Codex**), standalone release verification gate & async automation templates |
 | **Tier 2** | **Gemini Hub Pro Kit v1.0** *(Early-Bird)* | **$29** *(std $39)* | Local PC/GPU headless studio orchestration, isolated worktree workflows, circuit breakers & offline Python wheel |
 | **Tier 3** | **All-Access Complete Arsenal + Backers Wall** | **$49** | Includes Tiers 1 & 2, Month-1 `v1.x` updates, **Cloud GPU & Drive Studio Pro v1.0**, Cyber-Telemetry Motion Pack & permanent Backers Wall attribution *(excludes `$149` Pre-Baked Compliance Brain)* |

@@ -54,7 +54,10 @@
       dfyCtaBtn: "Commission Custom Sprint on Ko-fi ↗",
       dfyDirectStoreBtn: "$79 Tier A Checkout ↗",
       dfyTipFallbackBtn: "Ko-fi Store & Tip Hub ↗",
+      dfyFreePackBtn: "Free $0+ RAG + Security Pack ↗",
       dfyGumroadBtn: "Gumroad Storefront ↗",
+      uvxFreePackBtn: "Free $0+ Eval Pack (MIT Zip) ↗",
+      pgCtaFreePack: "Try Free $0+ Eval Pack ↗",
       dfyDemosLink: "16 Live Client Demos →",
       dfyN8nDemoLink: "n8n HMAC & Airtable (#poc15) →",
       dfyVideoDemoLink: "Reels, XMEML & Carousels (#poc18) →",
@@ -124,7 +127,10 @@
       dfyCtaBtn: "前往 Ko-fi Commissions 委托定制 ↗",
       dfyDirectStoreBtn: "$79 Tier A 直拍结账 ↗",
       dfyTipFallbackBtn: "Ko-fi 商店与打赏主页 ↗",
+      dfyFreePackBtn: "免费领取 $0+ 评测合集 ↗",
       dfyGumroadBtn: "Gumroad 商店直达 ↗",
+      uvxFreePackBtn: "免费领 $0+ 离线评测包 ↗",
+      pgCtaFreePack: "免费体验 $0+ 评测引流包 ↗",
       dfyDemosLink: "16 个实测视频与案例库 →",
       dfyN8nDemoLink: "n8n 双向签名与同步 (#poc15) →",
       dfyVideoDemoLink: "短视频/XMEML/溯源图 (#poc18) →",
@@ -442,6 +448,9 @@
       ["dfyCtaBtn", t.dfyCtaBtn],
       ["dfyDirectStoreBtn", t.dfyDirectStoreBtn],
       ["dfyTipFallbackBtn", t.dfyTipFallbackBtn],
+      ["dfyFreePackBtn", t.dfyFreePackBtn],
+      ["uvxFreePackBtn", t.uvxFreePackBtn],
+      ["pgCtaFreePack", t.pgCtaFreePack],
       ["dfyGumroadBtn", t.dfyGumroadBtn],
       ["dfyDemosLink", t.dfyDemosLink],
       ["dfyN8nDemoLink", t.dfyN8nDemoLink],
@@ -498,6 +507,12 @@
       "dfyMcpGuardLink",
       (CFG.links && CFG.links.mcpguardRepo !== undefined) ? CFG.links.mcpguardRepo : "https://github.com/qwnzkkldsfai/mcpguard-core"
     );
+    const freeEvalPackUrl = (CFG.links && CFG.links.freeEvalPack !== undefined)
+      ? CFG.links.freeEvalPack
+      : "https://citizenjie.gumroad.com/l/vaultgraph-mcpguard-free-eval-pack";
+    wireSafeExternalLink("uvxFreePackBtn", freeEvalPackUrl);
+    wireSafeExternalLink("pgCtaFreePack", freeEvalPackUrl);
+    wireSafeExternalLink("dfyFreePackBtn", freeEvalPackUrl);
     el("tipTopBtn").title = notes.kofiTooltip;
     if (CFG.links && CFG.links.survivalTip5 && isLiveUrl(CFG.links.survivalTip5.kofi)) {
       el("tipTopBtn").href = CFG.links.survivalTip5.kofi.trim();

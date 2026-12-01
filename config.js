@@ -50,6 +50,7 @@ window.SURVIVAL_CONFIG = {
       gumroad: "https://citizenjie.gumroad.com/l/vaultgraph-pro-brain-v1",
       kofi: "https://ko-fi.com/s/7fc5c03303"
     },
+    freeEvalPack: "https://citizenjie.gumroad.com/l/vaultgraph-mcpguard-free-eval-pack",
     survivalTip5: {
       kofi: "https://ko-fi.com/operation_self_sustain"
     },

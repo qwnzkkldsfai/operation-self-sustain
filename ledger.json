@@ -89,6 +89,15 @@
   "supporters": [],
   "public_releases": [
     {
+      "tag": "Free $0+ Eval Pack (PWYW)",
+      "date": "2026-12-01",
+      "url": "https://citizenjie.gumroad.com/l/vaultgraph-mcpguard-free-eval-pack",
+      "title_en": "VaultGraph & MCPGuard Free Clean-Room RAG + MCP Security Eval Pack (v1.0.0, MIT)",
+      "title_zh": "VaultGraph & MCPGuard 免费洁净 RAG + MCP 安全评测合集 (v1.0.0, MIT · $0+ 随心定价)",
+      "note_en": "Zero-API-cost offline bundle pairing VaultGraph (+50.00 pp sample Coverage@2, AST AGPL quarantine) with MCPGuard (9/9 tool-poisoning defense, SARIF 2.1.0), live on Gumroad.",
+      "note_zh": "零外部 API 费用离线评测合集：集成 VaultGraph（样本 Coverage@2 +50.00 pp、AST AGPL 检测）与 MCPGuard（9/9 防投毒拦截、SARIF 2.1.0），已在 Gumroad 免费上架。"
+    },
+    {
       "tag": "vaultgraph-core v0.1.5",
       "date": "2026-12-01",
       "url": "https://github.com/qwnzkkldsfai/vaultgraph-core",

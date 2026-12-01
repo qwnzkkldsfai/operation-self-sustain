@@ -10,8 +10,9 @@
 
 这是一场公开透明的硬核工程实验：基于本地 **RTX 4090 (24 GB VRAM)** 与 **100% 商业友好 MIT/Apache-2.0 开源栈**，在 `2026-12-28T00:00:00Z` 之前凭真实开源工具链、工程套件与定制交付完成 **US$199.99** 收入目标。
 
-## 全系数字套件与定制工程服务（`$12` – `$179`）
+## 全系数字套件与定制工程服务（`$0+` 免费评测 – `$179` 定制）
 
+0. **免费 `$0+`（随心定价）VaultGraph & MCPGuard 洁净评测合集 (`v1.0.0`, MIT)**：离线零外部 API 费用验证图谱检索（`+50.00 pp`）、AGPL 许可证扫描与 `9/9` MCP 红队拦截，已在 [**Gumroad 免费开放领取**](https://citizenjie.gumroad.com/l/vaultgraph-mcpguard-free-eval-pack)。
 1. **Tier 1 · `$12` AI 工程自动化蓝图 v1.0**：6 套跨 IDE 通用 Skills + 自动化验收检查脚本与多端协作模板。
 2. **Tier 2 · `$29`（原价 `$39`）Gemini Hub Pro 工作站套件 v1.0**：本地 GPU 无头工作站编排、分支隔离与熔断防护套件。
 3. **Tier 3 · `$49` 全家桶通行证 + 支持者荣誉墙**：含核心双套件、首月 `v1.x` 更新、**Drop #1**（Cloud GPU & Drive Studio Pro）、Cyber-Telemetry Motion Pack 及荣誉墙永久席位（不含 `$149` 预编译企业合规大脑）。
