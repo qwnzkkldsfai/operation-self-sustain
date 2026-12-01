@@ -17,7 +17,7 @@ Can an engineering studio powered by local **RTX 4090 (24 GB VRAM)** inference a
 ### Core Engineering Principles
 1. **100% Commercial-Safe Permissive Stack**: Clean-room document/GraphRAG infrastructure (`Docling` MIT + `LightRAG` MIT + embedded `Qdrant` Apache-2.0 + `Ollama` MIT), automatically isolating `AGPL-3.0` (`PyMuPDF`) and non-commercial `CC-BY-NC` dependencies.
 2. **Offline Reproducibility First**: All open-core benchmarks and interactive demos run deterministically at `$0` external LLM API cost, verified through automated unit checks and static code auditing.
-3. **Verifiable Client Case Studies**: Every custom automation capability (local RAG/JSON extraction, KDP PDF spread splitting, vertical short-form video pipelines, GPU cluster vetting) includes reproducible video/benchmark artifacts under [`/demos/`](https://qwnzkkldsfai.github.io/operation-self-sustain/demos/).
+3. **Verifiable Client Case Studies (`16` Live Playable Demos)**: Every custom automation capability (local RAG/JSON extraction, KDP PDF spread splitting, n8n HMAC/DLQ webhooks, 9:16 XMEML Shorts, light-mode pixel thumbnail kits, fact-cited carousels, and GPU cluster vetting) includes reproducible video/benchmark artifacts under [`/demos/`](https://qwnzkkldsfai.github.io/operation-self-sustain/demos/).
 
 ---
 
@@ -31,7 +31,7 @@ Can an engineering studio powered by local **RTX 4090 (24 GB VRAM)** inference a
 | **Drop #1** | **Cloud GPU & Drive Studio Pro v1.0** | **$39** *(std $59)* | BYOC Google Colab GPU + 30 TB Drive batch control plane with compute unit limits, checkpoint resume & offline `.whl` |
 | **Production · Tier A** | **VaultGraph Clean-Room Appliance v1.0** | **$79** | Turnkey zero-AGPL (`Docling + LightRAG + Embedded Qdrant + Ollama`) GraphRAG appliance, 16/24 GB VRAM scheduler, Docker Compose & 36-query eval harness |
 | **Enterprise · Tier B** | **VaultGraph Pro + Pre-Baked Compliance Brain v1.0** | **$149** | Tier A **plus** SHA-256 verified `.tar.zst` Qdrant+LightRAG Knowledge Graph pre-indexed across **7 frameworks** (*NIST AI RMF, SP 800-53, EU AI Act, OWASP ASVS / Top-10 / LLM Top-10, MITRE CWE*; `91.11% Precision@5` vs `63.89%` baseline, `2.33s` cold boot, `$0` API spend) |
-| **Commissions** | **Done-For-You Compute & Custom Sprints** | **$79 – $179** | Bespoke zero-AGPL PDF/RAG ingestion, domain QLoRA + GGUF + eval harness, or audited custom MCP server via [Ko-fi Commissions](https://ko-fi.com/operation_self_sustain/commissions) |
+| **Commissions** | **Done-For-You Compute & Custom Sprints** | **$79 – $179** | Bespoke zero-AGPL PDF/RAG ingestion, domain QLoRA + GGUF + eval harness, or audited custom MCP / n8n / short-form video sprints via [**$79 Tier A Checkout**](https://ko-fi.com/s/a5413ebffe), [**Ko-fi Storefront**](https://ko-fi.com/operation_self_sustain), [**Gumroad**](https://citizenjie.gumroad.com/), or [**Ko-fi Commissions**](https://ko-fi.com/operation_self_sustain/commissions) |
 
 ---
 

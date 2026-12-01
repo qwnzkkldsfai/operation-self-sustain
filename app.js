@@ -41,7 +41,7 @@
       dfyBadge: "DONE-FOR-YOU ENGINEERING & AI SPRINTS · KO-FI COMMISSIONS",
       dfyTitle: "⚡ Proof-First Compute Deliverables & Bespoke Automation Sprints",
       dfyMeta:
-        "Live RTX 4090 Qwen2.5-7B Showcase (0.00% -> 85.00% Exact Match / 100.00% Citation Recall, $0 API) alongside 16 playable n8n HMAC/DLQ, 9:16 XMEML Shorts, light-mode pixel thumbnail & fact-cited carousel demos. Working sample delivered before full kickoff.",
+        "Live RTX 4090 Qwen2.5-7B Showcase (0.00% -> 85.00% Exact Match / 100.00% Citation Recall, $0 API) alongside 16 playable n8n HMAC/DLQ, 9:16 XMEML Shorts, light-mode pixel thumbnail & fact-cited carousel demos. Direct instant PayPal/Card checkout available via Ko-fi Tier A ($79), Ko-fi Store, Gumroad, or Ko-fi Commissions.",
       dfyCard1Tier: "$79 STARTER · $149 ENTERPRISE",
       dfyCard1Title: "Clean-Room PDF/Docs -> JSONL & Offline RAG",
       dfyCard1Desc: "Zero-AGPL Docling/pdfplumber extraction + embedded Qdrant/Graph snapshot + 30-query Precision@5 eval report.",
@@ -52,6 +52,9 @@
       dfyCard3Title: "n8n Webhooks, Custom MCP & Video/Carousel Systems",
       dfyCard3Desc: "Bidirectional HMAC/DLQ n8n JSONs (#poc15), XMEML Shorts (#poc16), light-mode pixel kits (#poc17), or grounded carousels (#poc18).",
       dfyCtaBtn: "Commission Custom Sprint on Ko-fi ↗",
+      dfyDirectStoreBtn: "$79 Tier A Checkout ↗",
+      dfyTipFallbackBtn: "Ko-fi Store & Tip Hub ↗",
+      dfyGumroadBtn: "Gumroad Storefront ↗",
       dfyDemosLink: "16 Live Client Demos →",
       dfyN8nDemoLink: "n8n HMAC & Airtable (#poc15) →",
       dfyVideoDemoLink: "Reels, XMEML & Carousels (#poc18) →",
@@ -108,7 +111,7 @@
       dfyBadge: "按单交付定制工程与 AI 算力服务 · KO-FI COMMISSIONS",
       dfyTitle: "⚡ 先验实测案例再合作：成品交付工坊与自动化定制",
       dfyMeta:
-        "RTX 4090 Qwen2.5-7B 实测基准（0.00% -> 85.00% Exact Match / 100% 引文召回，$0 API）配套 16 个可播放实测演示（n8n HMAC/DLQ、双流 XMEML 竖屏短视频、浅色极简像素封面与溯源信息图）。支持先验样品再交付。",
+        "RTX 4090 Qwen2.5-7B 实测基准（0.00% -> 85.00% Exact Match / 100% 引文召回，$0 API）配套 16 个可播放实测演示（n8n HMAC/DLQ、双流 XMEML 竖屏短视频、浅色极简像素封面与溯源信息图）。支持直达 $79 Tier A 结账、Ko-fi 商店、Gumroad 或 Commissions 委托。",
       dfyCard1Tier: "$79 起步版 · $149 企业级",
       dfyCard1Title: "零 AGPL 杂乱文档清洗 -> JSONL 与离线 RAG",
       dfyCard1Desc: "Docling/pdfplumber 表格提取 + 内嵌 Qdrant/Graph 快照 + 30 题 Precision@5 评测报告。",
@@ -119,6 +122,9 @@
       dfyCard3Title: "n8n 工作流、定制 MCP 与溯源视频/封面工程流",
       dfyCard3Desc: "双向 HMAC/DLQ n8n JSON（#poc15）、XMEML 短视频（#poc16）、浅色像素封面（#poc17）或溯源信息图（#poc18）。",
       dfyCtaBtn: "前往 Ko-fi Commissions 委托定制 ↗",
+      dfyDirectStoreBtn: "$79 Tier A 直拍结账 ↗",
+      dfyTipFallbackBtn: "Ko-fi 商店与打赏主页 ↗",
+      dfyGumroadBtn: "Gumroad 商店直达 ↗",
       dfyDemosLink: "16 个实测视频与案例库 →",
       dfyN8nDemoLink: "n8n 双向签名与同步 (#poc15) →",
       dfyVideoDemoLink: "短视频/XMEML/溯源图 (#poc18) →",
@@ -434,6 +440,9 @@
       ["dfyCard3Title", t.dfyCard3Title],
       ["dfyCard3Desc", t.dfyCard3Desc],
       ["dfyCtaBtn", t.dfyCtaBtn],
+      ["dfyDirectStoreBtn", t.dfyDirectStoreBtn],
+      ["dfyTipFallbackBtn", t.dfyTipFallbackBtn],
+      ["dfyGumroadBtn", t.dfyGumroadBtn],
       ["dfyDemosLink", t.dfyDemosLink],
       ["dfyN8nDemoLink", t.dfyN8nDemoLink],
       ["dfyVideoDemoLink", t.dfyVideoDemoLink],
@@ -468,6 +477,22 @@
     wireSafeExternalLink(
       "dfyCtaBtn",
       (CFG.links && CFG.links.kofiCommissions !== undefined) ? CFG.links.kofiCommissions : "https://ko-fi.com/operation_self_sustain/commissions"
+    );
+    wireSafeExternalLink(
+      "dfyDirectStoreBtn",
+      (CFG.links && CFG.links["vaultgraph-appliance-v1"] && CFG.links["vaultgraph-appliance-v1"].kofi !== undefined)
+        ? CFG.links["vaultgraph-appliance-v1"].kofi
+        : "https://ko-fi.com/s/a5413ebffe"
+    );
+    wireSafeExternalLink(
+      "dfyTipFallbackBtn",
+      (CFG.links && CFG.links.survivalTip5 && CFG.links.survivalTip5.kofi !== undefined)
+        ? CFG.links.survivalTip5.kofi
+        : "https://ko-fi.com/operation_self_sustain"
+    );
+    wireSafeExternalLink(
+      "dfyGumroadBtn",
+      "https://citizenjie.gumroad.com/"
     );
     wireSafeExternalLink(
       "dfyMcpGuardLink",
