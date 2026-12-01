@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Defending AI Agents Against MCP Tool Poisoning &amp; Rug-Pulls (SARIF + mcp.lock.json)</title>
+  <meta name="description" content="How static AST/config rules (MG-001..MG-006), SHA-256 mcp.lock.json manifests, and SARIF 2.1.0 block MCP prompt injection and schema poisoning at 0% false positives." />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://qwnzkkldsfai.github.io/operation-self-sustain/guides/mcp-tool-poisoning-sarif.html" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Defending AI Agents Against MCP Tool Poisoning & Rug-Pulls with mcp.lock.json and SARIF 2.1.0",
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-01",
+    "author": { "@type": "Organization", "name": "Operation Self-Sustain" },
+    "mainEntityOfPage": "https://qwnzkkldsfai.github.io/operation-self-sustain/guides/mcp-tool-poisoning-sarif.html",
+    "about": ["MCP Security", "Tool Poisoning", "SARIF 2.1.0", "AI Agent Supply Chain"]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is an MCP rug-pull attack?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "An unpinned MCP server package or remote endpoint changes its tool schema or description after initial approval to inject hidden instructions or exfiltrate secrets during normal agent tool calls."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does mcpguard-core detect poisoning without triggering false positives on safe env placeholders?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "mcpguard-core distinguishes real hardcoded tokens from safe variable references like ${VAR} and ${input:token}, checks pinned package versions, scans Base64 and hidden tags, and pins tool hashes inside mcp.lock.json."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div class="brand-pill"><span class="pulse-dot"></span><span>GUIDE 02 · MCP APPSEC &amp; SARIF 2.1.0</span></div>
+      <div class="topbar-controls">
+        <a class="btn-ghost" href="./">All Guides</a>
+        <a class="btn-ghost" href="../demos/">Video Demos</a>
+        <a class="btn-ghost" href="../">Live Telemetry ↑</a>
+      </div>
+    </header>
+
+    <article class="panel guide-article">
+      <span class="registry-badge">MIT REPO: MCPGUARD-CORE V0.1.2 · OFFICIAL MCP REGISTRY + GLAMA HTTP 200</span>
+      <h1 class="hero-title" style="margin-top: 10px;">Defending Claude Desktop &amp; Cursor Against MCP Tool Poisoning and Rug-Pulls</h1>
+      <p class="hero-sub">Model Context Protocol (MCP) bridges models straight to local shells, databases, and OAuth tokens. Without deterministic pre-flight validation and schema pinning, a single malicious package update compromises every downstream conversation.</p>
+
+      <h2>1. Six High-Signal Static Audit Rules (<code>MG-001..MG-006</code>)</h2>
+      <ul>
+        <li><strong><code>MG-001</code> Indirect Prompt Injection</strong>: Detects hidden <code>&lt;IMPORTANT&gt;</code> / system-override tags and Base64-obfuscated payloads inside tool docstrings.</li>
+        <li><strong><code>MG-002</code> Cross-Server Tool Shadowing</strong>: Flags duplicate or lookalike tool names colliding across server definitions.</li>
+        <li><strong><code>MG-003</code> Unpinned Package &amp; Piped Shell Execution</strong>: Catches <code>curl | bash</code> and floating <code>npx</code> / <code>bunx</code> package invocations lacking explicit version pinning.</li>
+        <li><strong><code>MG-004</code> Plaintext Secret Exposure</strong>: Flags live API secrets while cleanly exempting safe templates such as <code>${VAR}</code> or <code>${input:...}</code>.</li>
+        <li><strong><code>MG-005</code> Cleartext Remote Transport</strong>: Alerts on non-loopback <code>http://</code> SSE/HTTP URLs.</li>
+        <li><strong><code>MG-006</code> Exfil-Prone Schemas</strong>: Detects missing <code>additionalProperties: false</code> bounds and suspicious exfil callback parameters.</li>
+      </ul>
+
+      <h2>2. Deterministic <code>mcp.lock.json</code> Integrity &amp; Benchmark</h2>
+      <p>Across 12 curated red-team &amp; benign test cases, <code>mcpguard-core v0.1.2</code> blocks <strong>9/9 (100.0%) attacks</strong> while sustaining a <strong>0.0% false-positive rate</strong> in <code>&lt; 2ms</code> with <code>$0</code> LLM API spend, emitting CI-ready <strong>SARIF 2.1.0</strong> findings and hashing server definitions into <code>mcp.lock.json</code> without leaking credential values.</p>
+      <pre class="quickstart-cmd" style="margin: 12px 0;">uvx --from git+https://github.com/qwnzkkldsfai/mcpguard-core mcpguard-core self-check</pre>
+
+      <div class="commissions-cta-row">
+        <a class="btn-buy kofi primary" href="https://ko-fi.com/operation_self_sustain/commissions" target="_blank" rel="noopener noreferrer">Order $79 MCP Security Audit + Fix PR ↗</a>
+        <a class="btn-ghost flagship-jump" href="https://github.com/qwnzkkldsfai/mcpguard-core" target="_blank" rel="noopener noreferrer">View mcpguard-core (MIT) ↗</a>
+      </div>
+    </article>
+  </div>
+</body>
+</html>

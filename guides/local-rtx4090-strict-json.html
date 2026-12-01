@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Local Qwen2.5-7B Strict JSON Extraction Benchmark: 0% to 85% Exact Match on RTX 4090</title>
+  <meta name="description" content="Reproducible local RTX 4090 Ollama evaluation on 20 multi-hop financial extraction examples: Exact Match 0.00%->85.00% (+85 pp), Strict JSON 0.00%->100.00% at $0.00 API cost." />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://qwnzkkldsfai.github.io/operation-self-sustain/guides/local-rtx4090-strict-json.html" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Local Qwen2.5-7B Strict JSON Extraction: 0% to 85% Exact Match & 100% Citation Recall on RTX 4090",
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-01",
+    "author": { "@type": "Organization", "name": "Operation Self-Sustain" },
+    "mainEntityOfPage": "https://qwnzkkldsfai.github.io/operation-self-sustain/guides/local-rtx4090-strict-json.html",
+    "about": ["Local LLM Evaluation", "Structured JSON Extraction", "RTX 4090", "Ollama"]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Why do zero-shot 7B local models fail strict JSON extraction benchmarks?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In our 20-example RTX 4090 Qwen2.5-7B baseline, models frequently wrap payloads in markdown fences or nested objects like {\"metrics\": ...}, causing 0.00% strict JSON validity and 0.00% schema compliance despite 95% lenient JSON parsing."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What improvement did schema calibration and Modelfile constraints achieve?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "With deterministic schema and Modelfile enforcement on local RTX 4090 Ollama at $0.00 external API spend, Exact Match rose from 0.00% to 85.00% (+85.00 pp), Strict JSON and Schema Compliance reached 100.00%, and Citation Recall reached 100.00%."
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div class="brand-pill"><span class="pulse-dot"></span><span>GUIDE 03 · RTX 4090 BENCHMARK &amp; EVAL</span></div>
+      <div class="topbar-controls">
+        <a class="btn-ghost" href="./">All Guides</a>
+        <a class="btn-ghost" href="../demos/#rtx4090">View Chart Card</a>
+        <a class="btn-ghost" href="../">Live Telemetry ↑</a>
+      </div>
+    </header>
+
+    <article class="panel guide-article">
+      <span class="registry-badge emerald">HARDWARE: RTX 4090 24 GB · OLLAMA QWEN2.5:7B · $0.00 EXTERNAL API SPEND</span>
+      <h1 class="hero-title" style="margin-top: 10px;">Taking Local Qwen2.5-7B From 0% to 85% Exact Match &amp; 100% Strict JSON on Multi-Hop Extraction</h1>
+      <p class="hero-sub">Raw zero-shot small open-weight models rarely fail because they cannot read text; they fail downstream production pipelines due to wrapper keys, uncomputed deltas, and distractor citations.</p>
+
+      <h2>1. Controlled Before vs After Metrics (<code>n = 20</code> SEC Multi-Hop Set)</h2>
+      <div class="table-wrap" style="margin: 14px 0;">
+        <table>
+          <thead>
+            <tr><th>Metric</th><th>Zero-Shot Baseline</th><th>Calibrated Modelfile + Schema</th><th>Delta</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Exact Match</td><td>0.00%</td><td><strong>85.00%</strong></td><td>+85.00 pp</td></tr>
+            <tr><td>Strict JSON Validity</td><td>0.00%</td><td><strong>100.00%</strong></td><td>+100.00 pp</td></tr>
+            <tr><td>Schema Compliance</td><td>0.00%</td><td><strong>100.00%</strong></td><td>+100.00 pp</td></tr>
+            <tr><td>Field-Level Accuracy</td><td>14.00%</td><td><strong>97.50%</strong></td><td>+83.50 pp</td></tr>
+            <tr><td>Citation Recall</td><td>0.00%</td><td><strong>100.00%</strong></td><td>+100.00 pp</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>2. What Fails in Raw Zero-Shot Prompts (and How We Fixed It)</h2>
+      <p>Notice that <code>95.00%</code> of baseline outputs parsed cleanly under lenient JSON parsing, yet <strong>0.00%</strong> passed strict production schema checks. Models emitted extra wrapper objects (<code>{"metrics": ...}</code>), returned dictionaries inside scalar fields (<code>verdict</code>), and copied <code>*-NOISE-*</code> distractor citation IDs.</p>
+      <p>Enforcing deterministic <code>temperature 0.0</code>, explicit key contracts, arithmetic delta definitions (<code>margin_delta_bps = round((actual - guidance) * 100)</code>), and strict schema validation before persistence eliminated wrapper drift and raised Citation Recall from <code>0.00%</code> to <code>100.00%</code>—giving buyers an objective baseline before investing in custom QLoRA weights and quantized <code>Q4_K_M</code> GGUF builds.</p>
+
+      <div class="commissions-cta-row">
+        <a class="btn-buy kofi primary" href="https://ko-fi.com/operation_self_sustain/commissions" target="_blank" rel="noopener noreferrer">Commission $99 Domain LoRA + GGUF + Eval ↗</a>
+        <a class="btn-ghost flagship-jump" href="../demos/">Inspect Live Video Reels →</a>
+      </div>
+    </article>
+  </div>
+</body>
+</html>

@@ -988,10 +988,77 @@ footer {
   border-top: 1px solid var(--border-dim);
 }
 
+.demo-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.demo-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.demo-desc {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.demo-media {
+  width: 100%;
+  max-width: 100%;
+  max-height: 360px;
+  object-fit: contain;
+  border-radius: 10px;
+  border: 1px solid var(--border-dim);
+  background: #050811;
+}
+
+.guide-article {
+  max-width: 880px;
+  margin: 0 auto 24px;
+  line-height: 1.65;
+}
+
+.guide-article h2 {
+  font-size: 1.15rem;
+  margin: 22px 0 10px;
+  color: var(--accent-cyan);
+}
+
+.guide-article p,
+.guide-article li {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+}
+
+.guide-article ul {
+  padding-left: 20px;
+}
+
+.guide-article code,
+.demo-desc code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid var(--border-dim);
+  padding: 1px 6px;
+  border-radius: 5px;
+  color: #cffafe;
+}
+
 @media (max-width: 900px) {
   .flagship-hero-strip,
   .compare-grid,
-  .commissions-grid {
+  .commissions-grid,
+  .demo-gallery-grid {
     grid-template-columns: 1fr;
   }
 }

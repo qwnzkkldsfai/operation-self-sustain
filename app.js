@@ -52,6 +52,8 @@
       dfyCard3Title: "Custom MCP Server / Security Audit + Fix PR",
       dfyCard3Desc: "Official MCP Registry compliant stdio/OCI server or mcpguard-core v0.1.2 rug-pull hardening + SARIF + pytest PR.",
       dfyCtaBtn: "Open Ko-fi Commissions (0-Day PayPal Hold) ↗",
+      dfyDemosLink: "Live Video Demos (7 PoCs + RTX 4090) →",
+      dfyGuidesLink: "3 AEO Tech Guides →",
       dfyMcpGuardLink: "MIT Security: mcpguard-core v0.1.2 ↗",
       secArsenalTitle: "⚡ 6-SKU Survival Arsenal & Drops (Ko-fi Instant PayPal Priority + Gumroad)",
       secArsenalTitleFmt: (n) => `⚡ ${n}-SKU Survival Arsenal & Drops (Ko-fi Instant PayPal Priority + Gumroad)`,
@@ -119,6 +121,8 @@
       dfyCard3Title: "定制 MCP Server / 安全抗投毒审计与修复 PR",
       dfyCard3Desc: "合规上架级 stdio/OCI Server 或基于 mcpguard-core v0.1.2 的投毒加固与 SARIF/pytest PR。",
       dfyCtaBtn: "前往 Ko-fi Commissions 委托定制（PayPal 0 天秒结算）↗",
+      dfyDemosLink: "实测视频与图文案例库 (7 PoCs + 4090) →",
+      dfyGuidesLink: "3 篇工程技术指南 (AEO) →",
       dfyMcpGuardLink: "MIT 安全守门员: mcpguard-core v0.1.2 ↗",
       secArsenalTitle: "⚡ 6-SKU 全系自救武器库与算力空投矩阵（Ko-fi 美元秒到账优先 + Gumroad）",
       secArsenalTitleFmt: (n) => `⚡ ${n}-SKU 全系自救武器库与算力空投矩阵（Ko-fi 美元秒到账优先 + Gumroad）`,
@@ -437,6 +441,8 @@
       ["dfyCard3Title", t.dfyCard3Title],
       ["dfyCard3Desc", t.dfyCard3Desc],
       ["dfyCtaBtn", t.dfyCtaBtn],
+      ["dfyDemosLink", t.dfyDemosLink],
+      ["dfyGuidesLink", t.dfyGuidesLink],
       ["dfyMcpGuardLink", t.dfyMcpGuardLink]
     ];
     dfyMap.forEach(function (pair) {

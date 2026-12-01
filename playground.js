@@ -310,7 +310,9 @@
   }
 
   function safeHref(url) {
-    return typeof url === "string" && /^https?:\/\//i.test(url.trim()) ? url.trim() : "#arsenal";
+    if (typeof url !== "string") return "#arsenal";
+    const trimmed = url.trim();
+    return /^https?:\/\/[^\s]+$/i.test(trimmed) ? trimmed : "#arsenal";
   }
 
   function runScan(rawText) {
@@ -447,7 +449,15 @@
     const setHref = function (id, url, label) {
       const node = byId(id);
       if (!node) return;
-      node.href = safeHref(url);
+      const safe = safeHref(url);
+      node.href = safe;
+      if (safe === "#arsenal") {
+        node.removeAttribute("target");
+        node.removeAttribute("rel");
+      } else {
+        node.target = "_blank";
+        node.rel = "noopener noreferrer";
+      }
       if (label) node.textContent = label;
     };
 
