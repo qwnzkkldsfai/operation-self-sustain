@@ -64,7 +64,7 @@
       <h2>1. Six High-Signal Static Audit Rules (<code>MG-001..MG-006</code>)</h2>
       <ul>
         <li><strong><code>MG-001</code> Indirect Prompt Injection</strong>: Detects hidden <code>&lt;IMPORTANT&gt;</code> / system-override tags and Base64-obfuscated payloads inside tool docstrings.</li>
-        <li><strong><code>MG-002</code> Cross-Server Tool Shadowing</strong>: Flags duplicate or lookalike tool names colliding across server definitions.</li>
+        <li><strong><code>MG-002</code> Cross-Server Tool Shadowing</strong>: Flags exact duplicate/cross-server tool name collisions and override-hijack descriptions across server definitions.</li>
         <li><strong><code>MG-003</code> Unpinned Package &amp; Piped Shell Execution</strong>: Catches <code>curl | bash</code> and floating <code>npx</code> / <code>bunx</code> package invocations lacking explicit version pinning.</li>
         <li><strong><code>MG-004</code> Plaintext Secret Exposure</strong>: Flags live API secrets while cleanly exempting safe templates such as <code>${VAR}</code> or <code>${input:...}</code>.</li>
         <li><strong><code>MG-005</code> Cleartext Remote Transport</strong>: Alerts on non-loopback <code>http://</code> SSE/HTTP URLs.</li>

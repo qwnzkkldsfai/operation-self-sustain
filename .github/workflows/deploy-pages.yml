@@ -31,6 +31,13 @@ jobs:
         run: |
           mkdir -p _site
           cp index.html app.js playground.js styles.css config.js ledger.json og-card.png robots.txt sitemap.xml .nojekyll _site/
+          cp -R demos guides _site/
+          test -f _site/demos/index.html
+          test -f _site/demos/media/poc8_sample_clip_01.mp4
+          test -f _site/guides/index.html
+          test -f _site/guides/zero-agpl-graphrag-mcp.html
+          test -f _site/guides/mcp-tool-poisoning-sarif.html
+          test -f _site/guides/local-rtx4090-strict-json.html
 
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v3

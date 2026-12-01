@@ -68,8 +68,8 @@
       <h2>2. Hidden AGPL Contamination in Python Document Stacks</h2>
       <p>Many commercial RAG starters silently pull in <code>PyMuPDF</code> (<code>import fitz</code>), whose AGPL-3.0 license can taint proprietary SaaS distributions unless commercial seats are purchased. A deterministic AST dependency audit detects <code>fitz</code>/<code>pymupdf</code> imports and substitutes clean permissive parsers:</p>
       <ul>
-        <li><strong>Text &amp; Tables</strong>: MIT <code>pdfplumber</code> + Apache-2.0 <code>Docling</code></li>
-        <li><strong>Geometry &amp; Page Splitting</strong>: BSD-3-Clause <code>pypdf</code> (<code>5.9.0</code>) + Apache-2.0 <code>pypdfium2</code></li>
+        <li><strong>Text &amp; Tables</strong>: MIT <code>pdfplumber</code> + MIT <code>Docling</code></li>
+        <li><strong>Geometry, OCR &amp; Splitting</strong>: BSD-3-Clause <code>pypdf</code> (<code>5.9.0</code>) + Apache-2.0 <code>pypdfium2</code> &amp; <code>RapidOCR</code></li>
       </ul>
 
       <h2>3. Reproduce Locally via Official MCP Registry (<code>0</code> Config)</h2>
