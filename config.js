@@ -1,7 +1,7 @@
 /**
  * Storefront, Done-For-You Ko-fi Commissions & Open-Core Configuration for "29 Days to Survive".
  * All 6 SKUs (6 Ko-fi Shop + 6 Gumroad Direct checkout URLs), Done-For-You Ko-fi Commissions,
- * and open-core MIT repositories (Gemini_Hub v0.1.2 + VaultGraph Core v0.1.4 + mcpguard-core v0.1.2 on Official MCP Registry) are active below.
+ * and open-core MIT repositories (Gemini_Hub v0.1.2 + VaultGraph Core v0.1.5 + mcpguard-core v0.1.3 on Official MCP Registry) are active below.
  * With prioritizeKofiWhenAvailable enabled, app.js prioritizes Ko-fi Instant PayPal USD first.
  */
 window.SURVIVAL_CONFIG = {

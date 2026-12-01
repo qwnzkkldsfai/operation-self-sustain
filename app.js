@@ -24,7 +24,7 @@
       units: ["DAYS", "HOURS", "MINS", "SECS"],
       cutoffBanner:
         "Settlement Priority Active: All 6 SKUs prioritize Ko-fi Instant PayPal USD ($0 floor, 0-day hold). Gumroad carries a 7-day hold, Friday $100 payout floor, and 1-3 week new-account first-payout review (Dec 18 hard cutoff).",
-      mcpRegistryBadge: "Official MCP Registry: io.github.qwnzkkldsfai/vaultgraph-core · v0.1.4 (mcpb + oci)",
+      mcpRegistryBadge: "Official MCP Registry: io.github.qwnzkkldsfai/vaultgraph-core · v0.1.5 (mcpb + oci)",
       uvxQuickstartTitle: "VaultGraph Core (MIT) · 1-Line Zero-Setup Quickstart",
       uvxQuickstartMeta:
         "Sample Golden Eval: +50.00 pp Coverage@2 in <1s at $0 API spend (Full 36-query Pro/Bundle benchmark: 91.11% Precision@5).",
@@ -32,7 +32,7 @@
         "+50.00 pp Coverage@2 (sample)",
         "<1s runtime",
         "$0 API spend",
-        "Official MCP Registry v0.1.4 (mcpb + oci)"
+        "Official MCP Registry v0.1.5 (mcpb + oci)"
       ],
       uvxCopyBtn: "Copy Command",
       uvxCopiedBtn: "Copied ✓",
@@ -50,11 +50,11 @@
       dfyCard2Desc: "Finished SafeTensors adapters, Q4_K_M GGUF, Ollama Modelfile & strict JSON schema before/after benchmark.",
       dfyCard3Tier: "$79 AUDIT / PR · $149 CUSTOM MCP",
       dfyCard3Title: "Custom MCP Server / Security Audit + Fix PR",
-      dfyCard3Desc: "Official MCP Registry compliant stdio/OCI server or mcpguard-core v0.1.2 rug-pull hardening + SARIF + pytest PR.",
+      dfyCard3Desc: "Official MCP Registry compliant stdio/OCI server or mcpguard-core v0.1.3 rug-pull hardening + SARIF + pytest PR.",
       dfyCtaBtn: "Open Ko-fi Commissions (0-Day PayPal Hold) ↗",
       dfyDemosLink: "Live Video Demos (7 PoCs + RTX 4090) →",
       dfyGuidesLink: "3 AEO Tech Guides →",
-      dfyMcpGuardLink: "MIT Security: mcpguard-core v0.1.2 ↗",
+      dfyMcpGuardLink: "MIT Security: mcpguard-core v0.1.3 ↗",
       secArsenalTitle: "⚡ 6-SKU Survival Arsenal & Drops (Ko-fi Instant PayPal Priority + Gumroad)",
       secArsenalTitleFmt: (n) => `⚡ ${n}-SKU Survival Arsenal & Drops (Ko-fi Instant PayPal Priority + Gumroad)`,
       secOpsTitle: "🛰️ Transparent Compute, Audit & Revenue Log",
@@ -93,7 +93,7 @@
       units: ["天", "时", "分", "秒"],
       cutoffBanner:
         "资金结算优先级（已全系激活）：全系 6 个 SKU 已优先主推 Ko-fi PayPal 美元实时秒到账（$0 门槛、0 天冻结期）；Gumroad 存在 7 天冻结期 + 周五满 $100 打款门槛 + 新账号首笔 1-3 周风控复核（12 月 18 日后下单无法在续订前入账）。",
-      mcpRegistryBadge: "官方 MCP Registry 已激活: io.github.qwnzkkldsfai/vaultgraph-core · v0.1.4 (mcpb + oci)",
+      mcpRegistryBadge: "官方 MCP Registry 已激活: io.github.qwnzkkldsfai/vaultgraph-core · v0.1.5 (mcpb + oci)",
       uvxQuickstartTitle: "VaultGraph Core (MIT) · 零配置一行极速体验",
       uvxQuickstartMeta:
         "Sample 评测基准：+50.00 pp Coverage@2 · <1s · $0 API 消耗（完整 36 题 Pro/全家桶基准：91.11% Precision@5）。",
@@ -101,7 +101,7 @@
         "样本集 +50.00 pp Coverage@2",
         "<1s 极速完成",
         "$0 API 零费用",
-        "官方 MCP Registry v0.1.4 (mcpb + oci)"
+        "官方 MCP Registry v0.1.5 (mcpb + oci)"
       ],
       uvxCopyBtn: "复制命令",
       uvxCopiedBtn: "已复制 ✓",
@@ -119,11 +119,11 @@
       dfyCard2Desc: "交付 SafeTensors 权重、Q4_K_M GGUF 量化模型、Modelfile 及微调前后严格 JSON 对比报表。",
       dfyCard3Tier: "$79 加固审计 PR · $149 定制 MCP",
       dfyCard3Title: "定制 MCP Server / 安全抗投毒审计与修复 PR",
-      dfyCard3Desc: "合规上架级 stdio/OCI Server 或基于 mcpguard-core v0.1.2 的投毒加固与 SARIF/pytest PR。",
+      dfyCard3Desc: "合规上架级 stdio/OCI Server 或基于 mcpguard-core v0.1.3 的投毒加固与 SARIF/pytest PR。",
       dfyCtaBtn: "前往 Ko-fi Commissions 委托定制（PayPal 0 天秒结算）↗",
       dfyDemosLink: "实测视频与图文案例库 (7 PoCs + 4090) →",
       dfyGuidesLink: "3 篇工程技术指南 (AEO) →",
-      dfyMcpGuardLink: "MIT 安全守门员: mcpguard-core v0.1.2 ↗",
+      dfyMcpGuardLink: "MIT 安全守门员: mcpguard-core v0.1.3 ↗",
       secArsenalTitle: "⚡ 6-SKU 全系自救武器库与算力空投矩阵（Ko-fi 美元秒到账优先 + Gumroad）",
       secArsenalTitleFmt: (n) => `⚡ ${n}-SKU 全系自救武器库与算力空投矩阵（Ko-fi 美元秒到账优先 + Gumroad）`,
       secOpsTitle: "🛰️ 透明算力消耗、工单验收与净收支日志",

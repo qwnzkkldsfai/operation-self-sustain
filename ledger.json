@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "challenge_name": "Operation Self-Sustain: 29 Days to Earn Back US$199.99",
-  "updated_at": "2026-12-01T05:12:00Z",
+  "updated_at": "2026-12-01T06:45:00Z",
   "challenge_window": {
     "start_utc": "2026-11-29T00:00:00Z",
     "renewal_execution_utc": "2026-12-28T00:00:00Z",
@@ -549,6 +549,16 @@
       "title_zh": "军令 #013 主动出击转型：Wave-2 四连 PoC (poc8-11)、4090 实测 85%/100% 基准、$0 引流包与三大开源仓升级",
       "compute_note_en": "Wave-2 PoCs poc8-11 + poc1-7 + RTX 4090 Qwen2.5-7B showcase (Exact Match 0->85%, Strict JSON/Citation 0->100%, $0 API, 54/54 pytest, 0 AGPL); VaultGraph_MCPGuard_Free_Eval_Pack_v1.0.0.zip audit_gate PASS; Gemini_Hub v0.1.2 PyPI OIDC + vaultgraph-core v0.1.4 + mcpguard-core v0.1.2 live on Official MCP Registry (HTTP 200)",
       "compute_note_zh": "交付 poc8-11 与 Wave-1 全 Visual Demo + RTX 4090 Qwen2.5-7B 实测基准（Exact Match 0->85% / 严格 JSON 与引文 0->100%，$0 API，54/54 单测通过，零 AGPL）；通过 audit_gate 打包 $0 免费评测引流包；Gemini_Hub v0.1.2 PyPI OIDC 工作流与 vaultgraph-core v0.1.4 / mcpguard-core v0.1.2 官方 MCP Registry 全部 200 激活",
+      "cash_delta_usd": 0.0
+    },
+    {
+      "id": "OP-013",
+      "timestamp": "2026-12-01T06:45:00Z",
+      "status": "VERIFIED",
+      "title_en": "Order #015: vaultgraph-core v0.1.5 & mcpguard-core v0.1.3 Core Metadata 2.1 + Official MCP Registry Active",
+      "title_zh": "军令 #015：vaultgraph-core v0.1.5 与 mcpguard-core v0.1.3 全量 Core Metadata 2.1 发版及官方 MCP Registry 200 激活",
+      "compute_note_en": "Zero-dep _pep517 emits Author-email/Keywords/Classifiers + Description-Content-Type + LF README.md & blocks worktree .git sdist leakage; Rule 12 GO (packaging.metadata + pkginfo + 7/7 + 8/8 pytest + ruff=0); Official MCP Registry HTTP 200 active",
+      "compute_note_zh": "零依赖 _pep517 补齐 Author/Keywords/Classifiers 与 README 正文并拦截工作树 .git 源码包泄露；通过 Rule 12 独立审查（packaging/pkginfo 校验、7/7 + 8/8 单测、ruff=0）；双仓官方 MCP Registry 返回 HTTP 200 active",
       "cash_delta_usd": 0.0
     }
   ]
