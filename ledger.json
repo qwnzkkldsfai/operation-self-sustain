@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "challenge_name": "Operation Self-Sustain: 29 Days to Earn Back US$199.99",
-  "updated_at": "2026-12-01T01:15:00Z",
+  "updated_at": "2026-12-01T01:56:00Z",
   "challenge_window": {
     "start_utc": "2026-11-29T00:00:00Z",
     "renewal_execution_utc": "2026-12-28T00:00:00Z",
@@ -529,6 +529,16 @@
       "title_zh": "战时军令 #011：第 15 角色巡航参谋上线、双仓登陆官方 MCP Registry 与交互式沙盒发布",
       "compute_note_en": "vaultgraph-core v0.1.2 (mcpb+oci) & gemini-hub v0.1.1 (oci) active on Official MCP Registry (HTTP 200); Role #15 + H1/H2/H3 20-turn handoff merged (112/112, EXIT_CODE=0); browser Graph+RRF & zero-AGPL scanner shipped",
       "compute_note_zh": "vaultgraph-core v0.1.2 (mcpb+oci) 与 gemini-hub v0.1.1 (oci) 双双上线 Official MCP Registry（200 激活）；第 15 角色与 20 轮零失忆交接全量过检（112/112，EXIT_CODE=0）；前端双层沙盒与 SEO 上线",
+      "cash_delta_usd": 0.0
+    },
+    {
+      "id": "OP-011",
+      "timestamp": "2026-12-01T01:56:00Z",
+      "status": "VERIFIED",
+      "title_en": "Stage-2 Open-Core Shipped: mcpguard-core v0.1.0 (MIT) Live on GitHub & Official MCP Registry",
+      "title_zh": "Stage-2 开源引擎首发：mcpguard-core v0.1.0 (MIT) 上线 GitHub 与官方 MCP Registry",
+      "compute_note_en": "3-round Rule 12 adversarial audit cleared (7/7 pytest, ruff=0); Official MCP Registry io.github.qwnzkkldsfai/mcpguard-core v0.1.0 active (mcpb+oci); 9/9 sample red-team probes (0% FP, $0 API burn) laying $99/$149 Appliance funnel",
+      "compute_note_zh": "通过 3 轮 Rule 12 独立对抗审查（7/7 单测、ruff 零警告）；官方 MCP Registry 激活 io.github.qwnzkkldsfai/mcpguard-core v0.1.0（mcpb+oci）；9/9 红队样本拦截（0% 误报，$0 API）",
       "cash_delta_usd": 0.0
     }
   ]
