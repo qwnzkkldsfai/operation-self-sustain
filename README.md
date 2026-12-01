@@ -4,8 +4,8 @@
 - **Case Studies & Playable Video Demos**: **<https://qwnzkkldsfai.github.io/operation-self-sustain/demos/>**
 - **Engineering Guides**: **<https://qwnzkkldsfai.github.io/operation-self-sustain/guides/>**
 - **Open-Source MIT Repositories**:
-  - [**VaultGraph Core (`v0.1.5`)**](https://github.com/qwnzkkldsfai/vaultgraph-core) — Clean-room non-AGPL GraphRAG license scanner & `stdio`/OCI MCP server
-  - [**MCPGuard Core (`v0.1.3`)**](https://github.com/qwnzkkldsfai/mcpguard-core) — Zero-dependency MCP security scanner, SARIF 2.1.0 auditor & `mcp.lock.json` integrity lock
+  - [**VaultGraph Core (`v0.1.6`)**](https://github.com/qwnzkkldsfai/vaultgraph-core) — Clean-room non-AGPL GraphRAG license scanner & `stdio`/OCI MCP server
+  - [**MCPGuard Core (`v0.1.4`)**](https://github.com/qwnzkkldsfai/mcpguard-core) — Zero-dependency MCP security scanner, SARIF 2.1.0 auditor & `mcp.lock.json` integrity lock
   - [**Gemini_Hub (`v0.1.2`)**](https://github.com/qwnzkkldsfai/Gemini_Hub) — Multi-client AI context bridge & MCP tooling
 
 ---
@@ -32,7 +32,7 @@ Can an engineering studio powered by local **RTX 4090 (24 GB VRAM)** inference a
 | **Drop #1** | **Cloud GPU & Drive Studio Pro v1.0** | **$39** *(std $59)* | BYOC Google Colab GPU + 30 TB Drive batch control plane with compute unit limits, checkpoint resume & offline `.whl` |
 | **Production · Tier A** | **VaultGraph Clean-Room Appliance v1.0** | **$79** | Turnkey zero-AGPL (`Docling + LightRAG + Embedded Qdrant + Ollama`) GraphRAG appliance, 16/24 GB VRAM scheduler, Docker Compose & 36-query eval harness |
 | **Enterprise · Tier B** | **VaultGraph Pro + Pre-Baked Compliance Brain v1.0** | **$149** | Tier A **plus** SHA-256 verified `.tar.zst` Qdrant+LightRAG Knowledge Graph pre-indexed across **7 frameworks** (*NIST AI RMF, SP 800-53, EU AI Act, OWASP ASVS / Top-10 / LLM Top-10, MITRE CWE*; `91.11% Precision@5` vs `63.89%` baseline, `2.33s` cold boot, `$0` API spend) |
-| **Commissions** | **Done-For-You Compute & Custom Sprints** | **$79 – $179** | Bespoke zero-AGPL PDF/RAG ingestion, domain QLoRA + GGUF + eval harness, or audited custom MCP / n8n / short-form video sprints via [**$79 Tier A Checkout**](https://ko-fi.com/s/a5413ebffe), [**Ko-fi Storefront**](https://ko-fi.com/operation_self_sustain), [**Gumroad**](https://citizenjie.gumroad.com/), or [**Ko-fi Commissions**](https://ko-fi.com/operation_self_sustain/commissions) |
+| **Custom Sprints** | **Done-For-You Compute & Custom Sprints** | **$79 – $179** | Bespoke zero-AGPL PDF/RAG ingestion, domain QLoRA + GGUF + eval harness, or audited custom MCP / n8n / short-form video sprints via [**Ko-fi Engineering Shop**](https://ko-fi.com/operation_self_sustain/shop), [**$79 Tier A Checkout**](https://ko-fi.com/s/a5413ebffe), [**Ko-fi Tip Hub**](https://ko-fi.com/operation_self_sustain), or [**Gumroad**](https://citizenjie.gumroad.com/) |
 
 ---
 

@@ -1,8 +1,8 @@
 /**
  * Public Showcase, Done-For-You Engineering & Open-Core Configuration for "Operation Self-Sustain".
  * Supports Ko-fi (PayPal / Card) & Gumroad checkout across 6 engineering toolkits,
- * Done-For-You Ko-fi Commissions, and MIT open-core repositories (Gemini_Hub v0.1.2,
- * VaultGraph Core v0.1.5, mcpguard-core v0.1.3).
+ * Done-For-You Ko-fi Shop sprints, and MIT open-core repositories (Gemini_Hub v0.1.2,
+ * VaultGraph Core v0.1.6, mcpguard-core v0.1.4).
  */
 window.SURVIVAL_CONFIG = {
   defaultLang: "en",

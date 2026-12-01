@@ -24,7 +24,7 @@
       units: ["DAYS", "HOURS", "MINS", "SECS"],
       cutoffBanner:
         "Instant Digital Delivery: All engineering toolkits and custom automation sprints support checkout via Ko-fi (PayPal / Card) or Gumroad.",
-      mcpRegistryBadge: "Official MCP Registry: io.github.qwnzkkldsfai/vaultgraph-core · v0.1.5 (mcpb + oci)",
+      mcpRegistryBadge: "Official MCP Registry: io.github.qwnzkkldsfai/vaultgraph-core · v0.1.6 (mcpb + oci)",
       uvxQuickstartTitle: "VaultGraph Core (MIT) · 1-Line Zero-Setup Quickstart",
       uvxQuickstartMeta:
         "Sample Golden Eval: +50.00 pp Coverage@2 in <1s at $0 API spend (Full 36-query Pro/Bundle benchmark: 91.11% Precision@5).",
@@ -32,16 +32,16 @@
         "+50.00 pp Coverage@2 (sample)",
         "<1s runtime",
         "$0 API spend",
-        "Official MCP Registry v0.1.5 (mcpb + oci)"
+        "Official MCP Registry v0.1.6 (mcpb + oci)"
       ],
       uvxCopyBtn: "Copy Command",
       uvxCopiedBtn: "Copied ✓",
       uvxCopiedStatus: "Copied to clipboard",
       uvxCopyFailedStatus: "Select & copy command manually",
-      dfyBadge: "DONE-FOR-YOU ENGINEERING & AI SPRINTS · KO-FI COMMISSIONS",
+      dfyBadge: "DONE-FOR-YOU ENGINEERING & AI SPRINTS · KO-FI SHOP",
       dfyTitle: "⚡ Proof-First Compute Deliverables & Bespoke Automation Sprints",
       dfyMeta:
-        "Live RTX 4090 Qwen2.5-7B Showcase (0.00% -> 85.00% Exact Match / 100.00% Citation Recall, $0 API) alongside 16 playable n8n HMAC/DLQ, 9:16 XMEML Shorts, light-mode pixel thumbnail & fact-cited carousel demos. Direct instant PayPal/Card checkout available via Ko-fi Tier A ($79), Ko-fi Store, Gumroad, or Ko-fi Commissions.",
+        "Live RTX 4090 Qwen2.5-7B Showcase (0.00% -> 85.00% Exact Match / 100.00% Citation Recall, $0 API) alongside 16 playable n8n HMAC/DLQ, 9:16 XMEML Shorts, light-mode pixel thumbnail & fact-cited carousel demos. Direct instant PayPal/Card checkout available via Ko-fi Shop, $79 Tier A, Tip Hub, or Gumroad ($0+ Free Eval Pack).",
       dfyCard1Tier: "$79 STARTER · $149 ENTERPRISE",
       dfyCard1Title: "Clean-Room PDF/Docs -> JSONL & Offline RAG",
       dfyCard1Desc: "Zero-AGPL Docling/pdfplumber extraction + embedded Qdrant/Graph snapshot + 30-query Precision@5 eval report.",
@@ -51,7 +51,7 @@
       dfyCard3Tier: "$79 N8N / MCP AUDIT · $149 SPRINT",
       dfyCard3Title: "n8n Webhooks, Custom MCP & Video/Carousel Systems",
       dfyCard3Desc: "Bidirectional HMAC/DLQ n8n JSONs (#poc15), XMEML Shorts (#poc16), light-mode pixel kits (#poc17), or grounded carousels (#poc18).",
-      dfyCtaBtn: "Commission Custom Sprint on Ko-fi ↗",
+      dfyCtaBtn: "Browse Ko-fi Engineering Shop ↗",
       dfyDirectStoreBtn: "$79 Tier A Checkout ↗",
       dfyTipFallbackBtn: "Ko-fi Store & Tip Hub ↗",
       dfyFreePackBtn: "Free $0+ RAG + Security Pack ↗",
@@ -62,7 +62,7 @@
       dfyN8nDemoLink: "n8n HMAC & Airtable (#poc15) →",
       dfyVideoDemoLink: "Reels, XMEML & Carousels (#poc18) →",
       dfyGuidesLink: "3 Engineering Guides →",
-      dfyMcpGuardLink: "MIT Security: mcpguard-core v0.1.3 ↗",
+      dfyMcpGuardLink: "MIT Security: mcpguard-core v0.1.4 ↗",
       secArsenalTitle: "⚡ 6 Engineering Toolkits & Automation Drops (Ko-fi & Gumroad)",
       secArsenalTitleFmt: (n) => `⚡ ${n} Engineering Toolkits & Automation Drops (Ko-fi & Gumroad)`,
       secReleasesTitle: "🚀 Open-Core Releases & Verified Case Studies",
@@ -97,7 +97,7 @@
       units: ["天", "时", "分", "秒"],
       cutoffBanner:
         "下单交付说明：全系工程套件与按单定制服务均支持 Ko-fi (PayPal / 银行卡) 与 Gumroad 即时获取。",
-      mcpRegistryBadge: "官方 MCP Registry 已激活: io.github.qwnzkkldsfai/vaultgraph-core · v0.1.5 (mcpb + oci)",
+      mcpRegistryBadge: "官方 MCP Registry 已激活: io.github.qwnzkkldsfai/vaultgraph-core · v0.1.6 (mcpb + oci)",
       uvxQuickstartTitle: "VaultGraph Core (MIT) · 零配置一行极速体验",
       uvxQuickstartMeta:
         "Sample 评测基准：+50.00 pp Coverage@2 · <1s · $0 API 消耗（完整 36 题 Pro/全家桶基准：91.11% Precision@5）。",
@@ -105,16 +105,16 @@
         "样本集 +50.00 pp Coverage@2",
         "<1s 极速完成",
         "$0 API 零费用",
-        "官方 MCP Registry v0.1.5 (mcpb + oci)"
+        "官方 MCP Registry v0.1.6 (mcpb + oci)"
       ],
       uvxCopyBtn: "复制命令",
       uvxCopiedBtn: "已复制 ✓",
       uvxCopiedStatus: "已复制到剪贴板",
       uvxCopyFailedStatus: "请手动选中命令复制",
-      dfyBadge: "按单交付定制工程与 AI 算力服务 · KO-FI COMMISSIONS",
+      dfyBadge: "按单交付定制工程与 AI 算力服务 · KO-FI 即时商店",
       dfyTitle: "⚡ 先验实测案例再合作：成品交付工坊与自动化定制",
       dfyMeta:
-        "RTX 4090 Qwen2.5-7B 实测基准（0.00% -> 85.00% Exact Match / 100% 引文召回，$0 API）配套 16 个可播放实测演示（n8n HMAC/DLQ、双流 XMEML 竖屏短视频、浅色极简像素封面与溯源信息图）。支持直达 $79 Tier A 结账、Ko-fi 商店、Gumroad 或 Commissions 委托。",
+        "RTX 4090 Qwen2.5-7B 实测基准（0.00% -> 85.00% Exact Match / 100% 引文召回，$0 API）配套 16 个可播放实测演示（n8n HMAC/DLQ、双流 XMEML 竖屏短视频、浅色极简像素封面与溯源信息图）。支持直达 Ko-fi 商店、$79 Tier A 即时结账、打赏主页或 Gumroad（$0+ 免费评测合集）。",
       dfyCard1Tier: "$79 起步版 · $149 企业级",
       dfyCard1Title: "零 AGPL 杂乱文档清洗 -> JSONL 与离线 RAG",
       dfyCard1Desc: "Docling/pdfplumber 表格提取 + 内嵌 Qdrant/Graph 快照 + 30 题 Precision@5 评测报告。",
@@ -124,7 +124,7 @@
       dfyCard3Tier: "$79 审计 / n8n · $149 定制冲刺",
       dfyCard3Title: "n8n 工作流、定制 MCP 与溯源视频/封面工程流",
       dfyCard3Desc: "双向 HMAC/DLQ n8n JSON（#poc15）、XMEML 短视频（#poc16）、浅色像素封面（#poc17）或溯源信息图（#poc18）。",
-      dfyCtaBtn: "前往 Ko-fi Commissions 委托定制 ↗",
+      dfyCtaBtn: "浏览 Ko-fi 即时交付商店 ↗",
       dfyDirectStoreBtn: "$79 Tier A 直拍结账 ↗",
       dfyTipFallbackBtn: "Ko-fi 商店与打赏主页 ↗",
       dfyFreePackBtn: "免费领取 $0+ 评测合集 ↗",
@@ -135,7 +135,7 @@
       dfyN8nDemoLink: "n8n 双向签名与同步 (#poc15) →",
       dfyVideoDemoLink: "短视频/XMEML/溯源图 (#poc18) →",
       dfyGuidesLink: "3 篇工程技术白皮书 →",
-      dfyMcpGuardLink: "MIT 安全守门员: mcpguard-core v0.1.3 ↗",
+      dfyMcpGuardLink: "MIT 安全守门员: mcpguard-core v0.1.4 ↗",
       secArsenalTitle: "⚡ 6 款工程化套件与开发武器库（Ko-fi 与 Gumroad 即时交付）",
       secArsenalTitleFmt: (n) => `⚡ ${n} 款工程化套件与开发武器库（Ko-fi 与 Gumroad 即时交付）`,
       secReleasesTitle: "🚀 开源仓库近期发布与可复现案例库",
@@ -485,7 +485,7 @@
     );
     wireSafeExternalLink(
       "dfyCtaBtn",
-      (CFG.links && CFG.links.kofiCommissions !== undefined) ? CFG.links.kofiCommissions : "https://ko-fi.com/operation_self_sustain/commissions"
+      (CFG.links && CFG.links.kofiStorefront !== undefined) ? CFG.links.kofiStorefront : "https://ko-fi.com/operation_self_sustain/shop"
     );
     wireSafeExternalLink(
       "dfyDirectStoreBtn",

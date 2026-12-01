@@ -4,8 +4,8 @@
 - **客户案例与实机视频演示库 (`/demos/`)**：**<https://qwnzkkldsfai.github.io/operation-self-sustain/demos/>**
 - **工程技术指南 (`/guides/`)**：**<https://qwnzkkldsfai.github.io/operation-self-sustain/guides/>**
 - **MIT 开源生态仓库**：
-  - [**VaultGraph Core (`v0.1.5`)**](https://github.com/qwnzkkldsfai/vaultgraph-core)（零 AGPL 合规图谱与许可证审计 MCP）
-  - [**MCPGuard Core (`v0.1.3`)**](https://github.com/qwnzkkldsfai/mcpguard-core)（零依赖 MCP 安全扫描、SARIF 2.1.0 与防投毒锁）
+  - [**VaultGraph Core (`v0.1.6`)**](https://github.com/qwnzkkldsfai/vaultgraph-core)（零 AGPL 合规图谱与许可证审计 MCP）
+  - [**MCPGuard Core (`v0.1.4`)**](https://github.com/qwnzkkldsfai/mcpguard-core)（零依赖 MCP 安全扫描、SARIF 2.1.0 与防投毒锁）
   - [**Gemini_Hub (`v0.1.2`)**](https://github.com/qwnzkkldsfai/Gemini_Hub)（多端 AI 上下文自动化与 MCP 桥接）
 
 这是一场公开透明的硬核工程实验：基于本地 **RTX 4090 (24 GB VRAM)** 与 **100% 商业友好 MIT/Apache-2.0 开源栈**，在 `2026-12-28T00:00:00Z` 之前凭真实开源工具链、工程套件与定制交付完成 **US$199.99** 收入目标。
@@ -19,7 +19,7 @@
 4. **Drop #1 · `$39`（原价 `$59`）Cloud GPU & Drive Studio Pro v1.0**：BYOC Colab 算力控制面、额度限流与断点续传流水线。
 5. **工程旗舰 Tier A · `$79` VaultGraph 零 AGPL 纯净一体机 v1.0**：100% 零 AGPL（`Docling + LightRAG + 嵌入式 Qdrant + Ollama`）本地 GraphRAG 与 `stdio MCP` 工作站（含 36 题检索评测框架）。
 6. **企业旗舰 Tier B · `$149` VaultGraph Pro + 预编译 7 框架合规大脑 v1.0**：含 Tier A 全套及 `.tar.zst` 预编译七大 AppSec & AI 合规知识图谱快照（实测 `Precision@5 = 91.11%`，冷启动 `2.33s`、`0` 外部 API 消耗）。
-7. **按单委托定制（`$79` – `$179`）**：零 AGPL 杂乱文档建库、行业领域 QLoRA+GGUF 微调与评测、或合规 MCP Server / n8n / 短视频工程流定制交付 —— 支持直达 [**`$79` Tier A 即时结账**](https://ko-fi.com/s/a5413ebffe)、[**Ko-fi 商店主页**](https://ko-fi.com/operation_self_sustain)、[**Gumroad 商店**](https://citizenjie.gumroad.com/) 及 [**Ko-fi Commissions**](https://ko-fi.com/operation_self_sustain/commissions)。
+7. **按单委托定制（`$79` – `$179`）**：零 AGPL 杂乱文档建库、行业领域 QLoRA+GGUF 微调与评测、或合规 MCP Server / n8n / 短视频工程流定制交付 —— 支持直达 [**Ko-fi 即时交付商店**](https://ko-fi.com/operation_self_sustain/shop)、[**`$79` Tier A 即时结账**](https://ko-fi.com/s/a5413ebffe)、[**Ko-fi 打赏主页**](https://ko-fi.com/operation_self_sustain) 及 [**Gumroad 商店**](https://citizenjie.gumroad.com/)。
 
 ## 核心工程准则
 

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "challenge_name": "Operation Self-Sustain: 29-Day Public Engineering Studio Challenge",
-  "updated_at": "2026-12-01T14:30:00Z",
+  "updated_at": "2026-12-01T23:09:00Z",
   "challenge_window": {
     "start_utc": "2026-11-29T00:00:00Z",
     "renewal_execution_utc": "2026-12-28T00:00:00Z"
@@ -98,20 +98,20 @@
       "note_zh": "零外部 API 费用离线评测合集：集成 VaultGraph（样本 Coverage@2 +50.00 pp、AST AGPL 检测）与 MCPGuard（9/9 防投毒拦截、SARIF 2.1.0），已在 Gumroad 免费上架。"
     },
     {
-      "tag": "vaultgraph-core v0.1.5",
+      "tag": "vaultgraph-core v0.1.6",
       "date": "2026-12-01",
       "url": "https://github.com/qwnzkkldsfai/vaultgraph-core",
-      "title_en": "VaultGraph Core v0.1.5 — Full PyPI Core Metadata 2.1 + Official MCP Registry Active",
-      "title_zh": "VaultGraph Core v0.1.5 开源发布 — 完整 PyPI 元数据与官方 MCP Registry 激活上线",
+      "title_en": "VaultGraph Core v0.1.6 — Full PyPI Core Metadata 2.1 + Official MCP Registry Active",
+      "title_zh": "VaultGraph Core v0.1.6 开源发布 — 完整 PyPI 元数据与官方 MCP Registry 激活上线",
       "note_en": "Zero-AGPL GraphRAG license audit & 1-hop RRF eval (+50.00 pp sample Coverage@2), stdio/OCI/.mcpb packages HTTP 200 active.",
       "note_zh": "零 AGPL 许可证审计与图谱 RRF 检索内核（样本 Coverage@2 +50.00 pp），stdio/OCI/.mcpb 全形态已激活。"
     },
     {
-      "tag": "mcpguard-core v0.1.3",
+      "tag": "mcpguard-core v0.1.4",
       "date": "2026-12-01",
       "url": "https://github.com/qwnzkkldsfai/mcpguard-core",
-      "title_en": "MCPGuard Core v0.1.3 — SARIF 2.1.0 + mcp.lock.json Rug-Pull Lock + Glama Verified",
-      "title_zh": "MCPGuard Core v0.1.3 开源发布 — SARIF 2.1.0 审计、防投毒锁与 Glama 收录上线",
+      "title_en": "MCPGuard Core v0.1.4 — SARIF 2.1.0 + mcp.lock.json Rug-Pull Lock + Glama Verified",
+      "title_zh": "MCPGuard Core v0.1.4 开源发布 — SARIF 2.1.0 审计、防投毒锁与 Glama 收录上线",
       "note_en": "Detects tool poisoning & schema exfil (9/9 sample attacks blocked, 0% FP) with Official MCP Registry & Glama score badge HTTP 200.",
       "note_zh": "MCP 工具投毒扫描与 SHA-256 防投毒锁（9/9 红队样本拦截，0 误报），官方 Registry 与 Glama 徽章均已在线。"
     },
