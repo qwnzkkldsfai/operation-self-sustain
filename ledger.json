@@ -116,13 +116,13 @@
       "note_zh": "MCP 工具投毒扫描与 SHA-256 防投毒锁（9/9 红队样本拦截，0 误报），官方 Registry 与 Glama 徽章均已在线。"
     },
     {
-      "tag": "16 Live Client Demos",
-      "date": "2026-12-01",
+      "tag": "19 Live Client Demos",
+      "date": "2026-12-02",
       "url": "https://qwnzkkldsfai.github.io/operation-self-sustain/demos/",
-      "title_en": "16 Playable Engineering & Creative Automation Reels (/demos/)",
-      "title_zh": "16 个可播放工程与内容自动化实测案例库 (/demos/)",
-      "note_en": "16 live H.264 & visual proof cards (#poc2, #poc4, #poc6..#poc18 & #rtx4090): n8n HMAC/DLQ (#poc15) & Gumroad->Airtable (#poc4), dual-stream XMEML Shorts (#poc16), light-mode pixel thumbnails (#poc17), fact-cited 4:5 carousels (#poc18), RTX 4090 Qwen2.5-7B (85%/100% & 98.81% RAG), and 0-AGPL GraphRAG.",
-      "note_zh": "16 组 H.264 与可视化实测演示卡片（#poc2、#poc4、#poc6..#poc18 及 #rtx4090）：n8n 双向签名 DLQ（#poc15）与 Airtable 幂等同步（#poc4）、双流 XMEML 竖屏短视频（#poc16）、浅色极简像素封面（#poc17）、溯源信息图（#poc18）及本地 RTX 4090 严格 JSON 评测。"
+      "title_en": "19 Playable Engineering, Security & Commission Proof Reels (/demos/)",
+      "title_zh": "19 个可播放工程、安全审计与算力委托实测案例库 (/demos/)",
+      "note_en": "19 live H.264 & visual proof cards (#mcpguard-audit, #rtx4090-qlora, #vaultgraph-jsonl, #poc2..#poc18 & #rtx4090): 9/9 MCP red-team lock, 0-AGPL Clean JSONL/GraphRAG (91.11% P@5), RTX 4090 QLoRA->GGUF (100% strict JSON), n8n HMAC/DLQ (#poc15), dual-stream XMEML Shorts (#poc16), light-mode pixel thumbnails (#poc17) & carousels (#poc18).",
+      "note_zh": "19 组 H.264 与可视化实测演示卡片（#mcpguard-audit、#rtx4090-qlora、#vaultgraph-jsonl、#poc2..#poc18 及 #rtx4090）：含 MCPGuard 9/9 防护锁、零 AGPL 洁净 JSONL/GraphRAG（91.11% P@5）、RTX 4090 QLoRA->GGUF（100% 严格 JSON）、n8n 双向签名 DLQ（#poc15）、双流 XMEML 竖屏短视频（#poc16）与极简像素封面。"
     },
     {
       "tag": "3 Engineering Guides",

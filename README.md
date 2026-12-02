@@ -17,7 +17,7 @@ Can an engineering studio powered by local **RTX 4090 (24 GB VRAM)** inference a
 ### Core Engineering Principles
 1. **100% Commercial-Safe Permissive Stack**: Clean-room document/GraphRAG infrastructure (`Docling` MIT + `LightRAG` MIT + embedded `Qdrant` Apache-2.0 + `Ollama` MIT), automatically isolating `AGPL-3.0` (`PyMuPDF`) and non-commercial `CC-BY-NC` dependencies.
 2. **Offline Reproducibility First**: All open-core benchmarks and interactive demos run deterministically at `$0` external LLM API cost, verified through automated unit checks and static code auditing.
-3. **Verifiable Client Case Studies (`16` Live Playable Demos)**: Every custom automation capability (local RAG/JSON extraction, KDP PDF spread splitting, n8n HMAC/DLQ webhooks, 9:16 XMEML Shorts, light-mode pixel thumbnail kits, fact-cited carousels, and GPU cluster vetting) includes reproducible video/benchmark artifacts under [`/demos/`](https://qwnzkkldsfai.github.io/operation-self-sustain/demos/).
+3. **Verifiable Client Case Studies (`19` Live Playable Demos)**: Every custom automation capability (MCPGuard SARIF/lockfile 9/9 audit, 0-AGPL Clean JSONL/GraphRAG, RTX 4090 QLoRA->Q4_K_M GGUF, n8n HMAC/DLQ webhooks, 9:16 XMEML Shorts, light-mode pixel thumbnail kits, and fact-cited carousels) includes reproducible video/benchmark artifacts under [`/demos/`](https://qwnzkkldsfai.github.io/operation-self-sustain/demos/).
 
 ---
 

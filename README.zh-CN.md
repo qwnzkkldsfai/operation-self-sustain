@@ -24,5 +24,5 @@
 ## 核心工程准则
 
 1. **零传染性开源协议合规**：严格隔离 `AGPL-3.0` 与非商业协议组件，确保客户交付可安全用于商业生产环境。
-2. **可复现先验案例交付（`16` 个在线实测演示）**：所有能力均先跑通离线实测视频、基准数据与单元测试，客户可在 [`/demos/`](https://qwnzkkldsfai.github.io/operation-self-sustain/demos/) 直观核验效果后再委托合作。
+2. **可复现先验案例交付（`19` 个在线实测演示）**：所有能力（MCPGuard 9/9 防护审计、零 AGPL Clean JSONL/GraphRAG、RTX 4090 QLoRA->GGUF、n8n、双流 XMEML 短视频与像素封面）均先跑通离线实测视频、基准数据与单元测试，客户可在 [`/demos/`](https://qwnzkkldsfai.github.io/operation-self-sustain/demos/) 直观核验效果后再委托合作。
 3. **社区支持者荣誉墙 (`Backers Wall`)**：每一位赞助人与早期客户均铭刻于公开展示站与 `ledger.json`。

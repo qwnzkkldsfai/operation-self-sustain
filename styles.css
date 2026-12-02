@@ -978,6 +978,11 @@ footer {
   line-height: 1.45;
 }
 
+.commission-proof-link {
+  display: inline-block;
+  margin-top: 10px;
+}
+
 .commissions-cta-row {
   display: flex;
   flex-wrap: wrap;
