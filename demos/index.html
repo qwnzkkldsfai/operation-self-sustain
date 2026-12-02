@@ -8,6 +8,85 @@
   <meta name="robots" content="index,follow" />
   <link rel="canonical" href="https://qwnzkkldsfai.github.io/operation-self-sustain/demos/" />
   <link rel="stylesheet" href="../styles.css" />
+  <style>
+    #poc19 :focus-visible { outline: 3px solid #22d3ee; outline-offset: 2px; }
+    #poc19 .demo-media { margin-bottom: 14px; }
+    #poc19 .tab-row { margin: 4px 0 12px; }
+    #poc19 .tab-btn { min-height: 44px; padding: 10px 14px; }
+    #poc19 .tab-btn[aria-selected="true"] {
+      background: #0f293a;
+      border-color: #22d3ee;
+      color: #e0f2fe;
+    }
+    #poc19 .tab-panel {
+      background: #080d17;
+      border: 1px solid var(--border-dim);
+      border-radius: 12px;
+      padding: 14px;
+    }
+    #poc19 .tab-panel[hidden] { display: none; }
+    #poc19 .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+    @media (max-width: 680px) {
+      #poc19 .metrics-grid { grid-template-columns: 1fr; }
+    }
+    #poc19 .metric-box {
+      background: #0d131f;
+      border: 1px solid var(--border-dim);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+    #poc19 .metric-box.after { border-color: rgba(16, 185, 129, 0.55); }
+    #poc19 .metric-label {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: #67e8f9;
+      margin-bottom: 6px;
+    }
+    #poc19 .metric-box.after .metric-label { color: #6ee7b7; }
+    #poc19 .metric-list {
+      list-style: none;
+      font-family: var(--font-mono);
+      font-size: 0.79rem;
+      color: var(--text-primary);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      margin: 0;
+      padding: 0;
+    }
+    #poc19 .diff-toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    #poc19 .diff-pre {
+      background: #05080f;
+      border: 1px solid var(--border-dim);
+      border-radius: 8px;
+      padding: 10px;
+      overflow-x: auto;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      line-height: 1.45;
+      color: #e2e8f0;
+      max-height: 220px;
+    }
+    #poc19 .scope-note {
+      margin: 12px 0 0;
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      border-left: 3px solid #22d3ee;
+      padding-left: 10px;
+    }
+  </style>
 </head>
 <body>
   <div class="container">
@@ -266,6 +345,112 @@
           <a class="btn-buy kofi primary" href="https://ko-fi.com/operation_self_sustain/commissions" target="_blank" rel="noopener noreferrer">Commission Content Engine ↗</a>
         </div>
       </article>
+
+      <article class="panel demo-card" id="poc19">
+        <div>
+          <div class="sku-tier emerald">REEL #13 · WEB WCAG 2.2 AA &amp; KEYBOARD SPRINT (#POC19)</div>
+          <h2 class="flagship-title">Storefront WCAG 2.2 AA &amp; Drawer Focus Remediation Engine</h2>
+          <p class="demo-desc">
+            Automated headless Chromium + <code>axe-core 4.14.1</code> (<code>wcag2a/aa/21aa/22aa</code>) and Playwright keyboard probing across Desktop (<code>1280x800</code>) &amp; Mobile (<code>390x844</code>), paired with merge-ready <code>git apply</code> unified <code>.diff</code> patches (<code>0</code> AGPL deps).
+          </p>
+          <video class="demo-media" controls preload="metadata" playsinline poster="./media/poc19_wcag_before_after.png">
+            <source src="./media/poc19_wcag_remediation_demo.mp4" type="video/mp4" />
+          </video>
+
+          <div class="tab-row" role="tablist" aria-label="WCAG 2.2 remediation proof tabs">
+            <button
+              type="button"
+              class="tab-btn"
+              role="tab"
+              id="poc19TabMetrics"
+              aria-selected="true"
+              aria-controls="poc19PanelMetrics"
+              tabindex="0"
+            >Before / After axe-core + Keyboard Probe</button>
+            <button
+              type="button"
+              class="tab-btn"
+              role="tab"
+              id="poc19TabDiff"
+              aria-selected="false"
+              aria-controls="poc19PanelDiff"
+              tabindex="-1"
+            >Merge-Ready .diff Patch + Copy</button>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="poc19PanelMetrics" aria-labelledby="poc19TabMetrics">
+            <div class="metrics-grid">
+              <div class="metric-box">
+                <div class="metric-label">BEFORE · BASELINE DEFECTS</div>
+                <ul class="metric-list">
+                  <li>axe-core Rules Failed: <strong>7</strong> (Desktop &amp; Mobile)</li>
+                  <li>Primary CTA Contrast: <strong>2.14:1</strong> (#FFFFFF on #66BCDE)</li>
+                  <li>Target Size (WCAG 2.5.8): <strong>18x18px</strong> (3px gap)</li>
+                  <li>Drawer Focus Trap / Escape: <strong>FAIL</strong> (Leaks + No Return)</li>
+                </ul>
+              </div>
+              <div class="metric-box after">
+                <div class="metric-label">AFTER · VERIFIED REMEDIATION</div>
+                <ul class="metric-list">
+                  <li>axe-core Violations: <strong>0 critical/serious</strong> (0 total)</li>
+                  <li>Primary CTA Contrast: <strong>7.42:1</strong> (#FFFFFF on #444CA6)</li>
+                  <li>Target Size (WCAG 2.5.8): <strong>44x44px</strong> (10px gap)</li>
+                  <li>Drawer Trap / Escape: <strong>PASS (0 Escapes) / PASS (#openCartBtn)</strong></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="poc19PanelDiff" aria-labelledby="poc19TabDiff" hidden>
+            <div class="diff-toolbar">
+              <button type="button" class="btn-copy" id="poc19CopyDiffBtn">Copy Unified .diff Patch</button>
+              <span class="copy-status" id="poc19CopyStatus" role="status" aria-live="polite"></span>
+            </div>
+            <pre class="diff-pre" id="poc19DiffCode" tabindex="0"><code>--- a/fixtures/storefront_before.html
++++ b/fixtures/storefront_before.html
+@@ -12,9 +12,28 @@
+       color: #0f172a;
+       line-height: 1.5;
+     }
+-    :focus { outline: none; }
++    :focus-visible {
++      outline: 3px solid #0284c7;
++      outline-offset: 2px;
++    }
++    .skip-link {
++      position: absolute;
++      left: -9999px;
++      top: 8px;
++      z-index: 100;
++      background: #0f172a;
++      color: #ffffff;
++      padding: 12px 18px;
++      border-radius: 8px;
++      font-size: 14px;
++      font-weight: 700;
++      text-decoration: none;
++    }
++    .skip-link:focus {
++      left: 16px;
++    }
+     .announcement-bar {
+-      background: #66bcde;
++      background: #444ca6;
+       color: #ffffff;
+       text-align: center;
+       padding: 8px 16px;
+@@ -23,7 +42,7 @@</code></pre>
+          </div>
+
+          <p class="scope-note">Automated axe-core + Keyboard Navigation Verification &amp; Code Patches — not IAAP CPACC/WAS certification or legal opinion.</p>
+        </div>
+
+        <div class="commissions-cta-row">
+          <a class="btn-ghost flagship-jump" href="./media/poc19_wcag_remediation_demo.mp4" target="_blank" rel="noopener noreferrer">Direct MP4 (1280x720) ↗</a>
+          <a class="btn-buy kofi primary" href="https://ko-fi.com/operation_self_sustain/commissions" target="_blank" rel="noopener noreferrer">$149 Single-Template WCAG 2.2 Sprint ↗</a>
+          <a class="btn-ghost flagship-jump" href="https://ko-fi.com/operation_self_sustain/commissions" target="_blank" rel="noopener noreferrer">$249 Full Storefront + Drawer Focus Sprint ↗</a>
+        </div>
+      </article>
     </section>
 
     <footer>
@@ -273,5 +458,62 @@
       <a href="../" style="color: var(--accent-cyan);">Return to Studio Home ↑</a>
     </footer>
   </div>
+  <script>
+    (function () {
+      var tabs = Array.prototype.slice.call(document.querySelectorAll('#poc19 [role="tab"]'));
+      var panels = Array.prototype.slice.call(document.querySelectorAll('#poc19 [role="tabpanel"]'));
+
+      function activateTab(nextTab, moveFocus) {
+        tabs.forEach(function (t) {
+          var active = t === nextTab;
+          t.setAttribute("aria-selected", active ? "true" : "false");
+          t.setAttribute("tabindex", active ? "0" : "-1");
+        });
+        panels.forEach(function (p) {
+          p.hidden = p.id !== nextTab.getAttribute("aria-controls");
+        });
+        if (moveFocus) {
+          nextTab.focus();
+        }
+      }
+
+      tabs.forEach(function (tab, idx) {
+        tab.addEventListener("click", function () { activateTab(tab, false); });
+        tab.addEventListener("keydown", function (ev) {
+          if (ev.key === "ArrowRight") {
+            ev.preventDefault();
+            activateTab(tabs[(idx + 1) % tabs.length], true);
+          } else if (ev.key === "ArrowLeft") {
+            ev.preventDefault();
+            activateTab(tabs[(idx - 1 + tabs.length) % tabs.length], true);
+          } else if (ev.key === "Home") {
+            ev.preventDefault();
+            activateTab(tabs[0], true);
+          } else if (ev.key === "End") {
+            ev.preventDefault();
+            activateTab(tabs[tabs.length - 1], true);
+          }
+        });
+      });
+
+      var copyBtn = document.getElementById("poc19CopyDiffBtn");
+      var copyStatus = document.getElementById("poc19CopyStatus");
+      var diffCode = document.getElementById("poc19DiffCode");
+      if (copyBtn && diffCode) {
+        copyBtn.addEventListener("click", function () {
+          var text = diffCode.textContent || "";
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () {
+              copyStatus.textContent = "Copied unified .diff excerpt to clipboard.";
+            }).catch(function () {
+              copyStatus.textContent = "Diff ready in code block for manual copy.";
+            });
+          } else {
+            copyStatus.textContent = "Diff ready in code block for manual copy.";
+          }
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
