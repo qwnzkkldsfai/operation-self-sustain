@@ -74,7 +74,7 @@
       </ul>
 
       <h2>2. Deterministic <code>mcp.lock.json</code> Integrity &amp; Benchmark</h2>
-      <p>Across 12 curated red-team &amp; benign test cases, <code>mcpguard-core v0.1.5</code> blocks <strong>9/9 (100.0%) attacks</strong> while sustaining a <strong>0.0% false-positive rate</strong> in <code>1.45ms</code> on the 12-case probe (<code>&lt; 2ms</code> live probe / <code>&lt; 10ms</code> CLI ceiling) with <code>$0</code> LLM API spend, emitting CI-ready <strong>SARIF 2.1.0</strong> findings and hashing server definitions into <code>mcp.lock.json</code> without leaking credential values.</p>
+      <p>Across 12 curated red-team &amp; benign test cases, <code>mcpguard-core v0.1.5</code> blocks <strong>9/9 (100.0%) attacks</strong> while sustaining a <strong>0.0% false-positive rate</strong> in <code>&lt; 2ms live probe</code> (<code>&lt; 10ms</code> CLI ceiling) with <code>$0</code> LLM API spend, emitting CI-ready <strong>SARIF 2.1.0</strong> findings and hashing server definitions into <code>mcp.lock.json</code> without leaking credential values.</p>
       <pre class="quickstart-cmd" style="margin: 12px 0;">uvx --from git+https://github.com/qwnzkkldsfai/mcpguard-core mcpguard-core self-check</pre>
 
       <div class="commissions-cta-row">

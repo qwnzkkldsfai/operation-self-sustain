@@ -128,7 +128,8 @@ jobs:
           assert "Browse Ko-fi Shop ($12-$149 Kits)" in guide_json, "Guide 03 shop range parity failed"
 
           guide_mcp = (site / "guides/mcp-tool-poisoning-sarif.html").read_text(encoding="utf-8")
-          assert "1.45ms" in guide_mcp and "< 10ms" in re.sub(r"&lt;", "<", guide_mcp), "Guide 02 probe latency text missing"
+          guide_mcp_norm = re.sub(r"&lt;", "<", guide_mcp)
+          assert "< 2ms live probe" in guide_mcp_norm and "< 10ms" in guide_mcp_norm, "Guide 02 probe latency text missing"
 
           llms_txt = (site / "llms.txt").read_text(encoding="utf-8")
           for token in [
@@ -145,7 +146,7 @@ jobs:
               assert token in llms_txt, f"Missing token in llms.txt: {token}"
 
           leak_re = re.compile(r"(?:[A-Za-z]:\\[^\s'\"]+|/(?:Users|home)/(?!alice|bob|dev|developer|yourname|runner|ubuntu))")
-          assert leak_re.search(r"E:\foo") and leak_re.search(r"E:\\foo"), "leak_re Windows backslash self-test failed"
+          assert leak_re.search(r"Z:\dummy\path") and leak_re.search(r"Z:\\dummy\\path"), "leak_re Windows backslash self-test failed"
           for text_file in sorted(site.rglob("*")):
               if text_file.is_file() and text_file.suffix in {".html", ".js", ".json", ".md", ".txt", ".xml", ".css"}:
                   content = text_file.read_text(encoding="utf-8")

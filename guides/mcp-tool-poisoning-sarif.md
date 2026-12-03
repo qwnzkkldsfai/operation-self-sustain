@@ -19,7 +19,7 @@ Model Context Protocol (MCP) bridges models straight to local shells, databases,
 
 ## 2. Deterministic `mcp.lock.json` Integrity & Benchmark
 
-Across 12 curated red-team & benign test cases, `mcpguard-core v0.1.5` blocks **9/9 (100.0%) attacks** while sustaining a **0.0% false-positive rate** in **`1.45ms`** on the 12-case probe (`< 2ms` live probe / `< 10ms` CLI ceiling) with `$0` LLM API spend, emitting CI-ready **SARIF 2.1.0** findings and hashing server definitions into `mcp.lock.json` without leaking credential values.
+Across 12 curated red-team & benign test cases, `mcpguard-core v0.1.5` blocks **9/9 (100.0%) attacks** while sustaining a **0.0% false-positive rate** in **`< 2ms live probe`** (`< 10ms` CLI ceiling) with `$0` LLM API spend, emitting CI-ready **SARIF 2.1.0** findings and hashing server definitions into `mcp.lock.json` without leaking credential values.
 
 Reproduce locally with zero configuration:
 
