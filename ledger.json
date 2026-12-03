@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "challenge_name": "Operation Self-Sustain: 29-Day Public Engineering Studio Challenge",
-  "updated_at": "2026-12-03T06:34:00Z",
+  "updated_at": "2026-12-03T06:50:00Z",
   "challenge_window": {
     "start_utc": "2026-11-29T00:00:00Z",
     "renewal_execution_utc": "2026-12-28T00:00:00Z"
@@ -130,8 +130,8 @@
       "url": "https://qwnzkkldsfai.github.io/operation-self-sustain/guides/",
       "title_en": "3 Reproducible Technical Guides (/guides/) + Agent-Readable /llms.txt",
       "title_zh": "3 篇可复现工程技术白皮书 (/guides/) 与 Agent 可读 /llms.txt",
-      "note_en": "Zero-AGPL GraphRAG MCP (.md/.html), SARIF 2.1.0 MCP Tool-Poisoning Defense (.md/.html), RTX 4090 Qwen2.5-7B 0->85% Strict JSON Extraction, and root /llms.txt index.",
-      "note_zh": "涵盖零 AGPL GraphRAG 架构（含纯文本 .md 镜像）、SARIF 2.1.0 工具投毒防护（含 .md 镜像）、RTX 4090 Qwen2.5-7B 严格 JSON 提取工程实践与根目录 /llms.txt 索引。"
+      "note_en": "Zero-AGPL GraphRAG MCP (.md/.html), SARIF 2.1.0 MCP Tool-Poisoning Defense (.md/.html), RTX 4090 Qwen2.5-7B 0->85% Strict JSON Extraction (.md/.html), and root /llms.txt index.",
+      "note_zh": "涵盖零 AGPL GraphRAG 架构（含纯文本 .md 镜像）、SARIF 2.1.0 工具投毒防护（含 .md 镜像）、RTX 4090 Qwen2.5-7B 严格 JSON 提取（含 .md 镜像）与根目录 /llms.txt 索引。"
     }
   ]
 }

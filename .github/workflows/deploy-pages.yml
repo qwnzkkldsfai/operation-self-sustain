@@ -41,6 +41,7 @@ jobs:
           test -f _site/guides/mcp-tool-poisoning-sarif.html
           test -f _site/guides/mcp-tool-poisoning-sarif.md
           test -f _site/guides/local-rtx4090-strict-json.html
+          test -f _site/guides/local-rtx4090-strict-json.md
 
       - name: Validate JS, JSON, XML, AX & storefront parity
         run: |
@@ -51,6 +52,8 @@ jobs:
           import json
           import pathlib
           import re
+          import subprocess
+          import tempfile
           import xml.etree.ElementTree as ET
 
           repo = pathlib.Path(".")
@@ -81,6 +84,7 @@ jobs:
               base_url + "llms.txt",
               base_url + "guides/zero-agpl-graphrag-mcp.md",
               base_url + "guides/mcp-tool-poisoning-sarif.md",
+              base_url + "guides/local-rtx4090-strict-json.md",
           ]:
               assert required_url in locs, f"Missing from sitemap.xml: {required_url}"
 
@@ -98,8 +102,21 @@ jobs:
           index_html = (site / "index.html").read_text(encoding="utf-8")
           assert f"{cards} Live Client Demos" in index_html, "index.html demo count parity failed"
           assert f"{cards} Live Client Demos" in app_js and f"{cards} 个实测视频与案例库" in app_js, "app.js demo count parity failed"
-          index_no_scripts = re.sub(r"<(script|code|pre)\b[^>]*>.*?</\1>|<!--.*?-->", "", index_html, flags=re.S)
-          assert "->" not in index_no_scripts, "Unescaped -> found in index.html"
+
+          html_files = sorted([site / "index.html", site / "demos/index.html", *(site / "guides").glob("*.html")])
+          inline_scripts_checked = 0
+          with tempfile.TemporaryDirectory() as js_tmp:
+              for html_file in html_files:
+                  html_text = html_file.read_text(encoding="utf-8")
+                  stripped_html = re.sub(r"<(script|code|pre|style)\b[^>]*>.*?</\1>|<!--.*?-->", "", html_text, flags=re.S | re.I)
+                  assert "->" not in stripped_html, f"Unescaped -> found in {html_file}"
+                  for idx, script_body in enumerate(
+                      re.findall(r"<script(?![^>]*\bsrc=)(?![^>]*application/ld\+json)[^>]*>(.*?)</script>", html_text, flags=re.S | re.I)
+                  ):
+                      tmp_js = pathlib.Path(js_tmp) / f"{html_file.stem}_{idx}.js"
+                      tmp_js.write_text(script_body, encoding="utf-8")
+                      subprocess.run(["node", "--check", str(tmp_js)], check=True)
+                      inline_scripts_checked += 1
 
           readme_en = (repo / "README.md").read_text(encoding="utf-8")
           readme_zh = (repo / "README.zh-CN.md").read_text(encoding="utf-8")
@@ -122,18 +139,19 @@ jobs:
               "/demos/",
               "guides/zero-agpl-graphrag-mcp.md",
               "guides/mcp-tool-poisoning-sarif.md",
-              "guides/local-rtx4090-strict-json.html",
+              "guides/local-rtx4090-strict-json.md",
               "ko-fi.com/operation_self_sustain/commissions",
           ]:
               assert token in llms_txt, f"Missing token in llms.txt: {token}"
 
-          leak_re = re.compile(r"(?:[A-Za-z]:\\\\|/(?:Users|home)/(?!alice|bob|dev|developer|yourname|runner|ubuntu))")
+          leak_re = re.compile(r"(?:[A-Za-z]:\\[^\s'\"]+|/(?:Users|home)/(?!alice|bob|dev|developer|yourname|runner|ubuntu))")
+          assert leak_re.search(r"E:\foo") and leak_re.search(r"E:\\foo"), "leak_re Windows backslash self-test failed"
           for text_file in sorted(site.rglob("*")):
               if text_file.is_file() and text_file.suffix in {".html", ".js", ".json", ".md", ".txt", ".xml", ".css"}:
                   content = text_file.read_text(encoding="utf-8")
                   assert not leak_re.search(content), f"Potential local path leak in {text_file}"
 
-          print(f"CI VALIDATION PASS: demo_cards={cards}, sitemap_urls={len(locs)}, updated_at={ledger['updated_at']}")
+          print(f"CI VALIDATION PASS: demo_cards={cards}, sitemap_urls={len(locs)}, inline_scripts={inline_scripts_checked}, updated_at={ledger['updated_at']}")
           PY
 
       - name: Upload GitHub Pages artifact
