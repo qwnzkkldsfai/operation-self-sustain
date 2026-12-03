@@ -3,6 +3,7 @@
 - **Live Public Showcase & Interactive Sandbox**: **<https://qwnzkkldsfai.github.io/operation-self-sustain/>**
 - **Case Studies & Playable Video Demos**: **<https://qwnzkkldsfai.github.io/operation-self-sustain/demos/>**
 - **Engineering Guides**: **<https://qwnzkkldsfai.github.io/operation-self-sustain/guides/>**
+- **Agent-Readable Index (`/llms.txt`)**: **<https://qwnzkkldsfai.github.io/operation-self-sustain/llms.txt>** (plus raw Markdown guide mirrors under `/guides/*.md`)
 - **Open-Source MIT Repositories**:
   - [**VaultGraph Core (`v0.1.6`)**](https://github.com/qwnzkkldsfai/vaultgraph-core) — Clean-room non-AGPL GraphRAG license scanner & `stdio`/OCI MCP server
   - [**MCPGuard Core (`v0.1.4`)**](https://github.com/qwnzkkldsfai/mcpguard-core) — Zero-dependency MCP security scanner, SARIF 2.1.0 auditor & `mcp.lock.json` integrity lock
@@ -17,7 +18,7 @@ Can an engineering studio powered by local **RTX 4090 (24 GB VRAM)** inference a
 ### Core Engineering Principles
 1. **100% Commercial-Safe Permissive Stack**: Clean-room document/GraphRAG infrastructure (`Docling` MIT + `LightRAG` MIT + embedded `Qdrant` Apache-2.0 + `Ollama` MIT), automatically isolating `AGPL-3.0` (`PyMuPDF`) and non-commercial `CC-BY-NC` dependencies.
 2. **Offline Reproducibility First**: All open-core benchmarks and interactive demos run deterministically at `$0` external LLM API cost, verified through automated unit checks and static code auditing.
-3. **Verifiable Client Case Studies (`19` Live Playable Demos)**: Every custom automation capability (MCPGuard SARIF/lockfile 9/9 audit, 0-AGPL Clean JSONL/GraphRAG, RTX 4090 QLoRA->Q4_K_M GGUF, n8n HMAC/DLQ webhooks, 9:16 XMEML Shorts, light-mode pixel thumbnail kits, and fact-cited carousels) includes reproducible video/benchmark artifacts under [`/demos/`](https://qwnzkkldsfai.github.io/operation-self-sustain/demos/).
+3. **Verifiable Client Case Studies (`20` Live Playable Demos)**: Every custom automation capability (MCPGuard SARIF/lockfile 9/9 audit, 0-AGPL Clean JSONL/GraphRAG, RTX 4090 QLoRA->Q4_K_M GGUF, WCAG 2.2 AA & keyboard remediation `#poc19`, n8n HMAC/DLQ webhooks, 9:16 XMEML Shorts, light-mode pixel thumbnail kits, and fact-cited carousels) includes reproducible video/benchmark artifacts under [`/demos/`](https://qwnzkkldsfai.github.io/operation-self-sustain/demos/).
 
 ---
 
@@ -32,7 +33,7 @@ Can an engineering studio powered by local **RTX 4090 (24 GB VRAM)** inference a
 | **Drop #1** | **Cloud GPU & Drive Studio Pro v1.0** | **$39** *(std $59)* | BYOC Google Colab GPU + 30 TB Drive batch control plane with compute unit limits, checkpoint resume & offline `.whl` |
 | **Production · Tier A** | **VaultGraph Clean-Room Appliance v1.0** | **$79** | Turnkey zero-AGPL (`Docling + LightRAG + Embedded Qdrant + Ollama`) GraphRAG appliance, 16/24 GB VRAM scheduler, Docker Compose & 36-query eval harness |
 | **Enterprise · Tier B** | **VaultGraph Pro + Pre-Baked Compliance Brain v1.0** | **$149** | Tier A **plus** SHA-256 verified `.tar.zst` Qdrant+LightRAG Knowledge Graph pre-indexed across **7 frameworks** (*NIST AI RMF, SP 800-53, EU AI Act, OWASP ASVS / Top-10 / LLM Top-10, MITRE CWE*; `91.11% Precision@5` vs `63.89%` baseline, `2.33s` cold boot, `$0` API spend) |
-| **Custom Sprints** | **Done-For-You Compute & Custom Sprints** | **$79 – $179** | Live **`Open`** bespoke sprints via [**Ko-fi Commissions (`$79+` MCP Audit, `$79+` Messy PDF->RAG, `$99+` Domain LoRA+GGUF)**](https://ko-fi.com/operation_self_sustain/commissions), or instant kits via [**Ko-fi Engineering Shop**](https://ko-fi.com/operation_self_sustain/shop), [**$79 Tier A Checkout**](https://ko-fi.com/s/a5413ebffe), [**Ko-fi Tip Hub**](https://ko-fi.com/operation_self_sustain), and [**Gumroad**](https://citizenjie.gumroad.com/) |
+| **Custom Sprints** | **Done-For-You Compute & Custom Sprints** | **$79 – $249** | Live **`Open`** bespoke sprints via [**Ko-fi Commissions (`$79+` MCP Audit, `$79+` Messy PDF->RAG, `$99+` Domain LoRA+GGUF, `$149–$249` WCAG 2.2 AA Remediation)**](https://ko-fi.com/operation_self_sustain/commissions), or instant kits via [**Ko-fi Engineering Shop**](https://ko-fi.com/operation_self_sustain/shop), [**$79 Tier A Checkout**](https://ko-fi.com/s/a5413ebffe), [**Ko-fi Tip Hub**](https://ko-fi.com/operation_self_sustain), and [**Gumroad**](https://citizenjie.gumroad.com/) |
 
 ---
 

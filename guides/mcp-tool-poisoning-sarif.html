@@ -7,13 +7,14 @@
   <meta name="description" content="How static AST/config rules (MG-001..MG-006), SHA-256 mcp.lock.json manifests, and SARIF 2.1.0 block MCP prompt injection and schema poisoning at 0% false positives." />
   <meta name="robots" content="index,follow" />
   <link rel="canonical" href="https://qwnzkkldsfai.github.io/operation-self-sustain/guides/mcp-tool-poisoning-sarif.html" />
+  <link rel="alternate" type="text/markdown" href="./mcp-tool-poisoning-sarif.md" title="Raw Markdown Mirror" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "TechArticle",
     "headline": "Defending AI Agents Against MCP Tool Poisoning & Rug-Pulls with mcp.lock.json and SARIF 2.1.0",
     "datePublished": "2026-12-01",
-    "dateModified": "2026-12-01",
+    "dateModified": "2026-12-03",
     "author": { "@type": "Organization", "name": "Operation Self-Sustain" },
     "mainEntityOfPage": "https://qwnzkkldsfai.github.io/operation-self-sustain/guides/mcp-tool-poisoning-sarif.html",
     "about": ["MCP Security", "Tool Poisoning", "SARIF 2.1.0", "AI Agent Supply Chain"]
@@ -51,6 +52,7 @@
       <div class="brand-pill"><span class="pulse-dot"></span><span>GUIDE 02 · MCP APPSEC &amp; SARIF 2.1.0</span></div>
       <div class="topbar-controls">
         <a class="btn-ghost" href="./">All Guides</a>
+        <a class="btn-ghost" href="./mcp-tool-poisoning-sarif.md">Raw .md</a>
         <a class="btn-ghost" href="../demos/">Video Demos</a>
         <a class="btn-ghost" href="../">Studio Home ↑</a>
       </div>
@@ -72,7 +74,7 @@
       </ul>
 
       <h2>2. Deterministic <code>mcp.lock.json</code> Integrity &amp; Benchmark</h2>
-      <p>Across 12 curated red-team &amp; benign test cases, <code>mcpguard-core v0.1.4</code> blocks <strong>9/9 (100.0%) attacks</strong> while sustaining a <strong>0.0% false-positive rate</strong> in <code>&lt; 2ms</code> with <code>$0</code> LLM API spend, emitting CI-ready <strong>SARIF 2.1.0</strong> findings and hashing server definitions into <code>mcp.lock.json</code> without leaking credential values.</p>
+      <p>Across 12 curated red-team &amp; benign test cases, <code>mcpguard-core v0.1.4</code> blocks <strong>9/9 (100.0%) attacks</strong> while sustaining a <strong>0.0% false-positive rate</strong> in <code>1.45ms</code> on the 12-case probe (<code>&lt; 2ms</code> live probe / <code>&lt; 10ms</code> CLI ceiling) with <code>$0</code> LLM API spend, emitting CI-ready <strong>SARIF 2.1.0</strong> findings and hashing server definitions into <code>mcp.lock.json</code> without leaking credential values.</p>
       <pre class="quickstart-cmd" style="margin: 12px 0;">uvx --from git+https://github.com/qwnzkkldsfai/mcpguard-core mcpguard-core self-check</pre>
 
       <div class="commissions-cta-row">

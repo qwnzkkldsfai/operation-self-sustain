@@ -30,14 +30,111 @@ jobs:
       - name: Stage clean static web bundle
         run: |
           mkdir -p _site
-          cp index.html app.js playground.js styles.css config.js ledger.json og-card.png robots.txt sitemap.xml .nojekyll _site/
+          cp index.html app.js playground.js styles.css config.js ledger.json og-card.png robots.txt sitemap.xml llms.txt .nojekyll _site/
           cp -R demos guides _site/
+          test -f _site/llms.txt
           test -f _site/demos/index.html
           test -f _site/demos/media/poc8_sample_clip_01.mp4
           test -f _site/guides/index.html
           test -f _site/guides/zero-agpl-graphrag-mcp.html
+          test -f _site/guides/zero-agpl-graphrag-mcp.md
           test -f _site/guides/mcp-tool-poisoning-sarif.html
+          test -f _site/guides/mcp-tool-poisoning-sarif.md
           test -f _site/guides/local-rtx4090-strict-json.html
+
+      - name: Validate JS, JSON, XML, AX & storefront parity
+        run: |
+          node --check _site/app.js
+          node --check _site/config.js
+          node --check _site/playground.js
+          python3 - <<'PY'
+          import json
+          import pathlib
+          import re
+          import xml.etree.ElementTree as ET
+
+          repo = pathlib.Path(".")
+          site = pathlib.Path("_site")
+
+          ledger = json.loads((site / "ledger.json").read_text(encoding="utf-8"))
+          assert not ledger["updated_at"].startswith("2026-12-01"), f"Stale ledger updated_at: {ledger['updated_at']}"
+
+          app_js = (site / "app.js").read_text(encoding="utf-8")
+          m_fb = re.search(r'FALLBACK_LEDGER\s*=\s*\{\s*updated_at:\s*"([^"]+)"', app_js)
+          assert m_fb and m_fb.group(1) == ledger["updated_at"], "app.js FALLBACK_LEDGER.updated_at mismatch"
+
+          sitemap_tree = ET.fromstring((site / "sitemap.xml").read_text(encoding="utf-8"))
+          ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+          base_url = "https://qwnzkkldsfai.github.io/operation-self-sustain/"
+          locs = []
+          for url_el in sitemap_tree.findall("sm:url", ns):
+              loc = url_el.findtext("sm:loc", default="", namespaces=ns)
+              lastmod = url_el.findtext("sm:lastmod", default="", namespaces=ns)
+              assert loc.startswith(base_url), f"Unexpected sitemap loc: {loc}"
+              assert lastmod and lastmod != "2026-12-01", f"Stale sitemap lastmod for {loc}: {lastmod}"
+              rel = loc[len(base_url):]
+              target = site / (rel + "index.html" if (not rel or rel.endswith("/")) else rel)
+              assert target.is_file(), f"Sitemap target missing in _site: {target}"
+              locs.append(loc)
+
+          for required_url in [
+              base_url + "llms.txt",
+              base_url + "guides/zero-agpl-graphrag-mcp.md",
+              base_url + "guides/mcp-tool-poisoning-sarif.md",
+          ]:
+              assert required_url in locs, f"Missing from sitemap.xml: {required_url}"
+
+          demos_html = (site / "demos/index.html").read_text(encoding="utf-8")
+          cards = len(re.findall(r'class="panel demo-card"', demos_html))
+          assert cards >= 20, f"Unexpected demo card count: {cards}"
+          assert "Cloud GPU Studio ($39)" in demos_html and "Cloud GPU Studio ($29)" not in demos_html, "Cloud GPU Studio $39 parity failed"
+
+          cloud_sku = next(item for item in ledger["product_catalog"] if item["sku"] == "cloud-gpu-drive-studio-pro-v1")
+          assert float(cloud_sku["price_usd"]) == 39.0, "ledger.json Cloud GPU Studio price parity failed"
+
+          demos_rel = ledger["public_releases"][3]
+          assert str(cards) in demos_rel["tag"] and str(cards) in demos_rel["title_en"] and str(cards) in demos_rel["title_zh"], "ledger demo count parity failed"
+
+          index_html = (site / "index.html").read_text(encoding="utf-8")
+          assert f"{cards} Live Client Demos" in index_html, "index.html demo count parity failed"
+          assert f"{cards} Live Client Demos" in app_js and f"{cards} 个实测视频与案例库" in app_js, "app.js demo count parity failed"
+          index_no_scripts = re.sub(r"<(script|code|pre)\b[^>]*>.*?</\1>|<!--.*?-->", "", index_html, flags=re.S)
+          assert "->" not in index_no_scripts, "Unescaped -> found in index.html"
+
+          readme_en = (repo / "README.md").read_text(encoding="utf-8")
+          readme_zh = (repo / "README.zh-CN.md").read_text(encoding="utf-8")
+          assert f"`{cards}` Live Playable Demos" in readme_en, "README.md demo count parity failed"
+          assert f"`{cards}` 个在线实测演示" in readme_zh, "README.zh-CN.md demo count parity failed"
+          assert "$79 – $249" in readme_en and "$79` – `$249" in readme_zh, "README sprint range parity failed"
+
+          guide_json = (site / "guides/local-rtx4090-strict-json.html").read_text(encoding="utf-8")
+          assert "Browse Ko-fi Shop ($12-$149 Kits)" in guide_json, "Guide 03 shop range parity failed"
+
+          guide_mcp = (site / "guides/mcp-tool-poisoning-sarif.html").read_text(encoding="utf-8")
+          assert "1.45ms" in guide_mcp and "< 10ms" in re.sub(r"&lt;", "<", guide_mcp), "Guide 02 probe latency text missing"
+
+          llms_txt = (site / "llms.txt").read_text(encoding="utf-8")
+          for token in [
+              "# Operation Self-Sustain",
+              "mcpguard-core",
+              "vaultgraph-core",
+              "Gemini_Hub",
+              "/demos/",
+              "guides/zero-agpl-graphrag-mcp.md",
+              "guides/mcp-tool-poisoning-sarif.md",
+              "guides/local-rtx4090-strict-json.html",
+              "ko-fi.com/operation_self_sustain/commissions",
+          ]:
+              assert token in llms_txt, f"Missing token in llms.txt: {token}"
+
+          leak_re = re.compile(r"(?:[A-Za-z]:\\\\|/(?:Users|home)/(?!alice|bob|dev|developer|yourname|runner|ubuntu))")
+          for text_file in sorted(site.rglob("*")):
+              if text_file.is_file() and text_file.suffix in {".html", ".js", ".json", ".md", ".txt", ".xml", ".css"}:
+                  content = text_file.read_text(encoding="utf-8")
+                  assert not leak_re.search(content), f"Potential local path leak in {text_file}"
+
+          print(f"CI VALIDATION PASS: demo_cards={cards}, sitemap_urls={len(locs)}, updated_at={ledger['updated_at']}")
+          PY
 
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v3

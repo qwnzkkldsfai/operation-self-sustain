@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "challenge_name": "Operation Self-Sustain: 29-Day Public Engineering Studio Challenge",
-  "updated_at": "2026-12-01T23:50:00Z",
+  "updated_at": "2026-12-03T06:34:00Z",
   "challenge_window": {
     "start_utc": "2026-11-29T00:00:00Z",
     "renewal_execution_utc": "2026-12-28T00:00:00Z"
@@ -116,22 +116,22 @@
       "note_zh": "MCP 工具投毒扫描与 SHA-256 防投毒锁（9/9 红队样本拦截，0 误报），官方 Registry 与 Glama 徽章均已在线。"
     },
     {
-      "tag": "19 Live Client Demos",
+      "tag": "20 Live Client Demos",
       "date": "2026-12-02",
       "url": "https://qwnzkkldsfai.github.io/operation-self-sustain/demos/",
-      "title_en": "19 Playable Engineering, Security & Commission Proof Reels (/demos/)",
-      "title_zh": "19 个可播放工程、安全审计与算力委托实测案例库 (/demos/)",
-      "note_en": "19 live H.264 & visual proof cards (#mcpguard-audit, #rtx4090-qlora, #vaultgraph-jsonl, #poc2..#poc18 & #rtx4090): 9/9 MCP red-team lock, 0-AGPL Clean JSONL/GraphRAG (91.11% P@5), RTX 4090 QLoRA->GGUF (100% strict JSON), n8n HMAC/DLQ (#poc15), dual-stream XMEML Shorts (#poc16), light-mode pixel thumbnails (#poc17) & carousels (#poc18).",
-      "note_zh": "19 组 H.264 与可视化实测演示卡片（#mcpguard-audit、#rtx4090-qlora、#vaultgraph-jsonl、#poc2..#poc18 及 #rtx4090）：含 MCPGuard 9/9 防护锁、零 AGPL 洁净 JSONL/GraphRAG（91.11% P@5）、RTX 4090 QLoRA->GGUF（100% 严格 JSON）、n8n 双向签名 DLQ（#poc15）、双流 XMEML 竖屏短视频（#poc16）与极简像素封面。"
+      "title_en": "20 Playable Engineering, Security & Commission Proof Reels (/demos/)",
+      "title_zh": "20 个可播放工程、安全审计与算力委托实测案例库 (/demos/)",
+      "note_en": "20 live H.264 & visual proof cards (#mcpguard-audit, #rtx4090-qlora, #vaultgraph-jsonl, #poc2..#poc19 & #rtx4090): 9/9 MCP red-team lock, 0-AGPL Clean JSONL/GraphRAG (91.11% P@5), RTX 4090 QLoRA->GGUF (100% strict JSON), WCAG 2.2 AA & keyboard remediation (#poc19), n8n HMAC/DLQ (#poc15), dual-stream XMEML Shorts (#poc16), light-mode pixel thumbnails (#poc17) & carousels (#poc18).",
+      "note_zh": "20 组 H.264 与可视化实测演示卡片（#mcpguard-audit、#rtx4090-qlora、#vaultgraph-jsonl、#poc2..#poc19 及 #rtx4090）：含 MCPGuard 9/9 防护锁、零 AGPL 洁净 JSONL/GraphRAG（91.11% P@5）、RTX 4090 QLoRA->GGUF（100% 严格 JSON）、WCAG 2.2 AA 与键盘无障碍修复（#poc19）、n8n 双向签名 DLQ（#poc15）、双流 XMEML 竖屏短视频（#poc16）、像素封面（#poc17）与溯源信息图（#poc18）。"
     },
     {
       "tag": "3 Engineering Guides",
-      "date": "2026-12-01",
+      "date": "2026-12-03",
       "url": "https://qwnzkkldsfai.github.io/operation-self-sustain/guides/",
-      "title_en": "3 Reproducible Technical Guides (/guides/) Live",
-      "title_zh": "3 篇可复现工程技术白皮书 (/guides/) 公开上线",
-      "note_en": "Zero-AGPL GraphRAG MCP, SARIF 2.1.0 MCP Tool-Poisoning Defense, and RTX 4090 Qwen2.5-7B 0->85% Strict JSON Extraction.",
-      "note_zh": "涵盖零 AGPL GraphRAG 架构、SARIF 2.1.0 工具投毒防护与 RTX 4090 Qwen2.5-7B 严格 JSON 提取工程实践。"
+      "title_en": "3 Reproducible Technical Guides (/guides/) + Agent-Readable /llms.txt",
+      "title_zh": "3 篇可复现工程技术白皮书 (/guides/) 与 Agent 可读 /llms.txt",
+      "note_en": "Zero-AGPL GraphRAG MCP (.md/.html), SARIF 2.1.0 MCP Tool-Poisoning Defense (.md/.html), RTX 4090 Qwen2.5-7B 0->85% Strict JSON Extraction, and root /llms.txt index.",
+      "note_zh": "涵盖零 AGPL GraphRAG 架构（含纯文本 .md 镜像）、SARIF 2.1.0 工具投毒防护（含 .md 镜像）、RTX 4090 Qwen2.5-7B 严格 JSON 提取工程实践与根目录 /llms.txt 索引。"
     }
   ]
 }

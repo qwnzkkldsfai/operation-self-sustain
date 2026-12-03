@@ -1,0 +1,34 @@
+# Operation Self-Sustain
+
+> Clean-room MIT/Apache-2.0 open-core AI engineering studio shipping Official MCP Registry servers (`vaultgraph-core`, `mcpguard-core`, `Gemini_Hub`), reproducible `$0`-API benchmarks, 20 live client proof demos (`/demos/`), and turnkey toolkits & done-for-you sprints (`$79 – $249`).
+
+- Canonical Showcase: https://qwnzkkldsfai.github.io/operation-self-sustain/
+- Machine-Readable Catalog & Ledger: https://qwnzkkldsfai.github.io/operation-self-sustain/ledger.json
+- Live Demos Gallery (`20` Proof Cards): https://qwnzkkldsfai.github.io/operation-self-sustain/demos/
+- Technical Guides Index: https://qwnzkkldsfai.github.io/operation-self-sustain/guides/
+- Sitemap: https://qwnzkkldsfai.github.io/operation-self-sustain/sitemap.xml
+
+## Open-Source MIT Tools & Official MCP Registry
+
+- [vaultgraph-core (`v0.1.6`, MIT)](https://github.com/qwnzkkldsfai/vaultgraph-core): Zero-AGPL GraphRAG license scanner (`AGPL`/`GPL`/`SSPL`/`CC-BY-NC`), 1-hop Graph + RRF retrieval eval (`+50.00 pp` sample `Coverage@2` in `< 1s` at `$0` API spend; `91.11% Precision@5` on 36-query Pro Brain in `2.33s` cold boot), and zero-dependency `stdio`/OCI/`.mcpb` MCP server (`io.github.qwnzkkldsfai/vaultgraph-core`). Try via `uvx --from git+https://github.com/qwnzkkldsfai/vaultgraph-core vaultgraph-core self-check`.
+- [mcpguard-core (`v0.1.4`, MIT)](https://github.com/qwnzkkldsfai/mcpguard-core): Zero-dependency MCP security scanner (`MG-001`..`MG-006`), SARIF 2.1.0 auditor, SHA-256 `mcp.lock.json` rug-pull lockfile, and read-only `stdio`/OCI MCP server (`io.github.qwnzkkldsfai/mcpguard-core`, Glama-verified). Blocks `9/9` (`100.0%`) red-team probes at `0.0%` false positives in `1.45ms` on the 12-case probe (`< 2ms` live probe / `< 10ms` CLI ceiling, `$0` API spend). Try via `uvx --from git+https://github.com/qwnzkkldsfai/mcpguard-core mcpguard-core self-check`.
+- [Gemini_Hub (`v0.1.2`, MIT)](https://github.com/qwnzkkldsfai/Gemini_Hub): Multi-client AI context bridge & MCP tooling (`io.github.qwnzkkldsfai/gemini-hub`) connecting IDE workflows, Chrome extension, and desktop/mobile surfaces.
+
+## Technical Guides (Raw Markdown Mirrors & HTML)
+
+- [Zero-AGPL GraphRAG MCP vs Naive Vector Top-K (Raw Markdown)](https://qwnzkkldsfai.github.io/operation-self-sustain/guides/zero-agpl-graphrag-mcp.md): Agent-friendly Markdown mirror covering 1-hop entity-edge RRF (`+50.00 pp Coverage@2` sample, `91.11% Precision@5` 36-query Pro Brain), AST AGPL quarantine (`PyMuPDF`/`fitz`), and permissive parser swaps (`Docling`, `pdfplumber`, `pypdf`, `pypdfium2`). ([HTML edition](https://qwnzkkldsfai.github.io/operation-self-sustain/guides/zero-agpl-graphrag-mcp.html))
+- [Defending AI Agents Against MCP Tool Poisoning & Rug-Pulls (Raw Markdown)](https://qwnzkkldsfai.github.io/operation-self-sustain/guides/mcp-tool-poisoning-sarif.md): Agent-friendly Markdown mirror covering rules `MG-001`..`MG-006`, `mcp.lock.json` SHA-256 schema pinning, SARIF 2.1.0 export, and the 12-case benchmark (`9/9` blocked, `0.0%` FP, `1.45ms` live probe / `< 10ms` CLI ceiling). ([HTML edition](https://qwnzkkldsfai.github.io/operation-self-sustain/guides/mcp-tool-poisoning-sarif.html))
+- [Local Qwen2.5-7B Strict JSON Extraction Benchmark (HTML)](https://qwnzkkldsfai.github.io/operation-self-sustain/guides/local-rtx4090-strict-json.html): Controlled RTX 4090 `qwen2.5:7b` (`n = 20` SEC multi-hop extraction) benchmark taking Exact Match `0.00% -> 85.00%`, Strict JSON & Schema Compliance `0.00% -> 100.00%`, and Citation Recall `0.00% -> 100.00%` at `$0.00` external API spend.
+- [Engineering Guides Index](https://qwnzkkldsfai.github.io/operation-self-sustain/guides/): Directory of all reproducible field notes.
+
+## Live Playground & 20 Proof Demos (`/demos/`)
+
+- [Interactive VaultGraph Browser Sandbox](https://qwnzkkldsfai.github.io/operation-self-sustain/#vgPlaygroundSection): Client-side 6-query Graph+RRF vs naive vector explorer and live Zero-AGPL dependency scanner (`$0` API).
+- [20 Playable Client & Benchmark Demos (`/demos/`)](https://qwnzkkldsfai.github.io/operation-self-sustain/demos/): 20 H.264 & visual proof cards (`#poc8`, `#poc7`, `#poc6`, `#rtx4090`, `#rtx4090-qlora`, `#mcpguard-audit`, `#vaultgraph-jsonl`, `#poc10`, `#poc9`, `#poc11`–`#poc19`) covering MCPGuard 9/9 SARIF/lockfile audit (`#mcpguard-audit`), Zero-AGPL Clean JSONL/GraphRAG (`#vaultgraph-jsonl`), RTX 4090 QLoRA to `Q4_K_M` GGUF (`#rtx4090-qlora`), WCAG 2.2 AA & keyboard remediation with unified `.diff` (`#poc19`), n8n HMAC/DLQ webhooks (`#poc15`), dual-stream 9:16 XMEML Shorts (`#poc16`), light-mode pixel thumbnails (`#poc17`), and fact-cited carousels (`#poc18`).
+
+## Done-For-You Sprints & Digital Toolkits
+
+- [Ko-fi Commissions (`$79 – $249` · Open)](https://ko-fi.com/operation_self_sustain/commissions): Custom MCP security audit & wrapper (`$79+`), messy PDF/Docs -> clean JSONL & offline RAG (`$79+`), domain QLoRA + `Q4_K_M` GGUF + eval harness (`$99` <=8B / `$179` 14B+), and storefront WCAG 2.2 AA & drawer focus remediation (`$149` single-template / `$249` full storefront).
+- [Free Clean-Room RAG + MCP Security Eval Pack (`$0+` PWYW on Gumroad)](https://citizenjie.gumroad.com/l/vaultgraph-mcpguard-free-eval-pack): Standalone MIT offline GraphRAG (`+50.00 pp Coverage@2`), AGPL scanner & 12-case MCP red-team corpus.
+- [Ko-fi Engineering Shop (`$12 – $149` Kits)](https://ko-fi.com/operation_self_sustain/shop): Instant PayPal/Card checkout across Blueprint v1.0 (`$12`), Gemini Hub Pro Kit (`$29` early-bird / `$39` std), Cloud GPU & Drive Studio Pro (`$39` early-bird / `$59` std), Complete Arsenal (`$49`), VaultGraph Clean-Room Appliance Tier A (`$79`, [direct checkout](https://ko-fi.com/s/a5413ebffe)), and VaultGraph Pro 7-Framework Compliance Brain Tier B (`$149`, [direct checkout](https://ko-fi.com/s/7fc5c03303)).
+- [Gumroad Storefront](https://citizenjie.gumroad.com/): Parallel instant digital delivery storefront across all 6 toolkits.
