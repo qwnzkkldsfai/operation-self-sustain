@@ -66,7 +66,7 @@
       dfyN8nDemoLink: "n8n HMAC & Airtable (#poc15) →",
       dfyVideoDemoLink: "Reels, XMEML & Carousels (#poc18) →",
       dfyGuidesLink: "3 Engineering Guides →",
-      dfyMcpGuardLink: "MIT Security: mcpguard-core v0.1.4 ↗",
+      dfyMcpGuardLink: "MIT Security: mcpguard-core v0.1.5 ↗",
       secArsenalTitle: "⚡ 6 Engineering Toolkits & Automation Drops (Ko-fi & Gumroad)",
       secArsenalTitleFmt: (n) => `⚡ ${n} Engineering Toolkits & Automation Drops (Ko-fi & Gumroad)`,
       secReleasesTitle: "🚀 Open-Core Releases & Verified Case Studies",
@@ -143,7 +143,7 @@
       dfyN8nDemoLink: "n8n 双向签名与同步 (#poc15) →",
       dfyVideoDemoLink: "短视频/XMEML/溯源图 (#poc18) →",
       dfyGuidesLink: "3 篇工程技术白皮书 →",
-      dfyMcpGuardLink: "MIT 安全守门员: mcpguard-core v0.1.4 ↗",
+      dfyMcpGuardLink: "MIT 安全守门员: mcpguard-core v0.1.5 ↗",
       secArsenalTitle: "⚡ 6 款工程化套件与开发武器库（Ko-fi 与 Gumroad 即时交付）",
       secArsenalTitleFmt: (n) => `⚡ ${n} 款工程化套件与开发武器库（Ko-fi 与 Gumroad 即时交付）`,
       secReleasesTitle: "🚀 开源仓库近期发布与可复现案例库",
@@ -164,7 +164,7 @@
   };
 
   const FALLBACK_LEDGER = {
-    updated_at: "2026-12-03T06:50:00Z",
+    updated_at: "2026-12-03T07:55:00Z",
     balances: {
       target_net_usd: 199.99,
       settled_net_usd: 0.66,

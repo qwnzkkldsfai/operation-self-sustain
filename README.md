@@ -6,7 +6,7 @@
 - **Agent-Readable Index (`/llms.txt`)**: **<https://qwnzkkldsfai.github.io/operation-self-sustain/llms.txt>** (plus raw Markdown guide mirrors under `/guides/*.md`)
 - **Open-Source MIT Repositories**:
   - [**VaultGraph Core (`v0.1.6`)**](https://github.com/qwnzkkldsfai/vaultgraph-core) — Clean-room non-AGPL GraphRAG license scanner & `stdio`/OCI MCP server
-  - [**MCPGuard Core (`v0.1.4`)**](https://github.com/qwnzkkldsfai/mcpguard-core) — Zero-dependency MCP security scanner, SARIF 2.1.0 auditor & `mcp.lock.json` integrity lock
+  - [**MCPGuard Core (`v0.1.5`)**](https://github.com/qwnzkkldsfai/mcpguard-core) — Zero-dependency MCP security scanner, SARIF 2.1.0 auditor & `mcp.lock.json` integrity lock
   - [**Gemini_Hub (`v0.1.2`)**](https://github.com/qwnzkkldsfai/Gemini_Hub) — Multi-client AI context bridge & MCP tooling
 
 ---

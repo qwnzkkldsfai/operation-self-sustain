@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "challenge_name": "Operation Self-Sustain: 29-Day Public Engineering Studio Challenge",
-  "updated_at": "2026-12-03T06:50:00Z",
+  "updated_at": "2026-12-03T07:55:00Z",
   "challenge_window": {
     "start_utc": "2026-11-29T00:00:00Z",
     "renewal_execution_utc": "2026-12-28T00:00:00Z"
@@ -107,13 +107,13 @@
       "note_zh": "零 AGPL 许可证审计与图谱 RRF 检索内核（样本 Coverage@2 +50.00 pp），stdio/OCI/.mcpb 全形态已激活。"
     },
     {
-      "tag": "mcpguard-core v0.1.4",
-      "date": "2026-12-01",
+      "tag": "mcpguard-core v0.1.5",
+      "date": "2026-12-03",
       "url": "https://github.com/qwnzkkldsfai/mcpguard-core",
-      "title_en": "MCPGuard Core v0.1.4 — SARIF 2.1.0 + mcp.lock.json Rug-Pull Lock + Glama Verified",
-      "title_zh": "MCPGuard Core v0.1.4 开源发布 — SARIF 2.1.0 审计、防投毒锁与 Glama 收录上线",
-      "note_en": "Detects tool poisoning & schema exfil (9/9 sample attacks blocked, 0% FP) with Official MCP Registry & Glama score badge HTTP 200.",
-      "note_zh": "MCP 工具投毒扫描与 SHA-256 防投毒锁（9/9 红队样本拦截，0 误报），官方 Registry 与 Glama 徽章均已在线。"
+      "title_en": "MCPGuard Core v0.1.5 — SARIF 2.1.0 + mcp.lock.json Rug-Pull Lock + Glama Verified",
+      "title_zh": "MCPGuard Core v0.1.5 开源发布 — SARIF 2.1.0 审计、防投毒锁与 Glama 收录上线",
+      "note_en": "Detects tool poisoning & schema exfil (9/9 sample attacks blocked, 0% FP) with GitHub Release v0.1.5 (cb275f3), Official MCP Registry 0.1.5 (isLatest) & Glama score badge HTTP 200.",
+      "note_zh": "MCP 工具投毒扫描与 SHA-256 防投毒锁（9/9 红队样本拦截，0 误报），GitHub Release v0.1.5 (cb275f3)、官方 MCP Registry 0.1.5 (isLatest) 与 Glama 徽章均已在线。"
     },
     {
       "tag": "20 Live Client Demos",

@@ -6,7 +6,7 @@
 - **AI Agent 结构化索引 (`/llms.txt`)**：**<https://qwnzkkldsfai.github.io/operation-self-sustain/llms.txt>**（配套 `/guides/*.md` 纯净 Markdown 技术镜像）
 - **MIT 开源生态仓库**：
   - [**VaultGraph Core (`v0.1.6`)**](https://github.com/qwnzkkldsfai/vaultgraph-core)（零 AGPL 合规图谱与许可证审计 MCP）
-  - [**MCPGuard Core (`v0.1.4`)**](https://github.com/qwnzkkldsfai/mcpguard-core)（零依赖 MCP 安全扫描、SARIF 2.1.0 与防投毒锁）
+  - [**MCPGuard Core (`v0.1.5`)**](https://github.com/qwnzkkldsfai/mcpguard-core)（零依赖 MCP 安全扫描、SARIF 2.1.0 与防投毒锁）
   - [**Gemini_Hub (`v0.1.2`)**](https://github.com/qwnzkkldsfai/Gemini_Hub)（多端 AI 上下文自动化与 MCP 桥接）
 
 这是一场公开透明的硬核工程实验：基于本地 **RTX 4090 (24 GB VRAM)** 与 **100% 商业友好 MIT/Apache-2.0 开源栈**，在 `2026-12-28T00:00:00Z` 之前凭真实开源工具链、工程套件与定制交付完成 **US$199.99** 收入目标。
